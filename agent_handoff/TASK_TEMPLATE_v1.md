@@ -1,0 +1,21 @@
+# Task: NEXUS-<new-id> — <title>
+
+- Owner approval / scope:
+- New version identifier and unique new paths:
+- Parent(s): exact version, run ID, source/checkpoint/report hashes, validation evidence:
+- Existing competencies reused and integration points:
+- Problem observed (real evidence):
+- New functionality and non-goals:
+- Native runtime dataflow and independence from language parser:
+- Learning changes / frozen parameters / persistence strategy:
+- Integrity snapshot location and complete protected paths:
+- Training/dev/exam design and anti-leakage controls:
+- Retention, recovery, counterfactual, unknowns, forward/reverse, acquisition gates as applicable:
+- Resource/time budget:
+- Actual one-line PowerShell command:
+- Actual tests and logs, including skipped or failed tests:
+- Gate results with denominators:
+- Native retention / protected hashes after:
+- New source/checkpoint/report artifact paths:
+- Known flaws or scope limitations:
+- Status and promotion recommendation (owner decision):

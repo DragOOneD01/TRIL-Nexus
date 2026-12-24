@@ -1,0 +1,6 @@
+# TRIL-Nexus reproducible runtime environment for the compact language experiments.
+# Verified on Windows with Python 3.10.2, NVIDIA GTX 1060 6 GB (CUDA 11.8 wheel).
+# For another GPU/driver, install a compatible PyTorch wheel separately.
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1+cu118
+numpy==2.2.6

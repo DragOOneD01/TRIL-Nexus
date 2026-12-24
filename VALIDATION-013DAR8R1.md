@@ -1,0 +1,7 @@
+# Validation 013DAR8R1
+
+- 8/8 new unit tests, 185/185 `test_nexus013*.py` regression tests.
+- Audit on actual encoder and verifier architecture: exact model/AdamW/RNG restoration and repeatability on CPU.
+- Synthetic end-to-end CPU pilot: real R1/R2/R4 semantic checkpoints and foundation, synthetic data and exact graph solver. 16 steps per arm, batch 8. All five candidates chose step zero (initial 30/30 definitions), no learning advantage. Foundation 4480/4480 for committed states. PASS false, ADVANTAGE false, LEARNING_GAIN false.
+- Retrospective fixed-budget probe on real R4 recorded graphs: 435/435 historical fixed16 predictions reproduced. 188/187 historical natural train/probe, 30/30 role train/probe, 32 updates per arm. Initial 131/187; static 125; global replay 126; balance 125; projection 124; homeostasis 124. All 4480/4480 on foundation Exam and 30/30 role probe. No model checkpoint saved by this probe. All results are historical diagnostics, not generalization evidence. AdamW actual update still negatively aligned with foundational gradient in Attention 14/32 steps with homeostasis; raw projected cosine minimum -3.48e-8 (roundoff). Comparison static 18/32. This is a linear local indicator, not actual forgetting.
+- Real full-budget CUDA training with original WordNet and live trained HLR/Frontier not executed in this environment. No claim of educational improvement or promotion. Historical R8 input report output hashes 3/3 checked.

@@ -1,0 +1,5 @@
+# Raportul pentru pierderea informației
+
+Pe fiecare axă, raportăm primul strat care depășește pragul descriptiv, prima scădere și o eventuală creștere ulterioară. Pragul este descriptiv, deoarece există două triplete de examen pe axă. Lipsa unui răspuns la o sondă liniară nu dovedește absența informației din activări. Tokenii, rolurile și mean pooling sunt măsurați separat. Rezultatul final de traducere și execuția HRL rămân criterii independente.
+
+Diagnosticul cauzal are transplanturi de parafrază, de contrast, de rol inversat și de stare amestecată la Academy norm2 și la ieșirea encoderului R9. Pentru cantitatea din întrebări există și schimbare cu o altă cantitate deja prezentă în enunț. Când valoarea donorului nu există în sursa receptorului, acest lucru este consemnat, deoarece pointerul nu o poate copia. Negația este perturbată prin contextul poziției cantității și nu este interpretată ca izolarea unui neuron specific. Diagnosticul 019R1 verifică separat activarea țintă, dreptunghiul, rolurile schimbate și controlul amestecat pe trasarea efectivă R6.

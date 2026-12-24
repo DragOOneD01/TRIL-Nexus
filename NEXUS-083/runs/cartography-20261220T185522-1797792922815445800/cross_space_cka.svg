@@ -1,0 +1,922 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="7418">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-family="sans-serif" font-size="17">Cross-space linear CKA on matched sealed items</text>
+<text x="20" y="67" font-family="sans-serif" font-size="11">Academy × Frontier · academy.coarse.roles × frontier.arrival_state</text>
+<rect x="720" y="56" width="38.53" height="13" fill="#367d81"/>
+<text x="1070" y="67" font-family="sans-serif" font-size="11">0.11 (72)</text>
+<text x="20" y="91" font-family="sans-serif" font-size="11">Academy × Frontier · academy.fine.roles × frontier.arrival_state</text>
+<rect x="720" y="80" width="45.56" height="13" fill="#367d81"/>
+<text x="1070" y="91" font-family="sans-serif" font-size="11">0.13 (72)</text>
+<text x="20" y="115" font-family="sans-serif" font-size="11">Academy × Frontier · academy.input × frontier.arrival_state</text>
+<rect x="720" y="104" width="134.76" height="13" fill="#367d81"/>
+<text x="1070" y="115" font-family="sans-serif" font-size="11">0.40 (72)</text>
+<text x="20" y="139" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pass1.block0 × frontier.arrival_state</text>
+<rect x="720" y="128" width="135.73" height="13" fill="#367d81"/>
+<text x="1070" y="139" font-family="sans-serif" font-size="11">0.40 (72)</text>
+<text x="20" y="163" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pass1.block1 × frontier.arrival_state</text>
+<rect x="720" y="152" width="130.55" height="13" fill="#367d81"/>
+<text x="1070" y="163" font-family="sans-serif" font-size="11">0.38 (72)</text>
+<text x="20" y="187" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pass1.block2 × frontier.arrival_state</text>
+<rect x="720" y="176" width="116.68" height="13" fill="#367d81"/>
+<text x="1070" y="187" font-family="sans-serif" font-size="11">0.34 (72)</text>
+<text x="20" y="211" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pass1.norm × frontier.arrival_state</text>
+<rect x="720" y="200" width="117.55" height="13" fill="#367d81"/>
+<text x="1070" y="211" font-family="sans-serif" font-size="11">0.35 (72)</text>
+<text x="20" y="235" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pass2.block0 × frontier.arrival_state</text>
+<rect x="720" y="224" width="103.38" height="13" fill="#367d81"/>
+<text x="1070" y="235" font-family="sans-serif" font-size="11">0.30 (72)</text>
+<text x="20" y="259" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pass2.block1 × frontier.arrival_state</text>
+<rect x="720" y="248" width="100.48" height="13" fill="#367d81"/>
+<text x="1070" y="259" font-family="sans-serif" font-size="11">0.30 (72)</text>
+<text x="20" y="283" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pass2.norm × frontier.arrival_state</text>
+<rect x="720" y="272" width="102.43" height="13" fill="#367d81"/>
+<text x="1070" y="283" font-family="sans-serif" font-size="11">0.30 (72)</text>
+<text x="20" y="307" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pool × binding.final_block</text>
+<rect x="720" y="296" width="97.14" height="13" fill="#367d81"/>
+<text x="1070" y="307" font-family="sans-serif" font-size="11">0.29 (66)</text>
+<text x="20" y="331" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pool × frontier.adjacency</text>
+<rect x="720" y="320" width="98.16" height="13" fill="#367d81"/>
+<text x="1070" y="331" font-family="sans-serif" font-size="11">0.29 (72)</text>
+<text x="20" y="355" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pool × frontier.arrival_state</text>
+<rect x="720" y="344" width="102.43" height="13" fill="#367d81"/>
+<text x="1070" y="355" font-family="sans-serif" font-size="11">0.30 (72)</text>
+<text x="20" y="379" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pool × frontier.edge_logits</text>
+<rect x="720" y="368" width="104.10" height="13" fill="#367d81"/>
+<text x="1070" y="379" font-family="sans-serif" font-size="11">0.31 (72)</text>
+<text x="20" y="403" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pool × frontier.relation_encoder</text>
+<rect x="720" y="392" width="102.67" height="13" fill="#367d81"/>
+<text x="1070" y="403" font-family="sans-serif" font-size="11">0.30 (72)</text>
+<text x="20" y="427" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pool × frontier.stop_logits</text>
+<rect x="720" y="416" width="82.58" height="13" fill="#367d81"/>
+<text x="1070" y="427" font-family="sans-serif" font-size="11">0.24 (72)</text>
+<text x="20" y="451" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pool × native.019R1.block1</text>
+<rect x="720" y="440" width="30.38" height="13" fill="#367d81"/>
+<text x="1070" y="451" font-family="sans-serif" font-size="11">0.09 (12)</text>
+<text x="20" y="475" font-family="sans-serif" font-size="11">Academy × Frontier · academy.pool × native.019R1.embed</text>
+<rect x="720" y="464" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="475" font-family="sans-serif" font-size="11">0.00 (12)</text>
+<text x="20" y="499" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.ac_projection × academy.pool</text>
+<rect x="720" y="488" width="319.57" height="13" fill="#367d81"/>
+<text x="1070" y="499" font-family="sans-serif" font-size="11">0.94 (72)</text>
+<text x="20" y="523" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.encoder × academy.pool</text>
+<rect x="720" y="512" width="239.67" height="13" fill="#367d81"/>
+<text x="1070" y="523" font-family="sans-serif" font-size="11">0.70 (72)</text>
+<text x="20" y="547" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.encoder.block0 × academy.pool</text>
+<rect x="720" y="536" width="239.67" height="13" fill="#367d81"/>
+<text x="1070" y="547" font-family="sans-serif" font-size="11">0.70 (72)</text>
+<text x="20" y="571" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.free.input × academy.pool</text>
+<rect x="720" y="560" width="151.21" height="13" fill="#367d81"/>
+<text x="1070" y="571" font-family="sans-serif" font-size="11">0.44 (72)</text>
+<text x="20" y="595" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.free.pointer_memory × academy.pool</text>
+<rect x="720" y="584" width="218.12" height="13" fill="#367d81"/>
+<text x="1070" y="595" font-family="sans-serif" font-size="11">0.64 (72)</text>
+<text x="20" y="619" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.free.pointer_query × academy.pool</text>
+<rect x="720" y="608" width="138.31" height="13" fill="#367d81"/>
+<text x="1070" y="619" font-family="sans-serif" font-size="11">0.41 (72)</text>
+<text x="20" y="643" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.free.state × academy.pool</text>
+<rect x="720" y="632" width="151.38" height="13" fill="#367d81"/>
+<text x="1070" y="643" font-family="sans-serif" font-size="11">0.45 (72)</text>
+<text x="20" y="667" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.free.vocab_logits × academy.pool</text>
+<rect x="720" y="656" width="145.14" height="13" fill="#367d81"/>
+<text x="1070" y="667" font-family="sans-serif" font-size="11">0.43 (72)</text>
+<text x="20" y="691" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.fused_input × academy.pool</text>
+<rect x="720" y="680" width="243.79" height="13" fill="#367d81"/>
+<text x="1070" y="691" font-family="sans-serif" font-size="11">0.72 (72)</text>
+<text x="20" y="715" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.revision_projection × academy.pool</text>
+<rect x="720" y="704" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="715" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="739" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.teacher.input × academy.pool</text>
+<rect x="720" y="728" width="239.90" height="13" fill="#367d81"/>
+<text x="1070" y="739" font-family="sans-serif" font-size="11">0.71 (54)</text>
+<text x="20" y="763" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.teacher.pointer_memory × academy.pool</text>
+<rect x="720" y="752" width="221.62" height="13" fill="#367d81"/>
+<text x="1070" y="763" font-family="sans-serif" font-size="11">0.65 (54)</text>
+<text x="20" y="787" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.teacher.pointer_query × academy.pool</text>
+<rect x="720" y="776" width="193.22" height="13" fill="#367d81"/>
+<text x="1070" y="787" font-family="sans-serif" font-size="11">0.57 (54)</text>
+<text x="20" y="811" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.teacher.state × academy.pool</text>
+<rect x="720" y="800" width="198.04" height="13" fill="#367d81"/>
+<text x="1070" y="811" font-family="sans-serif" font-size="11">0.58 (54)</text>
+<text x="20" y="835" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.teacher.vocab_logits × academy.pool</text>
+<rect x="720" y="824" width="149.90" height="13" fill="#367d81"/>
+<text x="1070" y="835" font-family="sans-serif" font-size="11">0.44 (54)</text>
+<text x="20" y="859" font-family="sans-serif" font-size="11">081R1-bidirectional × Academy · translator.word × academy.pool</text>
+<rect x="720" y="848" width="177.09" height="13" fill="#367d81"/>
+<text x="1070" y="859" font-family="sans-serif" font-size="11">0.52 (72)</text>
+<text x="20" y="883" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.ac_projection × frontier.arrival_state</text>
+<rect x="720" y="872" width="107.38" height="13" fill="#367d81"/>
+<text x="1070" y="883" font-family="sans-serif" font-size="11">0.32 (72)</text>
+<text x="20" y="907" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.encoder × frontier.arrival_state</text>
+<rect x="720" y="896" width="108.28" height="13" fill="#367d81"/>
+<text x="1070" y="907" font-family="sans-serif" font-size="11">0.32 (72)</text>
+<text x="20" y="931" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.encoder.block0 × frontier.arrival_state</text>
+<rect x="720" y="920" width="108.28" height="13" fill="#367d81"/>
+<text x="1070" y="931" font-family="sans-serif" font-size="11">0.32 (72)</text>
+<text x="20" y="955" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.free.input × frontier.arrival_state</text>
+<rect x="720" y="944" width="49.83" height="13" fill="#367d81"/>
+<text x="1070" y="955" font-family="sans-serif" font-size="11">0.15 (72)</text>
+<text x="20" y="979" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.free.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="968" width="91.01" height="13" fill="#367d81"/>
+<text x="1070" y="979" font-family="sans-serif" font-size="11">0.27 (72)</text>
+<text x="20" y="1003" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.free.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="992" width="53.13" height="13" fill="#367d81"/>
+<text x="1070" y="1003" font-family="sans-serif" font-size="11">0.16 (72)</text>
+<text x="20" y="1027" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.free.state × frontier.arrival_state</text>
+<rect x="720" y="1016" width="56.79" height="13" fill="#367d81"/>
+<text x="1070" y="1027" font-family="sans-serif" font-size="11">0.17 (72)</text>
+<text x="20" y="1051" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.free.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="1040" width="54.65" height="13" fill="#367d81"/>
+<text x="1070" y="1051" font-family="sans-serif" font-size="11">0.16 (72)</text>
+<text x="20" y="1075" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.fused_input × frontier.arrival_state</text>
+<rect x="720" y="1064" width="115.93" height="13" fill="#367d81"/>
+<text x="1070" y="1075" font-family="sans-serif" font-size="11">0.34 (72)</text>
+<text x="20" y="1099" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.revision_projection × frontier.arrival_state</text>
+<rect x="720" y="1088" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="1099" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="1123" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.teacher.input × frontier.arrival_state</text>
+<rect x="720" y="1112" width="152.94" height="13" fill="#367d81"/>
+<text x="1070" y="1123" font-family="sans-serif" font-size="11">0.45 (54)</text>
+<text x="20" y="1147" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.teacher.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="1136" width="86.21" height="13" fill="#367d81"/>
+<text x="1070" y="1147" font-family="sans-serif" font-size="11">0.25 (54)</text>
+<text x="20" y="1171" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.teacher.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="1160" width="115.11" height="13" fill="#367d81"/>
+<text x="1070" y="1171" font-family="sans-serif" font-size="11">0.34 (54)</text>
+<text x="20" y="1195" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.teacher.state × frontier.arrival_state</text>
+<rect x="720" y="1184" width="139.90" height="13" fill="#367d81"/>
+<text x="1070" y="1195" font-family="sans-serif" font-size="11">0.41 (54)</text>
+<text x="20" y="1219" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.teacher.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="1208" width="92.26" height="13" fill="#367d81"/>
+<text x="1070" y="1219" font-family="sans-serif" font-size="11">0.27 (54)</text>
+<text x="20" y="1243" font-family="sans-serif" font-size="11">081R1-bidirectional × Frontier · translator.word × frontier.arrival_state</text>
+<rect x="720" y="1232" width="23.31" height="13" fill="#367d81"/>
+<text x="1070" y="1243" font-family="sans-serif" font-size="11">0.07 (72)</text>
+<text x="20" y="1267" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.ac_projection × academy.pool</text>
+<rect x="720" y="1256" width="315.00" height="13" fill="#367d81"/>
+<text x="1070" y="1267" font-family="sans-serif" font-size="11">0.93 (72)</text>
+<text x="20" y="1291" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.encoder × academy.pool</text>
+<rect x="720" y="1280" width="236.52" height="13" fill="#367d81"/>
+<text x="1070" y="1291" font-family="sans-serif" font-size="11">0.70 (72)</text>
+<text x="20" y="1315" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.encoder.block0 × academy.pool</text>
+<rect x="720" y="1304" width="236.52" height="13" fill="#367d81"/>
+<text x="1070" y="1315" font-family="sans-serif" font-size="11">0.70 (72)</text>
+<text x="20" y="1339" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.free.input × academy.pool</text>
+<rect x="720" y="1328" width="150.87" height="13" fill="#367d81"/>
+<text x="1070" y="1339" font-family="sans-serif" font-size="11">0.44 (72)</text>
+<text x="20" y="1363" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.free.pointer_memory × academy.pool</text>
+<rect x="720" y="1352" width="212.05" height="13" fill="#367d81"/>
+<text x="1070" y="1363" font-family="sans-serif" font-size="11">0.62 (72)</text>
+<text x="20" y="1387" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.free.pointer_query × academy.pool</text>
+<rect x="720" y="1376" width="152.49" height="13" fill="#367d81"/>
+<text x="1070" y="1387" font-family="sans-serif" font-size="11">0.45 (72)</text>
+<text x="20" y="1411" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.free.state × academy.pool</text>
+<rect x="720" y="1400" width="166.94" height="13" fill="#367d81"/>
+<text x="1070" y="1411" font-family="sans-serif" font-size="11">0.49 (72)</text>
+<text x="20" y="1435" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.free.vocab_logits × academy.pool</text>
+<rect x="720" y="1424" width="159.26" height="13" fill="#367d81"/>
+<text x="1070" y="1435" font-family="sans-serif" font-size="11">0.47 (72)</text>
+<text x="20" y="1459" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.fused_input × academy.pool</text>
+<rect x="720" y="1448" width="256.64" height="13" fill="#367d81"/>
+<text x="1070" y="1459" font-family="sans-serif" font-size="11">0.75 (72)</text>
+<text x="20" y="1483" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.revision_projection × academy.pool</text>
+<rect x="720" y="1472" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="1483" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="1507" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.teacher.input × academy.pool</text>
+<rect x="720" y="1496" width="240.30" height="13" fill="#367d81"/>
+<text x="1070" y="1507" font-family="sans-serif" font-size="11">0.71 (54)</text>
+<text x="20" y="1531" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.teacher.pointer_memory × academy.pool</text>
+<rect x="720" y="1520" width="217.55" height="13" fill="#367d81"/>
+<text x="1070" y="1531" font-family="sans-serif" font-size="11">0.64 (54)</text>
+<text x="20" y="1555" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.teacher.pointer_query × academy.pool</text>
+<rect x="720" y="1544" width="196.86" height="13" fill="#367d81"/>
+<text x="1070" y="1555" font-family="sans-serif" font-size="11">0.58 (54)</text>
+<text x="20" y="1579" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.teacher.state × academy.pool</text>
+<rect x="720" y="1568" width="202.89" height="13" fill="#367d81"/>
+<text x="1070" y="1579" font-family="sans-serif" font-size="11">0.60 (54)</text>
+<text x="20" y="1603" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.teacher.vocab_logits × academy.pool</text>
+<rect x="720" y="1592" width="178.14" height="13" fill="#367d81"/>
+<text x="1070" y="1603" font-family="sans-serif" font-size="11">0.52 (54)</text>
+<text x="20" y="1627" font-family="sans-serif" font-size="11">081R2-control × Academy · translator.word × academy.pool</text>
+<rect x="720" y="1616" width="177.48" height="13" fill="#367d81"/>
+<text x="1070" y="1627" font-family="sans-serif" font-size="11">0.52 (72)</text>
+<text x="20" y="1651" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.ac_projection × frontier.arrival_state</text>
+<rect x="720" y="1640" width="114.22" height="13" fill="#367d81"/>
+<text x="1070" y="1651" font-family="sans-serif" font-size="11">0.34 (72)</text>
+<text x="20" y="1675" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.encoder × frontier.arrival_state</text>
+<rect x="720" y="1664" width="134.76" height="13" fill="#367d81"/>
+<text x="1070" y="1675" font-family="sans-serif" font-size="11">0.40 (72)</text>
+<text x="20" y="1699" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.encoder.block0 × frontier.arrival_state</text>
+<rect x="720" y="1688" width="134.76" height="13" fill="#367d81"/>
+<text x="1070" y="1699" font-family="sans-serif" font-size="11">0.40 (72)</text>
+<text x="20" y="1723" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.free.input × frontier.arrival_state</text>
+<rect x="720" y="1712" width="76.06" height="13" fill="#367d81"/>
+<text x="1070" y="1723" font-family="sans-serif" font-size="11">0.22 (72)</text>
+<text x="20" y="1747" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.free.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="1736" width="126.02" height="13" fill="#367d81"/>
+<text x="1070" y="1747" font-family="sans-serif" font-size="11">0.37 (72)</text>
+<text x="20" y="1771" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.free.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="1760" width="90.99" height="13" fill="#367d81"/>
+<text x="1070" y="1771" font-family="sans-serif" font-size="11">0.27 (72)</text>
+<text x="20" y="1795" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.free.state × frontier.arrival_state</text>
+<rect x="720" y="1784" width="96.78" height="13" fill="#367d81"/>
+<text x="1070" y="1795" font-family="sans-serif" font-size="11">0.28 (72)</text>
+<text x="20" y="1819" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.free.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="1808" width="109.48" height="13" fill="#367d81"/>
+<text x="1070" y="1819" font-family="sans-serif" font-size="11">0.32 (72)</text>
+<text x="20" y="1843" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.fused_input × frontier.arrival_state</text>
+<rect x="720" y="1832" width="123.74" height="13" fill="#367d81"/>
+<text x="1070" y="1843" font-family="sans-serif" font-size="11">0.36 (72)</text>
+<text x="20" y="1867" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.revision_projection × frontier.arrival_state</text>
+<rect x="720" y="1856" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="1867" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="1891" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.teacher.input × frontier.arrival_state</text>
+<rect x="720" y="1880" width="161.88" height="13" fill="#367d81"/>
+<text x="1070" y="1891" font-family="sans-serif" font-size="11">0.48 (54)</text>
+<text x="20" y="1915" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.teacher.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="1904" width="123.56" height="13" fill="#367d81"/>
+<text x="1070" y="1915" font-family="sans-serif" font-size="11">0.36 (54)</text>
+<text x="20" y="1939" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.teacher.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="1928" width="137.76" height="13" fill="#367d81"/>
+<text x="1070" y="1939" font-family="sans-serif" font-size="11">0.41 (54)</text>
+<text x="20" y="1963" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.teacher.state × frontier.arrival_state</text>
+<rect x="720" y="1952" width="152.75" height="13" fill="#367d81"/>
+<text x="1070" y="1963" font-family="sans-serif" font-size="11">0.45 (54)</text>
+<text x="20" y="1987" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.teacher.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="1976" width="131.56" height="13" fill="#367d81"/>
+<text x="1070" y="1987" font-family="sans-serif" font-size="11">0.39 (54)</text>
+<text x="20" y="2011" font-family="sans-serif" font-size="11">081R2-control × Frontier · translator.word × frontier.arrival_state</text>
+<rect x="720" y="2000" width="23.62" height="13" fill="#367d81"/>
+<text x="1070" y="2011" font-family="sans-serif" font-size="11">0.07 (72)</text>
+<text x="20" y="2035" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.ac_projection × academy.pool</text>
+<rect x="720" y="2024" width="312.75" height="13" fill="#367d81"/>
+<text x="1070" y="2035" font-family="sans-serif" font-size="11">0.92 (72)</text>
+<text x="20" y="2059" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.encoder × academy.pool</text>
+<rect x="720" y="2048" width="231.61" height="13" fill="#367d81"/>
+<text x="1070" y="2059" font-family="sans-serif" font-size="11">0.68 (72)</text>
+<text x="20" y="2083" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.encoder.block0 × academy.pool</text>
+<rect x="720" y="2072" width="231.61" height="13" fill="#367d81"/>
+<text x="1070" y="2083" font-family="sans-serif" font-size="11">0.68 (72)</text>
+<text x="20" y="2107" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.free.input × academy.pool</text>
+<rect x="720" y="2096" width="155.35" height="13" fill="#367d81"/>
+<text x="1070" y="2107" font-family="sans-serif" font-size="11">0.46 (72)</text>
+<text x="20" y="2131" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.free.pointer_memory × academy.pool</text>
+<rect x="720" y="2120" width="210.97" height="13" fill="#367d81"/>
+<text x="1070" y="2131" font-family="sans-serif" font-size="11">0.62 (72)</text>
+<text x="20" y="2155" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.free.pointer_query × academy.pool</text>
+<rect x="720" y="2144" width="162.68" height="13" fill="#367d81"/>
+<text x="1070" y="2155" font-family="sans-serif" font-size="11">0.48 (72)</text>
+<text x="20" y="2179" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.free.state × academy.pool</text>
+<rect x="720" y="2168" width="172.53" height="13" fill="#367d81"/>
+<text x="1070" y="2179" font-family="sans-serif" font-size="11">0.51 (72)</text>
+<text x="20" y="2203" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.free.vocab_logits × academy.pool</text>
+<rect x="720" y="2192" width="168.27" height="13" fill="#367d81"/>
+<text x="1070" y="2203" font-family="sans-serif" font-size="11">0.49 (72)</text>
+<text x="20" y="2227" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.fused_input × academy.pool</text>
+<rect x="720" y="2216" width="256.49" height="13" fill="#367d81"/>
+<text x="1070" y="2227" font-family="sans-serif" font-size="11">0.75 (72)</text>
+<text x="20" y="2251" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.revision_projection × academy.pool</text>
+<rect x="720" y="2240" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="2251" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="2275" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.teacher.input × academy.pool</text>
+<rect x="720" y="2264" width="240.44" height="13" fill="#367d81"/>
+<text x="1070" y="2275" font-family="sans-serif" font-size="11">0.71 (54)</text>
+<text x="20" y="2299" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.teacher.pointer_memory × academy.pool</text>
+<rect x="720" y="2288" width="216.81" height="13" fill="#367d81"/>
+<text x="1070" y="2299" font-family="sans-serif" font-size="11">0.64 (54)</text>
+<text x="20" y="2323" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.teacher.pointer_query × academy.pool</text>
+<rect x="720" y="2312" width="194.12" height="13" fill="#367d81"/>
+<text x="1070" y="2323" font-family="sans-serif" font-size="11">0.57 (54)</text>
+<text x="20" y="2347" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.teacher.state × academy.pool</text>
+<rect x="720" y="2336" width="200.99" height="13" fill="#367d81"/>
+<text x="1070" y="2347" font-family="sans-serif" font-size="11">0.59 (54)</text>
+<text x="20" y="2371" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.teacher.vocab_logits × academy.pool</text>
+<rect x="720" y="2360" width="177.59" height="13" fill="#367d81"/>
+<text x="1070" y="2371" font-family="sans-serif" font-size="11">0.52 (54)</text>
+<text x="20" y="2395" font-family="sans-serif" font-size="11">081R2-hard-contrast × Academy · translator.word × academy.pool</text>
+<rect x="720" y="2384" width="177.47" height="13" fill="#367d81"/>
+<text x="1070" y="2395" font-family="sans-serif" font-size="11">0.52 (72)</text>
+<text x="20" y="2419" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.ac_projection × frontier.arrival_state</text>
+<rect x="720" y="2408" width="113.64" height="13" fill="#367d81"/>
+<text x="1070" y="2419" font-family="sans-serif" font-size="11">0.33 (72)</text>
+<text x="20" y="2443" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.encoder × frontier.arrival_state</text>
+<rect x="720" y="2432" width="130.60" height="13" fill="#367d81"/>
+<text x="1070" y="2443" font-family="sans-serif" font-size="11">0.38 (72)</text>
+<text x="20" y="2467" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.encoder.block0 × frontier.arrival_state</text>
+<rect x="720" y="2456" width="130.60" height="13" fill="#367d81"/>
+<text x="1070" y="2467" font-family="sans-serif" font-size="11">0.38 (72)</text>
+<text x="20" y="2491" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.free.input × frontier.arrival_state</text>
+<rect x="720" y="2480" width="69.42" height="13" fill="#367d81"/>
+<text x="1070" y="2491" font-family="sans-serif" font-size="11">0.20 (72)</text>
+<text x="20" y="2515" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.free.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="2504" width="123.82" height="13" fill="#367d81"/>
+<text x="1070" y="2515" font-family="sans-serif" font-size="11">0.36 (72)</text>
+<text x="20" y="2539" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.free.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="2528" width="91.20" height="13" fill="#367d81"/>
+<text x="1070" y="2539" font-family="sans-serif" font-size="11">0.27 (72)</text>
+<text x="20" y="2563" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.free.state × frontier.arrival_state</text>
+<rect x="720" y="2552" width="92.48" height="13" fill="#367d81"/>
+<text x="1070" y="2563" font-family="sans-serif" font-size="11">0.27 (72)</text>
+<text x="20" y="2587" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.free.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="2576" width="106.45" height="13" fill="#367d81"/>
+<text x="1070" y="2587" font-family="sans-serif" font-size="11">0.31 (72)</text>
+<text x="20" y="2611" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.fused_input × frontier.arrival_state</text>
+<rect x="720" y="2600" width="122.25" height="13" fill="#367d81"/>
+<text x="1070" y="2611" font-family="sans-serif" font-size="11">0.36 (72)</text>
+<text x="20" y="2635" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.revision_projection × frontier.arrival_state</text>
+<rect x="720" y="2624" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="2635" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="2659" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.teacher.input × frontier.arrival_state</text>
+<rect x="720" y="2648" width="160.50" height="13" fill="#367d81"/>
+<text x="1070" y="2659" font-family="sans-serif" font-size="11">0.47 (54)</text>
+<text x="20" y="2683" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.teacher.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="2672" width="122.01" height="13" fill="#367d81"/>
+<text x="1070" y="2683" font-family="sans-serif" font-size="11">0.36 (54)</text>
+<text x="20" y="2707" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.teacher.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="2696" width="134.50" height="13" fill="#367d81"/>
+<text x="1070" y="2707" font-family="sans-serif" font-size="11">0.40 (54)</text>
+<text x="20" y="2731" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.teacher.state × frontier.arrival_state</text>
+<rect x="720" y="2720" width="151.40" height="13" fill="#367d81"/>
+<text x="1070" y="2731" font-family="sans-serif" font-size="11">0.45 (54)</text>
+<text x="20" y="2755" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.teacher.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="2744" width="131.59" height="13" fill="#367d81"/>
+<text x="1070" y="2755" font-family="sans-serif" font-size="11">0.39 (54)</text>
+<text x="20" y="2779" font-family="sans-serif" font-size="11">081R2-hard-contrast × Frontier · translator.word × frontier.arrival_state</text>
+<rect x="720" y="2768" width="23.62" height="13" fill="#367d81"/>
+<text x="1070" y="2779" font-family="sans-serif" font-size="11">0.07 (72)</text>
+<text x="20" y="2803" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.ac_projection × academy.pool</text>
+<rect x="720" y="2792" width="314.54" height="13" fill="#367d81"/>
+<text x="1070" y="2803" font-family="sans-serif" font-size="11">0.93 (72)</text>
+<text x="20" y="2827" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.encoder × academy.pool</text>
+<rect x="720" y="2816" width="244.86" height="13" fill="#367d81"/>
+<text x="1070" y="2827" font-family="sans-serif" font-size="11">0.72 (72)</text>
+<text x="20" y="2851" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.encoder.block0 × academy.pool</text>
+<rect x="720" y="2840" width="244.86" height="13" fill="#367d81"/>
+<text x="1070" y="2851" font-family="sans-serif" font-size="11">0.72 (72)</text>
+<text x="20" y="2875" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.free.input × academy.pool</text>
+<rect x="720" y="2864" width="183.41" height="13" fill="#367d81"/>
+<text x="1070" y="2875" font-family="sans-serif" font-size="11">0.54 (72)</text>
+<text x="20" y="2899" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.free.pointer_memory × academy.pool</text>
+<rect x="720" y="2888" width="225.52" height="13" fill="#367d81"/>
+<text x="1070" y="2899" font-family="sans-serif" font-size="11">0.66 (72)</text>
+<text x="20" y="2923" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.free.pointer_query × academy.pool</text>
+<rect x="720" y="2912" width="183.62" height="13" fill="#367d81"/>
+<text x="1070" y="2923" font-family="sans-serif" font-size="11">0.54 (72)</text>
+<text x="20" y="2947" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.free.state × academy.pool</text>
+<rect x="720" y="2936" width="200.41" height="13" fill="#367d81"/>
+<text x="1070" y="2947" font-family="sans-serif" font-size="11">0.59 (72)</text>
+<text x="20" y="2971" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.free.vocab_logits × academy.pool</text>
+<rect x="720" y="2960" width="181.56" height="13" fill="#367d81"/>
+<text x="1070" y="2971" font-family="sans-serif" font-size="11">0.53 (72)</text>
+<text x="20" y="2995" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.fused_input × academy.pool</text>
+<rect x="720" y="2984" width="259.82" height="13" fill="#367d81"/>
+<text x="1070" y="2995" font-family="sans-serif" font-size="11">0.76 (72)</text>
+<text x="20" y="3019" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.revision_projection × academy.pool</text>
+<rect x="720" y="3008" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="3019" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="3043" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.teacher.input × academy.pool</text>
+<rect x="720" y="3032" width="238.45" height="13" fill="#367d81"/>
+<text x="1070" y="3043" font-family="sans-serif" font-size="11">0.70 (54)</text>
+<text x="20" y="3067" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.teacher.pointer_memory × academy.pool</text>
+<rect x="720" y="3056" width="232.61" height="13" fill="#367d81"/>
+<text x="1070" y="3067" font-family="sans-serif" font-size="11">0.68 (54)</text>
+<text x="20" y="3091" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.teacher.pointer_query × academy.pool</text>
+<rect x="720" y="3080" width="188.16" height="13" fill="#367d81"/>
+<text x="1070" y="3091" font-family="sans-serif" font-size="11">0.55 (54)</text>
+<text x="20" y="3115" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.teacher.state × academy.pool</text>
+<rect x="720" y="3104" width="194.19" height="13" fill="#367d81"/>
+<text x="1070" y="3115" font-family="sans-serif" font-size="11">0.57 (54)</text>
+<text x="20" y="3139" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.teacher.vocab_logits × academy.pool</text>
+<rect x="720" y="3128" width="168.28" height="13" fill="#367d81"/>
+<text x="1070" y="3139" font-family="sans-serif" font-size="11">0.49 (54)</text>
+<text x="20" y="3163" font-family="sans-serif" font-size="11">081R2-role-pointer × Academy · translator.word × academy.pool</text>
+<rect x="720" y="3152" width="177.29" height="13" fill="#367d81"/>
+<text x="1070" y="3163" font-family="sans-serif" font-size="11">0.52 (72)</text>
+<text x="20" y="3187" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.ac_projection × frontier.arrival_state</text>
+<rect x="720" y="3176" width="111.07" height="13" fill="#367d81"/>
+<text x="1070" y="3187" font-family="sans-serif" font-size="11">0.33 (72)</text>
+<text x="20" y="3211" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.encoder × frontier.arrival_state</text>
+<rect x="720" y="3200" width="135.46" height="13" fill="#367d81"/>
+<text x="1070" y="3211" font-family="sans-serif" font-size="11">0.40 (72)</text>
+<text x="20" y="3235" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.encoder.block0 × frontier.arrival_state</text>
+<rect x="720" y="3224" width="135.46" height="13" fill="#367d81"/>
+<text x="1070" y="3235" font-family="sans-serif" font-size="11">0.40 (72)</text>
+<text x="20" y="3259" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.free.input × frontier.arrival_state</text>
+<rect x="720" y="3248" width="110.86" height="13" fill="#367d81"/>
+<text x="1070" y="3259" font-family="sans-serif" font-size="11">0.33 (72)</text>
+<text x="20" y="3283" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.free.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="3272" width="131.90" height="13" fill="#367d81"/>
+<text x="1070" y="3283" font-family="sans-serif" font-size="11">0.39 (72)</text>
+<text x="20" y="3307" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.free.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="3296" width="152.52" height="13" fill="#367d81"/>
+<text x="1070" y="3307" font-family="sans-serif" font-size="11">0.45 (72)</text>
+<text x="20" y="3331" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.free.state × frontier.arrival_state</text>
+<rect x="720" y="3320" width="173.40" height="13" fill="#367d81"/>
+<text x="1070" y="3331" font-family="sans-serif" font-size="11">0.51 (72)</text>
+<text x="20" y="3355" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.free.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="3344" width="185.70" height="13" fill="#367d81"/>
+<text x="1070" y="3355" font-family="sans-serif" font-size="11">0.55 (72)</text>
+<text x="20" y="3379" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.fused_input × frontier.arrival_state</text>
+<rect x="720" y="3368" width="124.01" height="13" fill="#367d81"/>
+<text x="1070" y="3379" font-family="sans-serif" font-size="11">0.36 (72)</text>
+<text x="20" y="3403" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.revision_projection × frontier.arrival_state</text>
+<rect x="720" y="3392" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="3403" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="3427" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.teacher.input × frontier.arrival_state</text>
+<rect x="720" y="3416" width="157.40" height="13" fill="#367d81"/>
+<text x="1070" y="3427" font-family="sans-serif" font-size="11">0.46 (54)</text>
+<text x="20" y="3451" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.teacher.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="3440" width="131.02" height="13" fill="#367d81"/>
+<text x="1070" y="3451" font-family="sans-serif" font-size="11">0.39 (54)</text>
+<text x="20" y="3475" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.teacher.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="3464" width="137.52" height="13" fill="#367d81"/>
+<text x="1070" y="3475" font-family="sans-serif" font-size="11">0.40 (54)</text>
+<text x="20" y="3499" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.teacher.state × frontier.arrival_state</text>
+<rect x="720" y="3488" width="162.46" height="13" fill="#367d81"/>
+<text x="1070" y="3499" font-family="sans-serif" font-size="11">0.48 (54)</text>
+<text x="20" y="3523" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.teacher.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="3512" width="148.55" height="13" fill="#367d81"/>
+<text x="1070" y="3523" font-family="sans-serif" font-size="11">0.44 (54)</text>
+<text x="20" y="3547" font-family="sans-serif" font-size="11">081R2-role-pointer × Frontier · translator.word × frontier.arrival_state</text>
+<rect x="720" y="3536" width="23.46" height="13" fill="#367d81"/>
+<text x="1070" y="3547" font-family="sans-serif" font-size="11">0.07 (72)</text>
+<text x="20" y="3571" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.ac_projection × academy.pool</text>
+<rect x="720" y="3560" width="317.47" height="13" fill="#367d81"/>
+<text x="1070" y="3571" font-family="sans-serif" font-size="11">0.93 (72)</text>
+<text x="20" y="3595" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.encoder × academy.pool</text>
+<rect x="720" y="3584" width="246.04" height="13" fill="#367d81"/>
+<text x="1070" y="3595" font-family="sans-serif" font-size="11">0.72 (72)</text>
+<text x="20" y="3619" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.encoder.block0 × academy.pool</text>
+<rect x="720" y="3608" width="246.04" height="13" fill="#367d81"/>
+<text x="1070" y="3619" font-family="sans-serif" font-size="11">0.72 (72)</text>
+<text x="20" y="3643" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.free.input × academy.pool</text>
+<rect x="720" y="3632" width="133.47" height="13" fill="#367d81"/>
+<text x="1070" y="3643" font-family="sans-serif" font-size="11">0.39 (72)</text>
+<text x="20" y="3667" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.free.pointer_memory × academy.pool</text>
+<rect x="720" y="3656" width="219.04" height="13" fill="#367d81"/>
+<text x="1070" y="3667" font-family="sans-serif" font-size="11">0.64 (72)</text>
+<text x="20" y="3691" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.free.pointer_query × academy.pool</text>
+<rect x="720" y="3680" width="166.22" height="13" fill="#367d81"/>
+<text x="1070" y="3691" font-family="sans-serif" font-size="11">0.49 (72)</text>
+<text x="20" y="3715" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.free.state × academy.pool</text>
+<rect x="720" y="3704" width="187.04" height="13" fill="#367d81"/>
+<text x="1070" y="3715" font-family="sans-serif" font-size="11">0.55 (72)</text>
+<text x="20" y="3739" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.free.vocab_logits × academy.pool</text>
+<rect x="720" y="3728" width="182.30" height="13" fill="#367d81"/>
+<text x="1070" y="3739" font-family="sans-serif" font-size="11">0.54 (72)</text>
+<text x="20" y="3763" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.fused_input × academy.pool</text>
+<rect x="720" y="3752" width="262.71" height="13" fill="#367d81"/>
+<text x="1070" y="3763" font-family="sans-serif" font-size="11">0.77 (72)</text>
+<text x="20" y="3787" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.revision_projection × academy.pool</text>
+<rect x="720" y="3776" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="3787" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="3811" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.teacher.input × academy.pool</text>
+<rect x="720" y="3800" width="243.06" height="13" fill="#367d81"/>
+<text x="1070" y="3811" font-family="sans-serif" font-size="11">0.71 (54)</text>
+<text x="20" y="3835" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.teacher.pointer_memory × academy.pool</text>
+<rect x="720" y="3824" width="225.97" height="13" fill="#367d81"/>
+<text x="1070" y="3835" font-family="sans-serif" font-size="11">0.66 (54)</text>
+<text x="20" y="3859" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.teacher.pointer_query × academy.pool</text>
+<rect x="720" y="3848" width="215.54" height="13" fill="#367d81"/>
+<text x="1070" y="3859" font-family="sans-serif" font-size="11">0.63 (54)</text>
+<text x="20" y="3883" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.teacher.state × academy.pool</text>
+<rect x="720" y="3872" width="218.29" height="13" fill="#367d81"/>
+<text x="1070" y="3883" font-family="sans-serif" font-size="11">0.64 (54)</text>
+<text x="20" y="3907" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.teacher.vocab_logits × academy.pool</text>
+<rect x="720" y="3896" width="197.60" height="13" fill="#367d81"/>
+<text x="1070" y="3907" font-family="sans-serif" font-size="11">0.58 (54)</text>
+<text x="20" y="3931" font-family="sans-serif" font-size="11">081R3-control × Academy · translator.word × academy.pool</text>
+<rect x="720" y="3920" width="177.28" height="13" fill="#367d81"/>
+<text x="1070" y="3931" font-family="sans-serif" font-size="11">0.52 (72)</text>
+<text x="20" y="3955" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.ac_projection × frontier.arrival_state</text>
+<rect x="720" y="3944" width="108.27" height="13" fill="#367d81"/>
+<text x="1070" y="3955" font-family="sans-serif" font-size="11">0.32 (72)</text>
+<text x="20" y="3979" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.encoder × frontier.arrival_state</text>
+<rect x="720" y="3968" width="128.44" height="13" fill="#367d81"/>
+<text x="1070" y="3979" font-family="sans-serif" font-size="11">0.38 (72)</text>
+<text x="20" y="4003" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.encoder.block0 × frontier.arrival_state</text>
+<rect x="720" y="3992" width="128.44" height="13" fill="#367d81"/>
+<text x="1070" y="4003" font-family="sans-serif" font-size="11">0.38 (72)</text>
+<text x="20" y="4027" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.free.input × frontier.arrival_state</text>
+<rect x="720" y="4016" width="70.74" height="13" fill="#367d81"/>
+<text x="1070" y="4027" font-family="sans-serif" font-size="11">0.21 (72)</text>
+<text x="20" y="4051" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.free.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="4040" width="122.45" height="13" fill="#367d81"/>
+<text x="1070" y="4051" font-family="sans-serif" font-size="11">0.36 (72)</text>
+<text x="20" y="4075" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.free.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="4064" width="108.98" height="13" fill="#367d81"/>
+<text x="1070" y="4075" font-family="sans-serif" font-size="11">0.32 (72)</text>
+<text x="20" y="4099" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.free.state × frontier.arrival_state</text>
+<rect x="720" y="4088" width="128.68" height="13" fill="#367d81"/>
+<text x="1070" y="4099" font-family="sans-serif" font-size="11">0.38 (72)</text>
+<text x="20" y="4123" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.free.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="4112" width="149.19" height="13" fill="#367d81"/>
+<text x="1070" y="4123" font-family="sans-serif" font-size="11">0.44 (72)</text>
+<text x="20" y="4147" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.fused_input × frontier.arrival_state</text>
+<rect x="720" y="4136" width="117.94" height="13" fill="#367d81"/>
+<text x="1070" y="4147" font-family="sans-serif" font-size="11">0.35 (72)</text>
+<text x="20" y="4171" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.revision_projection × frontier.arrival_state</text>
+<rect x="720" y="4160" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="4171" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="4195" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.teacher.input × frontier.arrival_state</text>
+<rect x="720" y="4184" width="161.41" height="13" fill="#367d81"/>
+<text x="1070" y="4195" font-family="sans-serif" font-size="11">0.47 (54)</text>
+<text x="20" y="4219" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.teacher.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="4208" width="119.95" height="13" fill="#367d81"/>
+<text x="1070" y="4219" font-family="sans-serif" font-size="11">0.35 (54)</text>
+<text x="20" y="4243" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.teacher.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="4232" width="166.09" height="13" fill="#367d81"/>
+<text x="1070" y="4243" font-family="sans-serif" font-size="11">0.49 (54)</text>
+<text x="20" y="4267" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.teacher.state × frontier.arrival_state</text>
+<rect x="720" y="4256" width="176.70" height="13" fill="#367d81"/>
+<text x="1070" y="4267" font-family="sans-serif" font-size="11">0.52 (54)</text>
+<text x="20" y="4291" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.teacher.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="4280" width="165.05" height="13" fill="#367d81"/>
+<text x="1070" y="4291" font-family="sans-serif" font-size="11">0.49 (54)</text>
+<text x="20" y="4315" font-family="sans-serif" font-size="11">081R3-control × Frontier · translator.word × frontier.arrival_state</text>
+<rect x="720" y="4304" width="23.44" height="13" fill="#367d81"/>
+<text x="1070" y="4315" font-family="sans-serif" font-size="11">0.07 (72)</text>
+<text x="20" y="4339" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.ac_projection × academy.pool</text>
+<rect x="720" y="4328" width="320.04" height="13" fill="#367d81"/>
+<text x="1070" y="4339" font-family="sans-serif" font-size="11">0.94 (72)</text>
+<text x="20" y="4363" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.encoder × academy.pool</text>
+<rect x="720" y="4352" width="236.73" height="13" fill="#367d81"/>
+<text x="1070" y="4363" font-family="sans-serif" font-size="11">0.70 (72)</text>
+<text x="20" y="4387" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.encoder.block0 × academy.pool</text>
+<rect x="720" y="4376" width="236.73" height="13" fill="#367d81"/>
+<text x="1070" y="4387" font-family="sans-serif" font-size="11">0.70 (72)</text>
+<text x="20" y="4411" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.free.input × academy.pool</text>
+<rect x="720" y="4400" width="142.92" height="13" fill="#367d81"/>
+<text x="1070" y="4411" font-family="sans-serif" font-size="11">0.42 (72)</text>
+<text x="20" y="4435" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.free.pointer_memory × academy.pool</text>
+<rect x="720" y="4424" width="203.56" height="13" fill="#367d81"/>
+<text x="1070" y="4435" font-family="sans-serif" font-size="11">0.60 (72)</text>
+<text x="20" y="4459" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.free.pointer_query × academy.pool</text>
+<rect x="720" y="4448" width="119.36" height="13" fill="#367d81"/>
+<text x="1070" y="4459" font-family="sans-serif" font-size="11">0.35 (72)</text>
+<text x="20" y="4483" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.free.state × academy.pool</text>
+<rect x="720" y="4472" width="139.76" height="13" fill="#367d81"/>
+<text x="1070" y="4483" font-family="sans-serif" font-size="11">0.41 (72)</text>
+<text x="20" y="4507" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.free.vocab_logits × academy.pool</text>
+<rect x="720" y="4496" width="124.46" height="13" fill="#367d81"/>
+<text x="1070" y="4507" font-family="sans-serif" font-size="11">0.37 (72)</text>
+<text x="20" y="4531" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.fused_input × academy.pool</text>
+<rect x="720" y="4520" width="262.90" height="13" fill="#367d81"/>
+<text x="1070" y="4531" font-family="sans-serif" font-size="11">0.77 (72)</text>
+<text x="20" y="4555" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.revision_projection × academy.pool</text>
+<rect x="720" y="4544" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="4555" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="4579" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.teacher.input × academy.pool</text>
+<rect x="720" y="4568" width="241.34" height="13" fill="#367d81"/>
+<text x="1070" y="4579" font-family="sans-serif" font-size="11">0.71 (54)</text>
+<text x="20" y="4603" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.teacher.pointer_memory × academy.pool</text>
+<rect x="720" y="4592" width="206.01" height="13" fill="#367d81"/>
+<text x="1070" y="4603" font-family="sans-serif" font-size="11">0.61 (54)</text>
+<text x="20" y="4627" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.teacher.pointer_query × academy.pool</text>
+<rect x="720" y="4616" width="185.03" height="13" fill="#367d81"/>
+<text x="1070" y="4627" font-family="sans-serif" font-size="11">0.54 (54)</text>
+<text x="20" y="4651" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.teacher.state × academy.pool</text>
+<rect x="720" y="4640" width="206.12" height="13" fill="#367d81"/>
+<text x="1070" y="4651" font-family="sans-serif" font-size="11">0.61 (54)</text>
+<text x="20" y="4675" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.teacher.vocab_logits × academy.pool</text>
+<rect x="720" y="4664" width="162.56" height="13" fill="#367d81"/>
+<text x="1070" y="4675" font-family="sans-serif" font-size="11">0.48 (54)</text>
+<text x="20" y="4699" font-family="sans-serif" font-size="11">081R3-decorrelated × Academy · translator.word × academy.pool</text>
+<rect x="720" y="4688" width="177.23" height="13" fill="#367d81"/>
+<text x="1070" y="4699" font-family="sans-serif" font-size="11">0.52 (72)</text>
+<text x="20" y="4723" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.ac_projection × frontier.arrival_state</text>
+<rect x="720" y="4712" width="99.53" height="13" fill="#367d81"/>
+<text x="1070" y="4723" font-family="sans-serif" font-size="11">0.29 (72)</text>
+<text x="20" y="4747" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.encoder × frontier.arrival_state</text>
+<rect x="720" y="4736" width="104.32" height="13" fill="#367d81"/>
+<text x="1070" y="4747" font-family="sans-serif" font-size="11">0.31 (72)</text>
+<text x="20" y="4771" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.encoder.block0 × frontier.arrival_state</text>
+<rect x="720" y="4760" width="104.32" height="13" fill="#367d81"/>
+<text x="1070" y="4771" font-family="sans-serif" font-size="11">0.31 (72)</text>
+<text x="20" y="4795" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.free.input × frontier.arrival_state</text>
+<rect x="720" y="4784" width="67.60" height="13" fill="#367d81"/>
+<text x="1070" y="4795" font-family="sans-serif" font-size="11">0.20 (72)</text>
+<text x="20" y="4819" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.free.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="4808" width="91.22" height="13" fill="#367d81"/>
+<text x="1070" y="4819" font-family="sans-serif" font-size="11">0.27 (72)</text>
+<text x="20" y="4843" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.free.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="4832" width="40.59" height="13" fill="#367d81"/>
+<text x="1070" y="4843" font-family="sans-serif" font-size="11">0.12 (72)</text>
+<text x="20" y="4867" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.free.state × frontier.arrival_state</text>
+<rect x="720" y="4856" width="52.75" height="13" fill="#367d81"/>
+<text x="1070" y="4867" font-family="sans-serif" font-size="11">0.16 (72)</text>
+<text x="20" y="4891" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.free.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="4880" width="64.63" height="13" fill="#367d81"/>
+<text x="1070" y="4891" font-family="sans-serif" font-size="11">0.19 (72)</text>
+<text x="20" y="4915" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.fused_input × frontier.arrival_state</text>
+<rect x="720" y="4904" width="116.22" height="13" fill="#367d81"/>
+<text x="1070" y="4915" font-family="sans-serif" font-size="11">0.34 (72)</text>
+<text x="20" y="4939" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.revision_projection × frontier.arrival_state</text>
+<rect x="720" y="4928" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="4939" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="4963" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.teacher.input × frontier.arrival_state</text>
+<rect x="720" y="4952" width="159.73" height="13" fill="#367d81"/>
+<text x="1070" y="4963" font-family="sans-serif" font-size="11">0.47 (54)</text>
+<text x="20" y="4987" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.teacher.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="4976" width="83.15" height="13" fill="#367d81"/>
+<text x="1070" y="4987" font-family="sans-serif" font-size="11">0.24 (54)</text>
+<text x="20" y="5011" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.teacher.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="5000" width="88.88" height="13" fill="#367d81"/>
+<text x="1070" y="5011" font-family="sans-serif" font-size="11">0.26 (54)</text>
+<text x="20" y="5035" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.teacher.state × frontier.arrival_state</text>
+<rect x="720" y="5024" width="114.77" height="13" fill="#367d81"/>
+<text x="1070" y="5035" font-family="sans-serif" font-size="11">0.34 (54)</text>
+<text x="20" y="5059" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.teacher.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="5048" width="81.42" height="13" fill="#367d81"/>
+<text x="1070" y="5059" font-family="sans-serif" font-size="11">0.24 (54)</text>
+<text x="20" y="5083" font-family="sans-serif" font-size="11">081R3-decorrelated × Frontier · translator.word × frontier.arrival_state</text>
+<rect x="720" y="5072" width="23.42" height="13" fill="#367d81"/>
+<text x="1070" y="5083" font-family="sans-serif" font-size="11">0.07 (72)</text>
+<text x="20" y="5107" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.ac_projection × academy.pool</text>
+<rect x="720" y="5096" width="307.75" height="13" fill="#367d81"/>
+<text x="1070" y="5107" font-family="sans-serif" font-size="11">0.91 (72)</text>
+<text x="20" y="5131" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.encoder × academy.pool</text>
+<rect x="720" y="5120" width="268.62" height="13" fill="#367d81"/>
+<text x="1070" y="5131" font-family="sans-serif" font-size="11">0.79 (72)</text>
+<text x="20" y="5155" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.encoder.block0 × academy.pool</text>
+<rect x="720" y="5144" width="268.62" height="13" fill="#367d81"/>
+<text x="1070" y="5155" font-family="sans-serif" font-size="11">0.79 (72)</text>
+<text x="20" y="5179" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.free.input × academy.pool</text>
+<rect x="720" y="5168" width="143.13" height="13" fill="#367d81"/>
+<text x="1070" y="5179" font-family="sans-serif" font-size="11">0.42 (72)</text>
+<text x="20" y="5203" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.free.pointer_memory × academy.pool</text>
+<rect x="720" y="5192" width="224.80" height="13" fill="#367d81"/>
+<text x="1070" y="5203" font-family="sans-serif" font-size="11">0.66 (72)</text>
+<text x="20" y="5227" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.free.pointer_query × academy.pool</text>
+<rect x="720" y="5216" width="144.70" height="13" fill="#367d81"/>
+<text x="1070" y="5227" font-family="sans-serif" font-size="11">0.43 (72)</text>
+<text x="20" y="5251" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.free.state × academy.pool</text>
+<rect x="720" y="5240" width="154.68" height="13" fill="#367d81"/>
+<text x="1070" y="5251" font-family="sans-serif" font-size="11">0.45 (72)</text>
+<text x="20" y="5275" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.free.vocab_logits × academy.pool</text>
+<rect x="720" y="5264" width="137.60" height="13" fill="#367d81"/>
+<text x="1070" y="5275" font-family="sans-serif" font-size="11">0.40 (72)</text>
+<text x="20" y="5299" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.fused_input × academy.pool</text>
+<rect x="720" y="5288" width="273.74" height="13" fill="#367d81"/>
+<text x="1070" y="5299" font-family="sans-serif" font-size="11">0.81 (72)</text>
+<text x="20" y="5323" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.revision_projection × academy.pool</text>
+<rect x="720" y="5312" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="5323" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="5347" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.teacher.input × academy.pool</text>
+<rect x="720" y="5336" width="244.82" height="13" fill="#367d81"/>
+<text x="1070" y="5347" font-family="sans-serif" font-size="11">0.72 (54)</text>
+<text x="20" y="5371" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.teacher.pointer_memory × academy.pool</text>
+<rect x="720" y="5360" width="233.67" height="13" fill="#367d81"/>
+<text x="1070" y="5371" font-family="sans-serif" font-size="11">0.69 (54)</text>
+<text x="20" y="5395" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.teacher.pointer_query × academy.pool</text>
+<rect x="720" y="5384" width="215.07" height="13" fill="#367d81"/>
+<text x="1070" y="5395" font-family="sans-serif" font-size="11">0.63 (54)</text>
+<text x="20" y="5419" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.teacher.state × academy.pool</text>
+<rect x="720" y="5408" width="199.27" height="13" fill="#367d81"/>
+<text x="1070" y="5419" font-family="sans-serif" font-size="11">0.59 (54)</text>
+<text x="20" y="5443" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.teacher.vocab_logits × academy.pool</text>
+<rect x="720" y="5432" width="147.54" height="13" fill="#367d81"/>
+<text x="1070" y="5443" font-family="sans-serif" font-size="11">0.43 (54)</text>
+<text x="20" y="5467" font-family="sans-serif" font-size="11">081R3-progressive × Academy · translator.word × academy.pool</text>
+<rect x="720" y="5456" width="177.28" height="13" fill="#367d81"/>
+<text x="1070" y="5467" font-family="sans-serif" font-size="11">0.52 (72)</text>
+<text x="20" y="5491" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.ac_projection × frontier.arrival_state</text>
+<rect x="720" y="5480" width="81.32" height="13" fill="#367d81"/>
+<text x="1070" y="5491" font-family="sans-serif" font-size="11">0.24 (72)</text>
+<text x="20" y="5515" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.encoder × frontier.arrival_state</text>
+<rect x="720" y="5504" width="98.31" height="13" fill="#367d81"/>
+<text x="1070" y="5515" font-family="sans-serif" font-size="11">0.29 (72)</text>
+<text x="20" y="5539" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.encoder.block0 × frontier.arrival_state</text>
+<rect x="720" y="5528" width="98.31" height="13" fill="#367d81"/>
+<text x="1070" y="5539" font-family="sans-serif" font-size="11">0.29 (72)</text>
+<text x="20" y="5563" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.free.input × frontier.arrival_state</text>
+<rect x="720" y="5552" width="53.65" height="13" fill="#367d81"/>
+<text x="1070" y="5563" font-family="sans-serif" font-size="11">0.16 (72)</text>
+<text x="20" y="5587" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.free.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="5576" width="82.73" height="13" fill="#367d81"/>
+<text x="1070" y="5587" font-family="sans-serif" font-size="11">0.24 (72)</text>
+<text x="20" y="5611" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.free.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="5600" width="53.19" height="13" fill="#367d81"/>
+<text x="1070" y="5611" font-family="sans-serif" font-size="11">0.16 (72)</text>
+<text x="20" y="5635" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.free.state × frontier.arrival_state</text>
+<rect x="720" y="5624" width="40.75" height="13" fill="#367d81"/>
+<text x="1070" y="5635" font-family="sans-serif" font-size="11">0.12 (72)</text>
+<text x="20" y="5659" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.free.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="5648" width="47.23" height="13" fill="#367d81"/>
+<text x="1070" y="5659" font-family="sans-serif" font-size="11">0.14 (72)</text>
+<text x="20" y="5683" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.fused_input × frontier.arrival_state</text>
+<rect x="720" y="5672" width="106.63" height="13" fill="#367d81"/>
+<text x="1070" y="5683" font-family="sans-serif" font-size="11">0.31 (72)</text>
+<text x="20" y="5707" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.revision_projection × frontier.arrival_state</text>
+<rect x="720" y="5696" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="5707" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="5731" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.teacher.input × frontier.arrival_state</text>
+<rect x="720" y="5720" width="162.47" height="13" fill="#367d81"/>
+<text x="1070" y="5731" font-family="sans-serif" font-size="11">0.48 (54)</text>
+<text x="20" y="5755" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.teacher.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="5744" width="77.62" height="13" fill="#367d81"/>
+<text x="1070" y="5755" font-family="sans-serif" font-size="11">0.23 (54)</text>
+<text x="20" y="5779" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.teacher.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="5768" width="151.24" height="13" fill="#367d81"/>
+<text x="1070" y="5779" font-family="sans-serif" font-size="11">0.44 (54)</text>
+<text x="20" y="5803" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.teacher.state × frontier.arrival_state</text>
+<rect x="720" y="5792" width="145.01" height="13" fill="#367d81"/>
+<text x="1070" y="5803" font-family="sans-serif" font-size="11">0.43 (54)</text>
+<text x="20" y="5827" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.teacher.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="5816" width="121.69" height="13" fill="#367d81"/>
+<text x="1070" y="5827" font-family="sans-serif" font-size="11">0.36 (54)</text>
+<text x="20" y="5851" font-family="sans-serif" font-size="11">081R3-progressive × Frontier · translator.word × frontier.arrival_state</text>
+<rect x="720" y="5840" width="23.48" height="13" fill="#367d81"/>
+<text x="1070" y="5851" font-family="sans-serif" font-size="11">0.07 (72)</text>
+<text x="20" y="5875" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.ac_projection × academy.pool</text>
+<rect x="720" y="5864" width="317.47" height="13" fill="#367d81"/>
+<text x="1070" y="5875" font-family="sans-serif" font-size="11">0.93 (72)</text>
+<text x="20" y="5899" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.encoder × academy.pool</text>
+<rect x="720" y="5888" width="246.04" height="13" fill="#367d81"/>
+<text x="1070" y="5899" font-family="sans-serif" font-size="11">0.72 (72)</text>
+<text x="20" y="5923" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.encoder.block0 × academy.pool</text>
+<rect x="720" y="5912" width="246.04" height="13" fill="#367d81"/>
+<text x="1070" y="5923" font-family="sans-serif" font-size="11">0.72 (72)</text>
+<text x="20" y="5947" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.free.input × academy.pool</text>
+<rect x="720" y="5936" width="133.47" height="13" fill="#367d81"/>
+<text x="1070" y="5947" font-family="sans-serif" font-size="11">0.39 (72)</text>
+<text x="20" y="5971" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.free.pointer_memory × academy.pool</text>
+<rect x="720" y="5960" width="219.04" height="13" fill="#367d81"/>
+<text x="1070" y="5971" font-family="sans-serif" font-size="11">0.64 (72)</text>
+<text x="20" y="5995" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.free.pointer_query × academy.pool</text>
+<rect x="720" y="5984" width="166.22" height="13" fill="#367d81"/>
+<text x="1070" y="5995" font-family="sans-serif" font-size="11">0.49 (72)</text>
+<text x="20" y="6019" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.free.state × academy.pool</text>
+<rect x="720" y="6008" width="187.04" height="13" fill="#367d81"/>
+<text x="1070" y="6019" font-family="sans-serif" font-size="11">0.55 (72)</text>
+<text x="20" y="6043" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.free.vocab_logits × academy.pool</text>
+<rect x="720" y="6032" width="182.30" height="13" fill="#367d81"/>
+<text x="1070" y="6043" font-family="sans-serif" font-size="11">0.54 (72)</text>
+<text x="20" y="6067" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.fused_input × academy.pool</text>
+<rect x="720" y="6056" width="262.71" height="13" fill="#367d81"/>
+<text x="1070" y="6067" font-family="sans-serif" font-size="11">0.77 (72)</text>
+<text x="20" y="6091" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.revision_projection × academy.pool</text>
+<rect x="720" y="6080" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="6091" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="6115" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.teacher.input × academy.pool</text>
+<rect x="720" y="6104" width="243.06" height="13" fill="#367d81"/>
+<text x="1070" y="6115" font-family="sans-serif" font-size="11">0.71 (54)</text>
+<text x="20" y="6139" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.teacher.pointer_memory × academy.pool</text>
+<rect x="720" y="6128" width="225.97" height="13" fill="#367d81"/>
+<text x="1070" y="6139" font-family="sans-serif" font-size="11">0.66 (54)</text>
+<text x="20" y="6163" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.teacher.pointer_query × academy.pool</text>
+<rect x="720" y="6152" width="215.54" height="13" fill="#367d81"/>
+<text x="1070" y="6163" font-family="sans-serif" font-size="11">0.63 (54)</text>
+<text x="20" y="6187" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.teacher.state × academy.pool</text>
+<rect x="720" y="6176" width="218.29" height="13" fill="#367d81"/>
+<text x="1070" y="6187" font-family="sans-serif" font-size="11">0.64 (54)</text>
+<text x="20" y="6211" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.teacher.vocab_logits × academy.pool</text>
+<rect x="720" y="6200" width="197.60" height="13" fill="#367d81"/>
+<text x="1070" y="6211" font-family="sans-serif" font-size="11">0.58 (54)</text>
+<text x="20" y="6235" font-family="sans-serif" font-size="11">081R3-R1-control × Academy · translator.word × academy.pool</text>
+<rect x="720" y="6224" width="177.28" height="13" fill="#367d81"/>
+<text x="1070" y="6235" font-family="sans-serif" font-size="11">0.52 (72)</text>
+<text x="20" y="6259" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.ac_projection × frontier.arrival_state</text>
+<rect x="720" y="6248" width="108.27" height="13" fill="#367d81"/>
+<text x="1070" y="6259" font-family="sans-serif" font-size="11">0.32 (72)</text>
+<text x="20" y="6283" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.encoder × frontier.arrival_state</text>
+<rect x="720" y="6272" width="128.44" height="13" fill="#367d81"/>
+<text x="1070" y="6283" font-family="sans-serif" font-size="11">0.38 (72)</text>
+<text x="20" y="6307" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.encoder.block0 × frontier.arrival_state</text>
+<rect x="720" y="6296" width="128.44" height="13" fill="#367d81"/>
+<text x="1070" y="6307" font-family="sans-serif" font-size="11">0.38 (72)</text>
+<text x="20" y="6331" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.free.input × frontier.arrival_state</text>
+<rect x="720" y="6320" width="70.74" height="13" fill="#367d81"/>
+<text x="1070" y="6331" font-family="sans-serif" font-size="11">0.21 (72)</text>
+<text x="20" y="6355" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.free.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="6344" width="122.45" height="13" fill="#367d81"/>
+<text x="1070" y="6355" font-family="sans-serif" font-size="11">0.36 (72)</text>
+<text x="20" y="6379" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.free.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="6368" width="108.98" height="13" fill="#367d81"/>
+<text x="1070" y="6379" font-family="sans-serif" font-size="11">0.32 (72)</text>
+<text x="20" y="6403" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.free.state × frontier.arrival_state</text>
+<rect x="720" y="6392" width="128.68" height="13" fill="#367d81"/>
+<text x="1070" y="6403" font-family="sans-serif" font-size="11">0.38 (72)</text>
+<text x="20" y="6427" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.free.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="6416" width="149.19" height="13" fill="#367d81"/>
+<text x="1070" y="6427" font-family="sans-serif" font-size="11">0.44 (72)</text>
+<text x="20" y="6451" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.fused_input × frontier.arrival_state</text>
+<rect x="720" y="6440" width="117.94" height="13" fill="#367d81"/>
+<text x="1070" y="6451" font-family="sans-serif" font-size="11">0.35 (72)</text>
+<text x="20" y="6475" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.revision_projection × frontier.arrival_state</text>
+<rect x="720" y="6464" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="6475" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="6499" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.teacher.input × frontier.arrival_state</text>
+<rect x="720" y="6488" width="161.41" height="13" fill="#367d81"/>
+<text x="1070" y="6499" font-family="sans-serif" font-size="11">0.47 (54)</text>
+<text x="20" y="6523" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.teacher.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="6512" width="119.95" height="13" fill="#367d81"/>
+<text x="1070" y="6523" font-family="sans-serif" font-size="11">0.35 (54)</text>
+<text x="20" y="6547" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.teacher.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="6536" width="166.09" height="13" fill="#367d81"/>
+<text x="1070" y="6547" font-family="sans-serif" font-size="11">0.49 (54)</text>
+<text x="20" y="6571" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.teacher.state × frontier.arrival_state</text>
+<rect x="720" y="6560" width="176.70" height="13" fill="#367d81"/>
+<text x="1070" y="6571" font-family="sans-serif" font-size="11">0.52 (54)</text>
+<text x="20" y="6595" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.teacher.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="6584" width="165.05" height="13" fill="#367d81"/>
+<text x="1070" y="6595" font-family="sans-serif" font-size="11">0.49 (54)</text>
+<text x="20" y="6619" font-family="sans-serif" font-size="11">081R3-R1-control × Frontier · translator.word × frontier.arrival_state</text>
+<rect x="720" y="6608" width="23.44" height="13" fill="#367d81"/>
+<text x="1070" y="6619" font-family="sans-serif" font-size="11">0.07 (72)</text>
+<text x="20" y="6643" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.ac_projection × academy.pool</text>
+<rect x="720" y="6632" width="313.50" height="13" fill="#367d81"/>
+<text x="1070" y="6643" font-family="sans-serif" font-size="11">0.92 (72)</text>
+<text x="20" y="6667" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.encoder × academy.pool</text>
+<rect x="720" y="6656" width="255.79" height="13" fill="#367d81"/>
+<text x="1070" y="6667" font-family="sans-serif" font-size="11">0.75 (72)</text>
+<text x="20" y="6691" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.encoder.block0 × academy.pool</text>
+<rect x="720" y="6680" width="255.79" height="13" fill="#367d81"/>
+<text x="1070" y="6691" font-family="sans-serif" font-size="11">0.75 (72)</text>
+<text x="20" y="6715" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.free.input × academy.pool</text>
+<rect x="720" y="6704" width="120.26" height="13" fill="#367d81"/>
+<text x="1070" y="6715" font-family="sans-serif" font-size="11">0.35 (72)</text>
+<text x="20" y="6739" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.free.pointer_memory × academy.pool</text>
+<rect x="720" y="6728" width="221.51" height="13" fill="#367d81"/>
+<text x="1070" y="6739" font-family="sans-serif" font-size="11">0.65 (72)</text>
+<text x="20" y="6763" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.free.pointer_query × academy.pool</text>
+<rect x="720" y="6752" width="98.87" height="13" fill="#367d81"/>
+<text x="1070" y="6763" font-family="sans-serif" font-size="11">0.29 (72)</text>
+<text x="20" y="6787" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.free.state × academy.pool</text>
+<rect x="720" y="6776" width="147.20" height="13" fill="#367d81"/>
+<text x="1070" y="6787" font-family="sans-serif" font-size="11">0.43 (72)</text>
+<text x="20" y="6811" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.free.vocab_logits × academy.pool</text>
+<rect x="720" y="6800" width="168.84" height="13" fill="#367d81"/>
+<text x="1070" y="6811" font-family="sans-serif" font-size="11">0.50 (72)</text>
+<text x="20" y="6835" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.fused_input × academy.pool</text>
+<rect x="720" y="6824" width="264.18" height="13" fill="#367d81"/>
+<text x="1070" y="6835" font-family="sans-serif" font-size="11">0.78 (72)</text>
+<text x="20" y="6859" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.revision_projection × academy.pool</text>
+<rect x="720" y="6848" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="6859" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="6883" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.teacher.input × academy.pool</text>
+<rect x="720" y="6872" width="248.11" height="13" fill="#367d81"/>
+<text x="1070" y="6883" font-family="sans-serif" font-size="11">0.73 (54)</text>
+<text x="20" y="6907" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.teacher.pointer_memory × academy.pool</text>
+<rect x="720" y="6896" width="231.82" height="13" fill="#367d81"/>
+<text x="1070" y="6907" font-family="sans-serif" font-size="11">0.68 (54)</text>
+<text x="20" y="6931" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.teacher.pointer_query × academy.pool</text>
+<rect x="720" y="6920" width="226.77" height="13" fill="#367d81"/>
+<text x="1070" y="6931" font-family="sans-serif" font-size="11">0.67 (54)</text>
+<text x="20" y="6955" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.teacher.state × academy.pool</text>
+<rect x="720" y="6944" width="231.26" height="13" fill="#367d81"/>
+<text x="1070" y="6955" font-family="sans-serif" font-size="11">0.68 (54)</text>
+<text x="20" y="6979" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.teacher.vocab_logits × academy.pool</text>
+<rect x="720" y="6968" width="191.12" height="13" fill="#367d81"/>
+<text x="1070" y="6979" font-family="sans-serif" font-size="11">0.56 (54)</text>
+<text x="20" y="7003" font-family="sans-serif" font-size="11">081R3-R1-progressive × Academy · translator.word × academy.pool</text>
+<rect x="720" y="6992" width="177.33" height="13" fill="#367d81"/>
+<text x="1070" y="7003" font-family="sans-serif" font-size="11">0.52 (72)</text>
+<text x="20" y="7027" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.ac_projection × frontier.arrival_state</text>
+<rect x="720" y="7016" width="87.52" height="13" fill="#367d81"/>
+<text x="1070" y="7027" font-family="sans-serif" font-size="11">0.26 (72)</text>
+<text x="20" y="7051" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.encoder × frontier.arrival_state</text>
+<rect x="720" y="7040" width="110.61" height="13" fill="#367d81"/>
+<text x="1070" y="7051" font-family="sans-serif" font-size="11">0.33 (72)</text>
+<text x="20" y="7075" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.encoder.block0 × frontier.arrival_state</text>
+<rect x="720" y="7064" width="110.61" height="13" fill="#367d81"/>
+<text x="1070" y="7075" font-family="sans-serif" font-size="11">0.33 (72)</text>
+<text x="20" y="7099" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.free.input × frontier.arrival_state</text>
+<rect x="720" y="7088" width="49.45" height="13" fill="#367d81"/>
+<text x="1070" y="7099" font-family="sans-serif" font-size="11">0.15 (72)</text>
+<text x="20" y="7123" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.free.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="7112" width="111.74" height="13" fill="#367d81"/>
+<text x="1070" y="7123" font-family="sans-serif" font-size="11">0.33 (72)</text>
+<text x="20" y="7147" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.free.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="7136" width="65.99" height="13" fill="#367d81"/>
+<text x="1070" y="7147" font-family="sans-serif" font-size="11">0.19 (72)</text>
+<text x="20" y="7171" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.free.state × frontier.arrival_state</text>
+<rect x="720" y="7160" width="67.13" height="13" fill="#367d81"/>
+<text x="1070" y="7171" font-family="sans-serif" font-size="11">0.20 (72)</text>
+<text x="20" y="7195" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.free.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="7184" width="102.48" height="13" fill="#367d81"/>
+<text x="1070" y="7195" font-family="sans-serif" font-size="11">0.30 (72)</text>
+<text x="20" y="7219" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.fused_input × frontier.arrival_state</text>
+<rect x="720" y="7208" width="104.32" height="13" fill="#367d81"/>
+<text x="1070" y="7219" font-family="sans-serif" font-size="11">0.31 (72)</text>
+<text x="20" y="7243" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.revision_projection × frontier.arrival_state</text>
+<rect x="720" y="7232" width="0.00" height="13" fill="#367d81"/>
+<text x="1070" y="7243" font-family="sans-serif" font-size="11">0.00 (72)</text>
+<text x="20" y="7267" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.teacher.input × frontier.arrival_state</text>
+<rect x="720" y="7256" width="165.55" height="13" fill="#367d81"/>
+<text x="1070" y="7267" font-family="sans-serif" font-size="11">0.49 (54)</text>
+<text x="20" y="7291" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.teacher.pointer_memory × frontier.arrival_state</text>
+<rect x="720" y="7280" width="105.29" height="13" fill="#367d81"/>
+<text x="1070" y="7291" font-family="sans-serif" font-size="11">0.31 (54)</text>
+<text x="20" y="7315" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.teacher.pointer_query × frontier.arrival_state</text>
+<rect x="720" y="7304" width="158.21" height="13" fill="#367d81"/>
+<text x="1070" y="7315" font-family="sans-serif" font-size="11">0.47 (54)</text>
+<text x="20" y="7339" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.teacher.state × frontier.arrival_state</text>
+<rect x="720" y="7328" width="163.96" height="13" fill="#367d81"/>
+<text x="1070" y="7339" font-family="sans-serif" font-size="11">0.48 (54)</text>
+<text x="20" y="7363" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.teacher.vocab_logits × frontier.arrival_state</text>
+<rect x="720" y="7352" width="150.61" height="13" fill="#367d81"/>
+<text x="1070" y="7363" font-family="sans-serif" font-size="11">0.44 (54)</text>
+<text x="20" y="7387" font-family="sans-serif" font-size="11">081R3-R1-progressive × Frontier · translator.word × frontier.arrival_state</text>
+<rect x="720" y="7376" width="23.45" height="13" fill="#367d81"/>
+<text x="1070" y="7387" font-family="sans-serif" font-size="11">0.07 (72)</text>
+</svg>

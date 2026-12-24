@@ -1,0 +1,9 @@
+# Curriculum decorrelat
+
+A, B și C folosesc 384 de grafuri tipizate identice între brațe. În 16 exemple comune din familia multiple, păstrăm două cadre distincte de posesie cu aceeași cantitate și doi proprietari. Celelalte exemple își păstrează grafurile R2 și includ argumente comune între posesie, clasă și relații direcționale. Pentru comparația primară folosim A ca martor potrivit. Controlul R2 salvat rămâne referință istorică, deoarece nu conține această completare.
+
+A menține regula istorică pentru formulări. B repartizează echilibrat formulările eligibile în fiecare familie, apoi amestecă repartizarea independent de entități și valori și alege o a doua formulare. C primește exact aceeași mapare graf–formulări ca B. A și B parcurg aceeași secvență fixată de indici semantici. C schimbă ordinea, păstrează o coadă din eșantionul comun și include replay când stadiul curent permite. Rularea C raportează expunerea realizată pentru fiecare exemplu și stadiile blocate. Astfel, diferențele de expunere rămân vizibile dacă o poartă împiedică progresia.
+
+Folosim doar construcții lizibile pe transportul existent și compatibile cu vocabularul înghețat pentru obiectivele directe, inverse și de reconstrucție. În două familii există numai două alegeri comune disponibile. Rămân de cercetat atribuirea de pronume libere, atributele adjectivale deschise și alte intenții decât cele ale contractului 081. Identitățile, obiectele, cantitățile și relațiile sunt câmpurile deschise evaluate aici. Indicii de formulare și grafurile țintă intră numai în authoring, antrenament sau notare.
+
+C progresează prin posesie și negație, relații direcționale și clasificare, cadre multiple, apoi întrebări și incertitudine. Fiecare trecere cere 75% în ambele direcții pe familiile dev corespunzătoare. Cele două cazuri dev per familie limitează precizia acestei porți de cercetare.

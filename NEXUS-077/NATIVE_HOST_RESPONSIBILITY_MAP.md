@@ -1,0 +1,16 @@
+# Native and host responsibilities
+
+| Stage | Implementation and input | Native role | Host role and output | Persistent effect and limit |
+|---|---|---|---|---|
+| Gap | 015G attempt and 015H discover/organize, current memory and formal source inventory | Neural selection runs only when a branch is reached | Observe Missing or execution failures and mark goals unresolved | Study trace. A missing definition and a transient branch failure are different observations. |
+| Investigation | 015G Library.open, 015I discover and IR2 choose/investigate | 015G/015H have no neural provider selection. Later IR2 uses frozen investigators/epistemic data | Allowlisted source in 015G, bounded provider inventory and transport in IR2 | Source provenance and observation journal. The 077 offline replay did not access the network. |
+| Evidence | 015G source_index, IR2 Ledger, IR3 EvidenceMemory | 012R6 scores surviving worlds in compatible later windows | Parse formal declarations, certify observations only against scoped policy and quarantine conflict | Formal source bytes and exact evidence records. No guarantee that arbitrary prose is groundable. |
+| Representation | 015G Parser and Library.import_def | No neural AST authoring | Convert formal definitions into AST, dependency table and source IDs | Candidate executable records. Definition bodies come from the external document. |
+| Verification | 015G evidence, graph_for_mask, Selector and VM | 007, 005R7 and 006 predict branch reachability/stop | Build pattern masks, check execution agreement, interpret AST and bound runtime | Native traces and selector cache. 015H readiness checks execution, while a separate grader checks accuracy. |
+| Consolidation | 015H organize and run | Native execution supplies trial outcomes. It does not decide the commit criterion | Trial copy, reject incomplete trials, serialize and hash successful store | Persistent executable memory with zero weight updates. |
+| Retrieval | 015G VM function lookup, 010 Index, IR3 EvidenceMemory | Neural operators act on retrieved graph/branch data | Exact definition lookup or scoped journal/index lookup | Reload can use records without re-reading source. Associative retrieval and exact formal lookup are distinct. |
+| Composition | 015G VM call stack and 021R1 Composer | Neural branch selection within the VM and capability reachability in 021R1 | VM expands AST calls. 021R1 builds a graph of declared preconditions and effects | Composed computation. 021R1 is an integration capability, not a component of the original 015H curriculum. |
+| Generalization | 015H fresh_questions and reference | Frozen neural branch behavior on new input masks | Select held-out operands after freezing and grade separately | Measured transfer to new inputs within the formal domain. No linguistic claim. |
+
+Source symbols in this table refer to ../nexus015g.py, ../nexus015h.py, ../nexus015i.py, ../nexus015ir2.py, ../nexus015ir3.py, ../nexus010.py and ../nexus021r1.py. The replay's control with identical memory and an exact symbolic selector reached the same score. A native selector is used in the production path under test, but its branch computations did not supply the acquired definitions.
+

@@ -1,0 +1,28 @@
+# Historical translator audit
+
+The selected cognitive parent is **015IR3, run 1797421359369708400**, composed with **021R1, run 1797440035396950500**, using the original 078 loader and 080-C-R3 typed boundary. IR3 reported SYSTEM_GLOBAL_INVESTIGATION_PASS. The 021R1 bounded test returned 32/32. The 080-C-R3 retention report records 640/640 historical matches and 310/312 integrated mathematical results with zero lost. P6 is unresolved. The failed R3 language adapter is a diagnostic control. The original Academy checkpoint is the frozen contextual source. See parent_manifest.json for report and code identities and each owner run's integrity.json for checkpoints actually loaded.
+
+| Lineage and local evidence | Mechanism and limitation |
+|---|---|
+| 017R1, runs 1797433969828620300 and 1797434458009276200 | Compared native decision and latent supervision, with canonical A–P replay. Both runs reported RETENTION_FAILURE. Reuse disjoint semantic evaluation and replay practice. Exclude these weights. |
+| 019, 1797437131451681200 | Association and StudyMemory align typed natural cues to an immutable R6. BOUNDED_INTERFACE_PASS under supplied semantic demonstrations and role scope. |
+| 019R1, 1797437664941403700 | Real R6 relation-token activations support role intervention. 192 study pairs, 48 held-out pairs, 192 behavior cases. Supports compositional transfer in a native role vocabulary with supplied target role geometry. Reuse encode and native probes. |
+| 020, 1797438550401986000 | Factors and Acquisition map into a factorized native activation target. The experiment preserved retention and failed the semantic gate after dev selection at step 800. |
+| 021R1, 1797440035396950500 | Composer.paths uses 005R7/006 Frontier to select reachable capabilities. Its 32/32 establishes typed execution and composition with supplied premises and goals. |
+| 022 and 022R1, 1797441476663800500 and 1797442359489859700 | Encoder, Grounder and GoalGrounder reuse Academy with scoped associations. Partial or absent bidirectional transfer. Cartography used perturbations and activation patching on 150 dev and 150 exam rows, with 922 unlinked scopes. |
+| 023, 1797443090335483300 | Grounding and Subspace compare direct supervision with cognitive consequences. Reported PARTIAL_OR_NO_TRANSFER, with grounding and consequence-advantage gates false and retention true. |
+| 025, 1797445933669700800 | Bridge compares continuous and discrete native surfaces. Continuous arm had 0/128 exact graph, 11/128 native correct despite 128/128 answer-exact. Answer-only scoring hid binding failure. |
+| 025R1, 1797446327132508700 | Binding-guided translation and a learned GRU verbalizer. On dev, exact graph 3/64, typed native 64/64. The saved reverse checkpoint is the one reused by 025R2. |
+| 025R2, 1797446789329701000 | Frozen autoregressive verbalizer plus recognition among an explicit candidate bank. Demonstrates bounded reverse realization and closed-bank re-identification. That setup leaves open English grounding unproven. |
+| 025R3, 1797447213720040600 | Uses frozen contextual encoding and dev-selected fusion of existing representations. Dev baseline 3/64 exact. Fusion experiments retained frozen checks. |
+| 027R1, 1797451129024233200 | Linguistic knowledge journal with evidence requirements. NO_LIVE_ACQUISITION. |
+| 027R3, 1797510036993933800 | Contextual assimilation, prior journals and scoped evidence. PARTIAL_ASSIMILATION, zero neural updates. Reuse its separation between evidence and hypothesis. |
+| 028, 1797511376089154000 and R8/R9 source | Shared sequence transducer reused bidirectionality and copy, used Academy as an auxiliary feature, and achieved PARTIAL_OR_FAIL after 800 updates. R8 adds shape/n-grams and R9 local convolution and pointer marginalization. 081 reuses these components with a different variable-length transport and disjoint lexicons. |
+| 076-E1 and R1 | E1 joint generalization was 3/144 with 0/36 paraphrase groups. R1 separated assessment channels and diagnosed the redundant adder objective. |
+| 076R2 | Frozen 009 verification and R6 second-hop state intervention repaired controlled state errors. Reuse the original feedback_route. Linguistic generalization remains open. |
+| 078 and 079 | 078 acquired 12/12 from typed observations in its scoped task. 079 reused native context for addressing opaque cues and a persistent Journal. Evidence was supplied. These memory keys do not certify new 081 English phrases. |
+| 080-A/B | A planned 64/64 typed sequences and recovered 24/24 perturbations. B raw order was 0/8. This separates structured composition from natural input. |
+| 080-C and R2 | C acquired 12/12 in context, 68/92 fresh executions, 0/12 unseen lexical acquisition and 0/12 on three actions. R2's two locally saved attempts stopped on the missing ir3 import. They supply no post-fix neural result by themselves. |
+| 080-C-R3, 1797714700931871500 | Native typed 24/24, historical raw 0/24. 384 optimizer updates total, 411,691 adapter parameters. Dev entity 0/12 even when quantity and trace were 12/12. Both selected arms used step 1. The archived fold had 0/52 joint for selected arms. Both step-192 checkpoints exist. |
+
+The historical signals support separate tests for copied identity, grammar of the whole graph, native consequences, and independent realization semantics. The R3 learning curves justify testing the hypothesis of narrow decoder alignment, while the checkpoint record leaves step-192 generalization unmeasured. The R3 reassessment command compares each arm at steps 1 and 192 on the original sealed split with its original grader and engine, independently of any 081 training.

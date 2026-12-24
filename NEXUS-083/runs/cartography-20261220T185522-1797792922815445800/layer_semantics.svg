@@ -1,0 +1,825 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="5010" viewBox="0 0 1000 5010">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="28" font-family="sans-serif" font-size="17">Held-out semantic discrimination by representation stage</text>
+<text x="20" y="51" font-family="sans-serif" font-size="12">Equivalent ranks closer than contrast. Global cosine; coverage varies by stage.</text>
+<text x="20" y="90" font-family="sans-serif" font-size="11">Academy · academy.coarse.roles</text>
+<rect x="510" y="78" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="78" width="32.50" height="14" fill="#3679ac"/>
+<text x="914" y="90" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="114" font-family="sans-serif" font-size="11">Academy · academy.fine.roles</text>
+<rect x="510" y="102" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="102" width="16.25" height="14" fill="#3679ac"/>
+<text x="914" y="114" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="138" font-family="sans-serif" font-size="11">Academy · academy.input</text>
+<rect x="510" y="126" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="126" width="32.50" height="14" fill="#3679ac"/>
+<text x="914" y="138" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="162" font-family="sans-serif" font-size="11">Academy · academy.pass1.block0</text>
+<rect x="510" y="150" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="150" width="32.50" height="14" fill="#3679ac"/>
+<text x="914" y="162" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="186" font-family="sans-serif" font-size="11">Academy · academy.pass1.block1</text>
+<rect x="510" y="174" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="174" width="16.25" height="14" fill="#3679ac"/>
+<text x="914" y="186" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="210" font-family="sans-serif" font-size="11">Academy · academy.pass1.block2</text>
+<rect x="510" y="198" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="198" width="48.75" height="14" fill="#3679ac"/>
+<text x="914" y="210" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="234" font-family="sans-serif" font-size="11">Academy · academy.pass1.norm</text>
+<rect x="510" y="222" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="222" width="48.75" height="14" fill="#3679ac"/>
+<text x="914" y="234" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="258" font-family="sans-serif" font-size="11">Academy · academy.pass2.block0</text>
+<rect x="510" y="246" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="246" width="32.50" height="14" fill="#3679ac"/>
+<text x="914" y="258" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="282" font-family="sans-serif" font-size="11">Academy · academy.pass2.block1</text>
+<rect x="510" y="270" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="270" width="48.75" height="14" fill="#3679ac"/>
+<text x="914" y="282" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="306" font-family="sans-serif" font-size="11">Academy · academy.pass2.norm</text>
+<rect x="510" y="294" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="294" width="48.75" height="14" fill="#3679ac"/>
+<text x="914" y="306" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="330" font-family="sans-serif" font-size="11">Academy · academy.pool</text>
+<rect x="510" y="318" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="318" width="48.75" height="14" fill="#3679ac"/>
+<text x="914" y="330" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="354" font-family="sans-serif" font-size="11">Academy · academy.word</text>
+<rect x="510" y="342" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="342" width="32.50" height="14" fill="#3679ac"/>
+<text x="914" y="354" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="378" font-family="sans-serif" font-size="11">Frontier · binding.final_block</text>
+<rect x="510" y="366" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="366" width="156.00" height="14" fill="#24876e"/>
+<text x="914" y="378" font-family="sans-serif" font-size="11">8/20</text>
+<text x="20" y="402" font-family="sans-serif" font-size="11">Frontier · frontier.adjacency</text>
+<rect x="510" y="390" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="390" width="130.00" height="14" fill="#24876e"/>
+<text x="914" y="402" font-family="sans-serif" font-size="11">8/24</text>
+<text x="20" y="426" font-family="sans-serif" font-size="11">Frontier · frontier.arrival_state</text>
+<rect x="510" y="414" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="414" width="130.00" height="14" fill="#24876e"/>
+<text x="914" y="426" font-family="sans-serif" font-size="11">8/24</text>
+<text x="20" y="450" font-family="sans-serif" font-size="11">Frontier · frontier.edge_logits</text>
+<rect x="510" y="438" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="438" width="130.00" height="14" fill="#24876e"/>
+<text x="914" y="450" font-family="sans-serif" font-size="11">8/24</text>
+<text x="20" y="474" font-family="sans-serif" font-size="11">Frontier · frontier.relation_encoder</text>
+<rect x="510" y="462" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="462" width="130.00" height="14" fill="#24876e"/>
+<text x="914" y="474" font-family="sans-serif" font-size="11">8/24</text>
+<text x="20" y="498" font-family="sans-serif" font-size="11">Frontier · frontier.stop_logits</text>
+<rect x="510" y="486" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="486" width="65.00" height="14" fill="#24876e"/>
+<text x="914" y="498" font-family="sans-serif" font-size="11">4/24</text>
+<text x="20" y="522" font-family="sans-serif" font-size="11">Frontier · native.019R1.block1</text>
+<rect x="510" y="510" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="510" width="195.00" height="14" fill="#24876e"/>
+<text x="914" y="522" font-family="sans-serif" font-size="11">2/4</text>
+<text x="20" y="546" font-family="sans-serif" font-size="11">Frontier · native.019R1.embed</text>
+<rect x="510" y="534" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="534" width="0.00" height="14" fill="#24876e"/>
+<text x="914" y="546" font-family="sans-serif" font-size="11">0/4</text>
+<text x="20" y="570" font-family="sans-serif" font-size="11">Frontier · native.019R1.last</text>
+<rect x="510" y="558" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="558" width="195.00" height="14" fill="#24876e"/>
+<text x="914" y="570" font-family="sans-serif" font-size="11">2/4</text>
+<text x="20" y="594" font-family="sans-serif" font-size="11">Frontier · native.R6.final_block</text>
+<rect x="510" y="582" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="582" width="195.00" height="14" fill="#24876e"/>
+<text x="914" y="594" font-family="sans-serif" font-size="11">2/4</text>
+<text x="20" y="618" font-family="sans-serif" font-size="11">Frontier · native.R6.hop_logits</text>
+<rect x="510" y="606" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="606" width="195.00" height="14" fill="#24876e"/>
+<text x="914" y="618" font-family="sans-serif" font-size="11">2/4</text>
+<text x="20" y="642" font-family="sans-serif" font-size="11">Frontier · native.R6.query_input</text>
+<rect x="510" y="630" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="630" width="195.00" height="14" fill="#24876e"/>
+<text x="914" y="642" font-family="sans-serif" font-size="11">2/4</text>
+<text x="20" y="666" font-family="sans-serif" font-size="11">Frontier · verifier.decision</text>
+<rect x="510" y="654" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="654" width="0.00" height="14" fill="#24876e"/>
+<text x="914" y="666" font-family="sans-serif" font-size="11">0/20</text>
+<text x="20" y="690" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.ac_projection</text>
+<rect x="510" y="678" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="678" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="690" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="714" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.encoder</text>
+<rect x="510" y="702" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="702" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="714" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="738" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.encoder.block0</text>
+<rect x="510" y="726" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="726" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="738" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="762" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.free.input</text>
+<rect x="510" y="750" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="750" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="762" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="786" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.free.output_logits</text>
+<rect x="510" y="774" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="774" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="786" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="810" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.free.pointer_logits</text>
+<rect x="510" y="798" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="798" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="810" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="834" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.free.pointer_memory</text>
+<rect x="510" y="822" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="822" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="834" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="858" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.free.pointer_query</text>
+<rect x="510" y="846" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="846" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="858" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="882" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.free.state</text>
+<rect x="510" y="870" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="870" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="882" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="906" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.free.vocab_logits</text>
+<rect x="510" y="894" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="894" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="906" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="930" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.fused_input</text>
+<rect x="510" y="918" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="918" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="930" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="954" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.revision_projection</text>
+<rect x="510" y="942" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="942" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="954" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="978" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.teacher.input</text>
+<rect x="510" y="966" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="966" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="978" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="1002" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.teacher.output_logits</text>
+<rect x="510" y="990" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="990" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1002" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="1026" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.teacher.pointer_logits</text>
+<rect x="510" y="1014" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1014" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1026" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="1050" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.teacher.pointer_memory</text>
+<rect x="510" y="1038" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1038" width="43.33" height="14" fill="#7c579b"/>
+<text x="914" y="1050" font-family="sans-serif" font-size="11">2/18</text>
+<text x="20" y="1074" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.teacher.pointer_query</text>
+<rect x="510" y="1062" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1062" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="1074" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="1098" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.teacher.state</text>
+<rect x="510" y="1086" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1086" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="1098" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="1122" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.teacher.vocab_logits</text>
+<rect x="510" y="1110" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1110" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="1122" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="1146" font-family="sans-serif" font-size="11">081R1-bidirectional · translator.word</text>
+<rect x="510" y="1134" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1134" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1146" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="1170" font-family="sans-serif" font-size="11">081R2-control · translator.ac_projection</text>
+<rect x="510" y="1158" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1158" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="1170" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="1194" font-family="sans-serif" font-size="11">081R2-control · translator.encoder</text>
+<rect x="510" y="1182" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1182" width="16.25" height="14" fill="#7c579b"/>
+<text x="914" y="1194" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="1218" font-family="sans-serif" font-size="11">081R2-control · translator.encoder.block0</text>
+<rect x="510" y="1206" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1206" width="16.25" height="14" fill="#7c579b"/>
+<text x="914" y="1218" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="1242" font-family="sans-serif" font-size="11">081R2-control · translator.free.input</text>
+<rect x="510" y="1230" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1230" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="1242" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="1266" font-family="sans-serif" font-size="11">081R2-control · translator.free.output_logits</text>
+<rect x="510" y="1254" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1254" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1266" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="1290" font-family="sans-serif" font-size="11">081R2-control · translator.free.pointer_logits</text>
+<rect x="510" y="1278" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1278" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1290" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="1314" font-family="sans-serif" font-size="11">081R2-control · translator.free.pointer_memory</text>
+<rect x="510" y="1302" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1302" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="1314" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="1338" font-family="sans-serif" font-size="11">081R2-control · translator.free.pointer_query</text>
+<rect x="510" y="1326" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1326" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="1338" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="1362" font-family="sans-serif" font-size="11">081R2-control · translator.free.state</text>
+<rect x="510" y="1350" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1350" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="1362" font-family="sans-serif" font-size="11">4/24</text>
+<text x="20" y="1386" font-family="sans-serif" font-size="11">081R2-control · translator.free.vocab_logits</text>
+<rect x="510" y="1374" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1374" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="1386" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="1410" font-family="sans-serif" font-size="11">081R2-control · translator.fused_input</text>
+<rect x="510" y="1398" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1398" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="1410" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="1434" font-family="sans-serif" font-size="11">081R2-control · translator.revision_projection</text>
+<rect x="510" y="1422" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1422" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1434" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="1458" font-family="sans-serif" font-size="11">081R2-control · translator.teacher.input</text>
+<rect x="510" y="1446" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1446" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="1458" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="1482" font-family="sans-serif" font-size="11">081R2-control · translator.teacher.output_logits</text>
+<rect x="510" y="1470" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1470" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1482" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="1506" font-family="sans-serif" font-size="11">081R2-control · translator.teacher.pointer_logits</text>
+<rect x="510" y="1494" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1494" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1506" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="1530" font-family="sans-serif" font-size="11">081R2-control · translator.teacher.pointer_memory</text>
+<rect x="510" y="1518" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1518" width="43.33" height="14" fill="#7c579b"/>
+<text x="914" y="1530" font-family="sans-serif" font-size="11">2/18</text>
+<text x="20" y="1554" font-family="sans-serif" font-size="11">081R2-control · translator.teacher.pointer_query</text>
+<rect x="510" y="1542" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1542" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="1554" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="1578" font-family="sans-serif" font-size="11">081R2-control · translator.teacher.state</text>
+<rect x="510" y="1566" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1566" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="1578" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="1602" font-family="sans-serif" font-size="11">081R2-control · translator.teacher.vocab_logits</text>
+<rect x="510" y="1590" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1590" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="1602" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="1626" font-family="sans-serif" font-size="11">081R2-control · translator.word</text>
+<rect x="510" y="1614" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1614" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1626" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="1650" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.ac_projection</text>
+<rect x="510" y="1638" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1638" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="1650" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="1674" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.encoder</text>
+<rect x="510" y="1662" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1662" width="16.25" height="14" fill="#7c579b"/>
+<text x="914" y="1674" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="1698" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.encoder.block0</text>
+<rect x="510" y="1686" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1686" width="16.25" height="14" fill="#7c579b"/>
+<text x="914" y="1698" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="1722" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.free.input</text>
+<rect x="510" y="1710" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1710" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="1722" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="1746" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.free.output_logits</text>
+<rect x="510" y="1734" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1734" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1746" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="1770" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.free.pointer_logits</text>
+<rect x="510" y="1758" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1758" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1770" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="1794" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.free.pointer_memory</text>
+<rect x="510" y="1782" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1782" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="1794" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="1818" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.free.pointer_query</text>
+<rect x="510" y="1806" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1806" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="1818" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="1842" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.free.state</text>
+<rect x="510" y="1830" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1830" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="1842" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="1866" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.free.vocab_logits</text>
+<rect x="510" y="1854" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1854" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="1866" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="1890" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.fused_input</text>
+<rect x="510" y="1878" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1878" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="1890" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="1914" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.revision_projection</text>
+<rect x="510" y="1902" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1902" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1914" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="1938" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.teacher.input</text>
+<rect x="510" y="1926" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1926" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="1938" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="1962" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.teacher.output_logits</text>
+<rect x="510" y="1950" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1950" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1962" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="1986" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.teacher.pointer_logits</text>
+<rect x="510" y="1974" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1974" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="1986" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="2010" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.teacher.pointer_memory</text>
+<rect x="510" y="1998" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="1998" width="43.33" height="14" fill="#7c579b"/>
+<text x="914" y="2010" font-family="sans-serif" font-size="11">2/18</text>
+<text x="20" y="2034" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.teacher.pointer_query</text>
+<rect x="510" y="2022" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2022" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="2034" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="2058" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.teacher.state</text>
+<rect x="510" y="2046" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2046" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="2058" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="2082" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.teacher.vocab_logits</text>
+<rect x="510" y="2070" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2070" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="2082" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="2106" font-family="sans-serif" font-size="11">081R2-hard-contrast · translator.word</text>
+<rect x="510" y="2094" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2094" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2106" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="2130" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.ac_projection</text>
+<rect x="510" y="2118" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2118" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="2130" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="2154" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.encoder</text>
+<rect x="510" y="2142" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2142" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="2154" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="2178" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.encoder.block0</text>
+<rect x="510" y="2166" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2166" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="2178" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="2202" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.free.input</text>
+<rect x="510" y="2190" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2190" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="2202" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="2226" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.free.output_logits</text>
+<rect x="510" y="2214" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2214" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2226" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="2250" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.free.pointer_logits</text>
+<rect x="510" y="2238" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2238" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2250" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="2274" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.free.pointer_memory</text>
+<rect x="510" y="2262" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2262" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="2274" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="2298" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.free.pointer_query</text>
+<rect x="510" y="2286" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2286" width="113.75" height="14" fill="#7c579b"/>
+<text x="914" y="2298" font-family="sans-serif" font-size="11">7/24</text>
+<text x="20" y="2322" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.free.state</text>
+<rect x="510" y="2310" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2310" width="97.50" height="14" fill="#7c579b"/>
+<text x="914" y="2322" font-family="sans-serif" font-size="11">6/24</text>
+<text x="20" y="2346" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.free.vocab_logits</text>
+<rect x="510" y="2334" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2334" width="97.50" height="14" fill="#7c579b"/>
+<text x="914" y="2346" font-family="sans-serif" font-size="11">6/24</text>
+<text x="20" y="2370" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.fused_input</text>
+<rect x="510" y="2358" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2358" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="2370" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="2394" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.revision_projection</text>
+<rect x="510" y="2382" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2382" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2394" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="2418" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.teacher.input</text>
+<rect x="510" y="2406" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2406" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="2418" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="2442" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.teacher.output_logits</text>
+<rect x="510" y="2430" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2430" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2442" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="2466" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.teacher.pointer_logits</text>
+<rect x="510" y="2454" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2454" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2466" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="2490" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.teacher.pointer_memory</text>
+<rect x="510" y="2478" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2478" width="43.33" height="14" fill="#7c579b"/>
+<text x="914" y="2490" font-family="sans-serif" font-size="11">2/18</text>
+<text x="20" y="2514" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.teacher.pointer_query</text>
+<rect x="510" y="2502" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2502" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="2514" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="2538" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.teacher.state</text>
+<rect x="510" y="2526" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2526" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="2538" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="2562" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.teacher.vocab_logits</text>
+<rect x="510" y="2550" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2550" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="2562" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="2586" font-family="sans-serif" font-size="11">081R2-role-pointer · translator.word</text>
+<rect x="510" y="2574" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2574" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2586" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="2610" font-family="sans-serif" font-size="11">081R3-control · translator.ac_projection</text>
+<rect x="510" y="2598" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2598" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="2610" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="2634" font-family="sans-serif" font-size="11">081R3-control · translator.encoder</text>
+<rect x="510" y="2622" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2622" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="2634" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="2658" font-family="sans-serif" font-size="11">081R3-control · translator.encoder.block0</text>
+<rect x="510" y="2646" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2646" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="2658" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="2682" font-family="sans-serif" font-size="11">081R3-control · translator.free.input</text>
+<rect x="510" y="2670" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2670" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="2682" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="2706" font-family="sans-serif" font-size="11">081R3-control · translator.free.output_logits</text>
+<rect x="510" y="2694" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2694" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2706" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="2730" font-family="sans-serif" font-size="11">081R3-control · translator.free.pointer_logits</text>
+<rect x="510" y="2718" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2718" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2730" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="2754" font-family="sans-serif" font-size="11">081R3-control · translator.free.pointer_memory</text>
+<rect x="510" y="2742" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2742" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="2754" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="2778" font-family="sans-serif" font-size="11">081R3-control · translator.free.pointer_query</text>
+<rect x="510" y="2766" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2766" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="2778" font-family="sans-serif" font-size="11">4/24</text>
+<text x="20" y="2802" font-family="sans-serif" font-size="11">081R3-control · translator.free.state</text>
+<rect x="510" y="2790" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2790" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="2802" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="2826" font-family="sans-serif" font-size="11">081R3-control · translator.free.vocab_logits</text>
+<rect x="510" y="2814" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2814" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="2826" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="2850" font-family="sans-serif" font-size="11">081R3-control · translator.fused_input</text>
+<rect x="510" y="2838" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2838" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="2850" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="2874" font-family="sans-serif" font-size="11">081R3-control · translator.revision_projection</text>
+<rect x="510" y="2862" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2862" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2874" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="2898" font-family="sans-serif" font-size="11">081R3-control · translator.teacher.input</text>
+<rect x="510" y="2886" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2886" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="2898" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="2922" font-family="sans-serif" font-size="11">081R3-control · translator.teacher.output_logits</text>
+<rect x="510" y="2910" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2910" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2922" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="2946" font-family="sans-serif" font-size="11">081R3-control · translator.teacher.pointer_logits</text>
+<rect x="510" y="2934" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2934" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="2946" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="2970" font-family="sans-serif" font-size="11">081R3-control · translator.teacher.pointer_memory</text>
+<rect x="510" y="2958" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2958" width="43.33" height="14" fill="#7c579b"/>
+<text x="914" y="2970" font-family="sans-serif" font-size="11">2/18</text>
+<text x="20" y="2994" font-family="sans-serif" font-size="11">081R3-control · translator.teacher.pointer_query</text>
+<rect x="510" y="2982" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="2982" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="2994" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="3018" font-family="sans-serif" font-size="11">081R3-control · translator.teacher.state</text>
+<rect x="510" y="3006" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3006" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="3018" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="3042" font-family="sans-serif" font-size="11">081R3-control · translator.teacher.vocab_logits</text>
+<rect x="510" y="3030" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3030" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="3042" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="3066" font-family="sans-serif" font-size="11">081R3-control · translator.word</text>
+<rect x="510" y="3054" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3054" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3066" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="3090" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.ac_projection</text>
+<rect x="510" y="3078" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3078" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="3090" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="3114" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.encoder</text>
+<rect x="510" y="3102" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3102" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="3114" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="3138" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.encoder.block0</text>
+<rect x="510" y="3126" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3126" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="3138" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="3162" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.free.input</text>
+<rect x="510" y="3150" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3150" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="3162" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="3186" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.free.output_logits</text>
+<rect x="510" y="3174" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3174" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3186" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="3210" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.free.pointer_logits</text>
+<rect x="510" y="3198" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3198" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3210" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="3234" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.free.pointer_memory</text>
+<rect x="510" y="3222" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3222" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="3234" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="3258" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.free.pointer_query</text>
+<rect x="510" y="3246" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3246" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="3258" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="3282" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.free.state</text>
+<rect x="510" y="3270" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3270" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="3282" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="3306" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.free.vocab_logits</text>
+<rect x="510" y="3294" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3294" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="3306" font-family="sans-serif" font-size="11">4/24</text>
+<text x="20" y="3330" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.fused_input</text>
+<rect x="510" y="3318" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3318" width="16.25" height="14" fill="#7c579b"/>
+<text x="914" y="3330" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="3354" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.revision_projection</text>
+<rect x="510" y="3342" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3342" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3354" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="3378" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.teacher.input</text>
+<rect x="510" y="3366" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3366" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="3378" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="3402" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.teacher.output_logits</text>
+<rect x="510" y="3390" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3390" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3402" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="3426" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.teacher.pointer_logits</text>
+<rect x="510" y="3414" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3414" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3426" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="3450" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.teacher.pointer_memory</text>
+<rect x="510" y="3438" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3438" width="43.33" height="14" fill="#7c579b"/>
+<text x="914" y="3450" font-family="sans-serif" font-size="11">2/18</text>
+<text x="20" y="3474" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.teacher.pointer_query</text>
+<rect x="510" y="3462" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3462" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="3474" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="3498" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.teacher.state</text>
+<rect x="510" y="3486" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3486" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="3498" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="3522" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.teacher.vocab_logits</text>
+<rect x="510" y="3510" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3510" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="3522" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="3546" font-family="sans-serif" font-size="11">081R3-decorrelated · translator.word</text>
+<rect x="510" y="3534" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3534" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3546" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="3570" font-family="sans-serif" font-size="11">081R3-progressive · translator.ac_projection</text>
+<rect x="510" y="3558" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3558" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="3570" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="3594" font-family="sans-serif" font-size="11">081R3-progressive · translator.encoder</text>
+<rect x="510" y="3582" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3582" width="16.25" height="14" fill="#7c579b"/>
+<text x="914" y="3594" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="3618" font-family="sans-serif" font-size="11">081R3-progressive · translator.encoder.block0</text>
+<rect x="510" y="3606" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3606" width="16.25" height="14" fill="#7c579b"/>
+<text x="914" y="3618" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="3642" font-family="sans-serif" font-size="11">081R3-progressive · translator.free.input</text>
+<rect x="510" y="3630" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3630" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="3642" font-family="sans-serif" font-size="11">4/24</text>
+<text x="20" y="3666" font-family="sans-serif" font-size="11">081R3-progressive · translator.free.output_logits</text>
+<rect x="510" y="3654" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3654" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3666" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="3690" font-family="sans-serif" font-size="11">081R3-progressive · translator.free.pointer_logits</text>
+<rect x="510" y="3678" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3678" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3690" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="3714" font-family="sans-serif" font-size="11">081R3-progressive · translator.free.pointer_memory</text>
+<rect x="510" y="3702" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3702" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="3714" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="3738" font-family="sans-serif" font-size="11">081R3-progressive · translator.free.pointer_query</text>
+<rect x="510" y="3726" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3726" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="3738" font-family="sans-serif" font-size="11">4/24</text>
+<text x="20" y="3762" font-family="sans-serif" font-size="11">081R3-progressive · translator.free.state</text>
+<rect x="510" y="3750" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3750" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="3762" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="3786" font-family="sans-serif" font-size="11">081R3-progressive · translator.free.vocab_logits</text>
+<rect x="510" y="3774" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3774" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="3786" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="3810" font-family="sans-serif" font-size="11">081R3-progressive · translator.fused_input</text>
+<rect x="510" y="3798" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3798" width="16.25" height="14" fill="#7c579b"/>
+<text x="914" y="3810" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="3834" font-family="sans-serif" font-size="11">081R3-progressive · translator.revision_projection</text>
+<rect x="510" y="3822" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3822" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3834" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="3858" font-family="sans-serif" font-size="11">081R3-progressive · translator.teacher.input</text>
+<rect x="510" y="3846" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3846" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="3858" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="3882" font-family="sans-serif" font-size="11">081R3-progressive · translator.teacher.output_logits</text>
+<rect x="510" y="3870" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3870" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3882" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="3906" font-family="sans-serif" font-size="11">081R3-progressive · translator.teacher.pointer_logits</text>
+<rect x="510" y="3894" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3894" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="3906" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="3930" font-family="sans-serif" font-size="11">081R3-progressive · translator.teacher.pointer_memory</text>
+<rect x="510" y="3918" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3918" width="43.33" height="14" fill="#7c579b"/>
+<text x="914" y="3930" font-family="sans-serif" font-size="11">2/18</text>
+<text x="20" y="3954" font-family="sans-serif" font-size="11">081R3-progressive · translator.teacher.pointer_query</text>
+<rect x="510" y="3942" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3942" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="3954" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="3978" font-family="sans-serif" font-size="11">081R3-progressive · translator.teacher.state</text>
+<rect x="510" y="3966" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3966" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="3978" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="4002" font-family="sans-serif" font-size="11">081R3-progressive · translator.teacher.vocab_logits</text>
+<rect x="510" y="3990" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="3990" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="4002" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="4026" font-family="sans-serif" font-size="11">081R3-progressive · translator.word</text>
+<rect x="510" y="4014" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4014" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4026" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="4050" font-family="sans-serif" font-size="11">081R3-R1-control · translator.ac_projection</text>
+<rect x="510" y="4038" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4038" width="48.75" height="14" fill="#7c579b"/>
+<text x="914" y="4050" font-family="sans-serif" font-size="11">3/24</text>
+<text x="20" y="4074" font-family="sans-serif" font-size="11">081R3-R1-control · translator.encoder</text>
+<rect x="510" y="4062" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4062" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4074" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4098" font-family="sans-serif" font-size="11">081R3-R1-control · translator.encoder.block0</text>
+<rect x="510" y="4086" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4086" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4098" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4122" font-family="sans-serif" font-size="11">081R3-R1-control · translator.free.input</text>
+<rect x="510" y="4110" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4110" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="4122" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="4146" font-family="sans-serif" font-size="11">081R3-R1-control · translator.free.output_logits</text>
+<rect x="510" y="4134" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4134" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4146" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="4170" font-family="sans-serif" font-size="11">081R3-R1-control · translator.free.pointer_logits</text>
+<rect x="510" y="4158" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4158" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4170" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="4194" font-family="sans-serif" font-size="11">081R3-R1-control · translator.free.pointer_memory</text>
+<rect x="510" y="4182" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4182" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4194" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4218" font-family="sans-serif" font-size="11">081R3-R1-control · translator.free.pointer_query</text>
+<rect x="510" y="4206" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4206" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="4218" font-family="sans-serif" font-size="11">4/24</text>
+<text x="20" y="4242" font-family="sans-serif" font-size="11">081R3-R1-control · translator.free.state</text>
+<rect x="510" y="4230" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4230" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="4242" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="4266" font-family="sans-serif" font-size="11">081R3-R1-control · translator.free.vocab_logits</text>
+<rect x="510" y="4254" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4254" width="81.25" height="14" fill="#7c579b"/>
+<text x="914" y="4266" font-family="sans-serif" font-size="11">5/24</text>
+<text x="20" y="4290" font-family="sans-serif" font-size="11">081R3-R1-control · translator.fused_input</text>
+<rect x="510" y="4278" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4278" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4290" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4314" font-family="sans-serif" font-size="11">081R3-R1-control · translator.revision_projection</text>
+<rect x="510" y="4302" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4302" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4314" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="4338" font-family="sans-serif" font-size="11">081R3-R1-control · translator.teacher.input</text>
+<rect x="510" y="4326" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4326" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="4338" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="4362" font-family="sans-serif" font-size="11">081R3-R1-control · translator.teacher.output_logits</text>
+<rect x="510" y="4350" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4350" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4362" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="4386" font-family="sans-serif" font-size="11">081R3-R1-control · translator.teacher.pointer_logits</text>
+<rect x="510" y="4374" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4374" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4386" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="4410" font-family="sans-serif" font-size="11">081R3-R1-control · translator.teacher.pointer_memory</text>
+<rect x="510" y="4398" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4398" width="43.33" height="14" fill="#7c579b"/>
+<text x="914" y="4410" font-family="sans-serif" font-size="11">2/18</text>
+<text x="20" y="4434" font-family="sans-serif" font-size="11">081R3-R1-control · translator.teacher.pointer_query</text>
+<rect x="510" y="4422" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4422" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="4434" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="4458" font-family="sans-serif" font-size="11">081R3-R1-control · translator.teacher.state</text>
+<rect x="510" y="4446" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4446" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="4458" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="4482" font-family="sans-serif" font-size="11">081R3-R1-control · translator.teacher.vocab_logits</text>
+<rect x="510" y="4470" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4470" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="4482" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="4506" font-family="sans-serif" font-size="11">081R3-R1-control · translator.word</text>
+<rect x="510" y="4494" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4494" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4506" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="4530" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.ac_projection</text>
+<rect x="510" y="4518" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4518" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4530" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4554" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.encoder</text>
+<rect x="510" y="4542" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4542" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4554" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4578" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.encoder.block0</text>
+<rect x="510" y="4566" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4566" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4578" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4602" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.free.input</text>
+<rect x="510" y="4590" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4590" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4602" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4626" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.free.output_logits</text>
+<rect x="510" y="4614" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4614" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4626" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="4650" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.free.pointer_logits</text>
+<rect x="510" y="4638" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4638" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4650" font-family="sans-serif" font-size="11">0/12</text>
+<text x="20" y="4674" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.free.pointer_memory</text>
+<rect x="510" y="4662" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4662" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4674" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4698" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.free.pointer_query</text>
+<rect x="510" y="4686" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4686" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4698" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4722" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.free.state</text>
+<rect x="510" y="4710" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4710" width="32.50" height="14" fill="#7c579b"/>
+<text x="914" y="4722" font-family="sans-serif" font-size="11">2/24</text>
+<text x="20" y="4746" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.free.vocab_logits</text>
+<rect x="510" y="4734" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4734" width="16.25" height="14" fill="#7c579b"/>
+<text x="914" y="4746" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="4770" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.fused_input</text>
+<rect x="510" y="4758" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4758" width="16.25" height="14" fill="#7c579b"/>
+<text x="914" y="4770" font-family="sans-serif" font-size="11">1/24</text>
+<text x="20" y="4794" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.revision_projection</text>
+<rect x="510" y="4782" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4782" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4794" font-family="sans-serif" font-size="11">0/24</text>
+<text x="20" y="4818" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.teacher.input</text>
+<rect x="510" y="4806" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4806" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="4818" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="4842" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.teacher.output_logits</text>
+<rect x="510" y="4830" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4830" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4842" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="4866" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.teacher.pointer_logits</text>
+<rect x="510" y="4854" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4854" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4866" font-family="sans-serif" font-size="11">0/10</text>
+<text x="20" y="4890" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.teacher.pointer_memory</text>
+<rect x="510" y="4878" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4878" width="43.33" height="14" fill="#7c579b"/>
+<text x="914" y="4890" font-family="sans-serif" font-size="11">2/18</text>
+<text x="20" y="4914" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.teacher.pointer_query</text>
+<rect x="510" y="4902" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4902" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="4914" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="4938" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.teacher.state</text>
+<rect x="510" y="4926" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4926" width="86.67" height="14" fill="#7c579b"/>
+<text x="914" y="4938" font-family="sans-serif" font-size="11">4/18</text>
+<text x="20" y="4962" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.teacher.vocab_logits</text>
+<rect x="510" y="4950" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4950" width="65.00" height="14" fill="#7c579b"/>
+<text x="914" y="4962" font-family="sans-serif" font-size="11">3/18</text>
+<text x="20" y="4986" font-family="sans-serif" font-size="11">081R3-R1-progressive · translator.word</text>
+<rect x="510" y="4974" width="390" height="14" fill="#e8edf1"/>
+<rect x="510" y="4974" width="0.00" height="14" fill="#7c579b"/>
+<text x="914" y="4986" font-family="sans-serif" font-size="11">0/24</text>
+</svg>

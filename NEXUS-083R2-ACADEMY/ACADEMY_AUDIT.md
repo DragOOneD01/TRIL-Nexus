@@ -1,0 +1,9 @@
+# Audit Academy
+
+Referința este checkpointul selectat R13, rularea Academy cu șase lecții și 980 de actualizări. R13 a raportat F1 relațional 0,7551 la examen și 0,8772 la transfer, cu F1 coreferință 0,7361 la transfer. R10 și R11 au consolidat patru lecții, iar R12 s-a oprit după două. R13 este checkpointul folosit efectiv în cartografia C și alinierea E.
+
+Checkpointul verificat are lățime 192, 6 capete, 3 blocuri plus 2, rang 96, o ramură 1-bit consolidată și nicio ramură plastică activă. Tokenizarea istorică păstrează aparițiile și folosește 4096 de găleți lexicale, prefixe, sufixe și informație ortografică. Checkpointul conține 212 găleți lexicale observate, nu 212 cuvinte distincte. Datele istorice configurate au 640 de documente sintetice per lecție train, 64 per lecție dev, exam și transfer. Nu există optimizer sau scheduler în checkpointul selectat. Noua metodă pornește optimizatoare noi, cu stări persistate separat.
+
+În faza E dev, brațul contextual a nimerit sursa obiectivului în 8/128 selecții și destinația în 0/128; lista de candidați a inclus poziția corectă de destinație în doar 4/128. S-au selectat inclusiv „or” și „directly”. Brațul lexical a avut 0/128 destinații corecte chiar și între candidați, cu „in” ca destinație în 90 de selecții. Evaluatorul și controlul nativ au fost funcționale, iar 081 și martorii rămân documentați în raportul E. Acesta este un blocaj de generalizare și generare a candidaților. Datele nu separă încă aportul educației de limitele readout-ului.
+
+Native Binding 007, 019R1 și 005R7/006 sunt utilizate pentru referințe de instruire, iar 015IR3/021R1 rămâne nucleul. Verificarea și recuperarea 008/009, memoria 010, epistemica 012R6 și achiziția 078–080 intră prin suitele native de retenție. Fazele 083 A–E și controalele 081 rămân dovezi istorice, cu reutilizarea codului E în evaluarea finală.

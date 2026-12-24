@@ -1,0 +1,14 @@
+"""NEXUS-101 cold-exam adapter: fixed 100R1 parser + English-prior reverse."""
+
+from pathlib import Path
+
+import exam094 as _base
+import train094 as _train094
+import train101 as _train101
+
+
+_base.restore = _train101.restore
+_base.parent = _train094.parent
+_base.__file__ = str(Path(__file__).resolve())
+
+examine = _base.examine

@@ -1,0 +1,6 @@
+# 014B validation (CPU)
+
+- Source: R1 composition checkpoint from original user R1 report; placement report 014A verified. No substitute network.
+- 6 new unit tests passed; 290 tests passed in `python -m unittest discover -s tests -p 'test_nexus01*.py'`.
+- Full default budget (512 steps per arm, Dev every 64), seed 140101. Runtime 29.33 s CPU. Category control selected step zero, identity candidate step 384. All three 4480/4480 foundation Exam, zero losses. Identity train descriptions 156/160, held-out named forms 136/160 identity and 147/160 category, new descriptions 10/160 global, 35/160 conditional on true category, 39/160 category, 197/560 paired contrasts, 15/160 exemplar memory. Initial global 1/160, conditional 21/160, pair 126/560, exemplar 14/160. PASS false (3/10), ADVANTAGE true by defined absolute +3 percentage-point comparison; NOT a mastery claim. No automatic promotion.
+- Reduced pilot (128 steps) and nominal run use the same fixed curriculum. No model selection or training using the exam. Not an externally independent benchmark. Data are manually authored; only two descriptions per known sense in Train. No unseen-concept claim. CUDA not run here. Core HLR/Frontier/011 not re-examined; their files are untouched. Full promotion requires a new independent validation after further education.

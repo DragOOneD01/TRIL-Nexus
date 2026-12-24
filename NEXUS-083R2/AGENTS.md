@@ -1,0 +1,3 @@
+# NEXUS-083R2
+
+Apply root AGENTS.md and the immutable versioning protocol. The owner runs integrated measurements and any approved training. Phase A is the released entry point. Keep linguistic fitting, autonomous execution, exploration and nonlinear learning gated on the measured prerequisites. The native experiment may receive typed diagnostic graphs and objectives. Those inputs must stay outside any future autonomous language condition. Keep target keys and grades outside neural inference. Preserve the operating point of 015IR3 and 021R1 with the historical checkpoint manifest. No historical writes.

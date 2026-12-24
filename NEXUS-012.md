@@ -1,0 +1,22 @@
+# NEXUS-012 v0.12.0 — Read-only External Knowledge Gateway
+
+First controlled connection to the public Internet. No model fitting, no autonomous browsing, no changes to prior checkpoints. The 011 factorized parser is pinned to the exact SHA256 from the supplied successful 011 report; 009's four cognitive checkpoints are checked before/after. No additional dependencies.
+
+## Two separate probes
+1. Synthetic restricted HTML: two sources contribute distinct facts; duplicate paraphrase evidence is merged; one-to-one R/S conflicts cause abstention; a newer revision replaces a stale revision from the same source; query instructions and active markup are rejected. Only the local query is allowed to specify operations. All admitted sources have equal standing. Source IDs/revisions are caller metadata, not trusted claims extracted from pages. Each accepted fact retains source ID, revision, original paragraph, confidence and SHA256 of the UTF-8 document. Every graph is new relative to the reconstructed historical datasets, including both 011 exams. The compiled context goes through the 011/010/009 pipeline in clean and injected-error conditions. This is not general truth verification, arbitrary page extraction, or persistent cross-run memory.
+2. Optional real HTTPS: one hard-coded GET to the U.S. Census Bureau 2010 county adjacency TSV. Official layout: https://www.census.gov/geographies/reference-files/2010/geo/county-adjacency.html ; download: https://www2.census.gov/geo/docs/reference/county_adjacency/county_adjacency2010.txt . It is historical geographic adjacency, including water boundaries, NOT road distances or current geography. Strict four-column parsing, continuation rows supported, self-loops removed, full-size and symmetry checks. Six disjoint induced subgraphs (8/12/16 counties, connected and disconnected), 24 ordered pairs each, two edge orders, three budget/policy settings = 864 predictions. Only the extracted public graph enters the frozen frontier and controller; BFS computes the reference after predictions. No semantic parser or typed reasoning on this structured source; no claim of general web comprehension. Store raw file, retrieval metadata, SHA256 and per-prediction name/GEOID mapping. No fallback to synthetic data when the download fails.
+
+## Network boundary
+Network disabled unless --live is supplied. Fixed HTTPS host/path, certificate and hostname validation, public-IP DNS resolution pinned to the connection, no redirects, proxy, cookies, credentials, query parameters, arbitrary URLs or outbound project content. Bounded body (4 MiB), socket timeout, download-loop deadline (not a hard total DNS/TLS/HTTP deadline). Reject unknown content types/compression. No scripts, subprocesses or source-derived actions. This is application-level isolation, not an OS sandbox. Internet traffic exposes ordinary IP and HTTP metadata to the service. No guarantee of source availability. --snapshot PATH evaluates local TSV bytes with unverified origin and cannot certify live access.
+
+## Predeclared gates
+Synthetic documents: >=98% exact context, >=95% exact trace+distance under each condition for distributed/corroborated/updated, zero accepted wrong outputs, all conflicts/instructions/active markup blocked. Real graph: >=95% fixed and adaptive full-budget accuracy; zero wrong outputs at budget 3. Overall pass requires trained checkpoints, all document gates and actual successful --live with all external gates. Default 64 task presentations, 384 document cases, up to 384 cognitive runs across clean/single modes; 864 live graph predictions. Repeated cases/edge orders not independent graphs. No training/calibration on exam. A failure is an experimental finding, not grounds for silent fallback.
+
+## Run (PowerShell, TRIL-Nexus root)
+```
+$py = 'F:\Project Wall-E\components\Geometric-Reasoning\.venv\Scripts\python.exe'
+& $py .\nexus012.py --device cuda --audit-only
+& $py -m unittest discover -s tests -p test_nexus012.py -v
+& $py .\nexus012.py --device cuda --live --run .\runs\NEXUS-012
+```
+Offline-only: omit --live, use a distinct run directory. Replaying a locally downloaded TSV: `--snapshot PATH` instead of `--live`, new directory. No resume implemented; rerun with a fresh directory. Reports contain source, manifest, output hashes, per-document evidence, and external snapshot if retrieved, not checkpoints. `--small` uses random weights and cannot pass. `--audit-only` uses random width-1024 weights without network.

@@ -1,0 +1,3 @@
+# NEXUS-081R3-R1
+
+Apply the root AGENTS.md. Keep NEXUS-081R3 and all historical releases immutable. Only the two pinned original step-512 checkpoints enter the paired research continuation. The 394030-parameter 028R9 translator, objective, Academy and frozen HRL are preserved. Run the existing curriculum replay for each arm. Keep optimizer and RNG streams separate and compare at the common development milestones. Candidate selection uses development data. Research checkpoints are never candidates for the normal continuation or promotion pathway. The owner executes training, examinations and retention. Use only new run directories for artifacts.

@@ -1,0 +1,23 @@
+--- a/PhraseEditTransaction.cpp
++++ b/PhraseEditTransaction.cpp
+@@ -387,5 +387,5 @@
+                 return result;
+             }
+-            if (request.amount == 1.0) break;
++            if (std::abs(request.amount - 1.0) <= 1e-6) break;
+             for (auto& item : tracked) {
+                 if (!selected[item.id]) continue;
+@@ -460,5 +460,5 @@
+                 return result;
+             }
+-            if (request.amount == 1.0) break;
++            if (std::abs(request.amount - 1.0) <= 1e-6) break;
+             double anchor = request.anchorPpq;
+             if (!request.hasAnchor) {
+@@ -485,5 +485,5 @@
+                 return result;
+             }
+-            if (request.amount == 1.0) break;
++            if (std::abs(request.amount - 1.0) <= 1e-6) break;
+             for (auto& item : tracked) {
+                 if (!selected[item.id]) continue;

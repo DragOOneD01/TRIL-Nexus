@@ -1,0 +1,29 @@
+Given: A -> N; P -> C
+Query: start P; forward; 1 step(s).
+Step 1: highest coarse read weight: P -> C (1.000); highest fine read weight: P -> C (1.000); native output: C (softmax 1.000).
+Final native output: C
+
+Given: P -> C; A -> N
+Query: start P; forward; 1 step(s).
+Step 1: highest coarse read weight: P -> C (1.000); highest fine read weight: P -> C (1.000); native output: C (softmax 1.000).
+Final native output: C
+
+Given: A -> N; P -> C
+Query: start C; inverse; 1 step(s).
+Step 1: highest coarse read weight: P -> C (1.000); highest fine read weight: P -> C (1.000); native output: P (softmax 1.000).
+Final native output: P
+
+Given: P -> C; A -> N
+Query: start C; inverse; 1 step(s).
+Step 1: highest coarse read weight: P -> C (1.000); highest fine read weight: P -> C (1.000); native output: P (softmax 1.000).
+Final native output: P
+
+Given: M -> E; F -> J
+Query: start M; forward; 1 step(s).
+Step 1: highest coarse read weight: M -> E (1.000); highest fine read weight: M -> E (1.000); native output: E (softmax 1.000).
+Final native output: E
+
+Given: F -> J; M -> E
+Query: start M; forward; 1 step(s).
+Step 1: highest coarse read weight: M -> E (1.000); highest fine read weight: M -> E (1.000); native output: E (softmax 1.000).
+Final native output: E

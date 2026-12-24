@@ -1,0 +1,3 @@
+# Examen brut de comunicare
+
+Cohorta sintetică sigilată are 72 de enunțuri și contraste, scrise cu construcții și nume separate de study și dev. În modul raw, cererea către traducător conține numai textul și este urmată de execuția nativă a ipotezei produse, cu prefix și Academy obișnuite. Referințele sunt folosite la notare după salvarea predicțiilor. Raportăm separat traducerea tipizată, răspunsul exact cu proprietar, obiect și cantitate, și abținerea pe informație insuficientă. Dacă răspunsul englez rezultat lipsește, urma arată ieșirile native. Compunerile care depășesc transportul 081 sunt marcate separat. La livrare sunt zero cazuri umane independente și zero rezultate noi de comunicare.

@@ -1,0 +1,3 @@
+# NEXUS-081R4
+
+Apply the root AGENTS.md. Keep all earlier source, runs, journals, selections and checkpoints immutable. R4 uses the pinned control-512 and progressive-640 states and the frozen 394030-parameter translator. The public recovery path never reads scoring references, forced-prefix diagnostics or a gold error index. Keep controlled perturbation cases separate from natural first-pass failures. An unresolved reading does not prevent independent typed HRL work. The owner executes cognitive recovery examinations, native reference scoring, reloads and retention. Keep source and outputs in unique versioned paths. A learning pilot requires measured frozen gains and a separate versioned experiment.

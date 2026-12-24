@@ -1,0 +1,7 @@
+# Protocolul de recuperare
+
+Setul sigilat are 72 de cazuri. Cele 40 de cazuri controlate includ 24 de erori injectate, opt controale fără observație decisivă și opt inițial corecte. Fiecare intrare controlată oferă o stare inițială experimentală, iar notarea țintei rămâne separată. Dacă seed-ul nu poate fi copiat din enunț, urma îl marchează drept neinjectat. Cele 32 de cazuri natural-input folosesc decodarea liberă, fără seed sau index al erorii. Sunt enunțuri sintetice noi cu configurații publice de probe. Un examen uman independent nu este disponibil. Contractul de text actual nu susține condiții libere.
+
+Raportăm direct detectarea și localizarea, disponibilitatea țintei în buget, recuperarea, conservarea cadrelor deja corecte, comunicarea completă, modificările nejustificate și abținerea. Comparația include greedy, alternative neurale, 007, 008, 009, compoziție, integrare, fără R6, observații amestecate, observație decisivă retrasă și o regenerare completă într-un singur pas de control. În tratamentele cognitive, nucleul nativ rămâne disponibil pe dovezi independente și în brațele fără selecție cognitivă. Diferența brațelor privește decizia lingvistică.
+
+Pragurile controlate sunt raportate cu denumiri și denominatorii lor. Ele nu echivalează cu promovarea. Dovada câștigului față de greedy și alternativele neurale, retenția și scorurile de recuperare rămân de măsurat. Ponderile sunt înghețate în toate aceste experimente.

@@ -1,0 +1,64 @@
+TRIL-Nexus
+===========
+
+Project: TRIL-Nexus / Project Wall-E
+Author and founder: Drimbe Dragos Nicolae Petrisor
+Copyright (c) 2026 Drimbe Dragos Nicolae Petrisor
+License: GNU Affero General Public License v3.0 only (AGPL-3.0-only)
+
+This repository is an open-source research project. There are no other human
+contributors at the time of this release.
+
+Authorship and development assistance
+-------------------------------------
+Author and founder: Drimbe Dragos Nicolae Petrisor
+Project: TRIL-Nexus / Project Wall-E
+
+Development assistance: ChatGPT for early discussions, ideation and review;
+AI coding assistants for implementation and debugging support. These tools are
+development aids and are not runtime components of TRIL-Nexus. This notice
+does not assert a categorical rule that AI tools never hold or affect rights:
+rights in generated or reused material depend on provenance, applicable
+service terms and applicable law. Drimbe Dragos Nicolae Petrisor claims
+copyright in the project-authored code and documentation to the extent
+permitted by law.
+
+Historical training note
+------------------------
+Some historical experiments used external model supervision (including Qwen)
+during development/training. This is distinct from the current runtime, which
+uses local TRIL models and does not call external LLM inference services as a
+translator, reasoner, teacher or answer generator. External tools and services
+remain subject to their own terms.
+
+Third-party components and data
+-------------------------------
+Third-party dependencies, historical data resources, external models and tools
+remain under their own licenses. See THIRD_PARTY_NOTICES.md for the component
+list and the `licenses/` directory for upstream licence texts and notices,
+including WordNet 3.0, Universal Dependencies English PUD (CC BY-SA 3.0),
+Project Gutenberg texts, historical Qwen/Ollama teacher provenance, optional
+Hugging Face model references, the optional Brave Search provider and the
+archived Coq source snapshot. The AGPL-3.0-only license in LICENSE applies to
+TRIL-Nexus code and documentation authored by the project owner, not to
+third-party components or data.
+
+Source-file notices
+-------------------
+New source files authored by Drimbe Dragos Nicolae Petrisor should carry the
+SPDX identifier:
+
+    SPDX-License-Identifier: AGPL-3.0-only
+
+Existing historical versioned artifacts are preserved read-only; their
+provenance and notices must not be silently altered.
+
+Historical artifacts
+--------------------
+Earlier NEXUS versions, source files, reports, checkpoints, journals and run
+directories are read-only provenance artifacts. They are not silently edited or
+relicensed. The public research snapshot includes the full cognitive source
+tree and the pinned non-sealed run artifacts required by the integrity-checked
+runtime and current audit, as recorded in the release manifest. Private data,
+sealed exams, custodian records, evaluator-private files, credentials and
+personal filesystem paths remain excluded unless separately cleared in writing.

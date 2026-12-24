@@ -1,0 +1,3 @@
+# NEXUS-081R2
+
+Apply the root AGENTS.md. Keep 081R1, its exam and its step-128 checkpoint immutable. The owner runs geometry on live activations, training, examinations and retention. Saved-trace analysis may run without activating the model. Reuse 081R1 inference, R9 Conv-Transformer, Academy, 007/008/009, R6, 021R1 and the integrated 015IR3 runtime. Use development data for selection. Keep the historical, new synthetic and independent human cohorts separate and record any missing cohort. The control must establish insufficient convergence before additional loss terms may run. Candidate weights, optimizer state and diagnostics belong exclusively to new run directories.

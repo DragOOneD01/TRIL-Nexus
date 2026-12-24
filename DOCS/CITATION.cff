@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use TRIL-Nexus in academic work, please cite this repository."
+title: "TRIL-Nexus: an open-source locally running cognitive architecture"
+type: software
+authors:
+  - family-names: "Drimbe"
+    given-names: "Dragos Nicolae Petrisor"
+copyright: "Copyright (c) 2026 Drimbe Dragos Nicolae Petrisor"
+repository-code: "https://github.com/DragOOneD01/TRIL-Nexus"
+url: "https://github.com/DragOOneD01/TRIL-Nexus"
+license: "AGPL-3.0-only"
+version: "0.1.0-research"
+date-released: "2026-12-24"
+keywords:
+  - artificial intelligence
+  - cognitive architecture
+  - open research
+  - locally running AI
+  - compositional generalization
+  - neuro-symbolic
+abstract: >-
+  TRIL-Nexus is a versioned, locally running cognitive architecture within
+  Project Wall-E, founded by Drimbe Dragos Nicolae Petrisor. It combines
+  HLR/HRL and Frontier reasoning, native execution, memory, epistemic
+  investigation, Academy curricula and a compact learned language interface.
+  Current artifacts are research diagnostics with explicit limitations and
+  promotion status NONE.

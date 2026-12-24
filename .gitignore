@@ -1,0 +1,71 @@
+# TRIL-Nexus public snapshot .gitignore
+#
+# Publication decision:
+# - full cognitive source tree and pinned run artifacts/checkpoints are included;
+# - sealed/custodian/evaluator-private material and credentials stay private;
+# - local environments, caches, logs and compressed archives are not committed.
+# - optional Brave Search provider code is included (no API key is stored in the
+#   repository; it reads BRAVE_API_KEY from the environment and fails closed).
+
+# Local Python environments
+.venv/
+.venv-neural/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Private/sealed data that must not be published
+private/
+sealed/
+custodian/
+custodian*.json
+evaluator_private/
+secrets/
+.env
+.env.*
+*.key
+*.pem
+*.p12
+
+# Credentials / local configuration
+credentials.json
+secrets.json
+tokens.json
+api_keys.json
+*.pfx
+*.local
+
+# Local logs and internal release staging files
+*.log
+tests_output.txt
+PRIVATE_RELEASE_EXCLUSIONS.md
+RELEASE_AUDIT_v1.md
+RELEASE_MANIFEST_DRAFT_v1.json
+README-GITHUB.md
+README-GITHUB-v2.md
+LICENSE.txt
+
+# Local run/export archives (individual run files/checkpoints are included)
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+
+# Temporary / build / OS noise
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.ipynb_checkpoints/
+build/
+dist/
+*.egg-info/

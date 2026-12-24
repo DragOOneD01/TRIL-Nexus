@@ -1,0 +1,9 @@
+# Arhitectura nativă de cercetare
+
+Misiunea este un obiectiv tipizat cu orizont doi pe grafuri relaționale. Mediul furnizează patru contracte atomice, cu porturi R și S, fiecare în sens direct și invers. Tipurile și proveniența operațiilor sunt furnizate de dezvoltator. Un program propus este o combinație ordonată a cărei alegere folosește predicțiile runtime-ului, fără o listă de programe câștigătoare.
+
+007 propune legări, 008 le verifică și 009 poate repara urma. Frontier măsoară apropierea ieșirilor către ținta sondei de calibrare sau, după achiziție, către rezultatul observat. 019R1 și probabilitățile native R6 participă la clasarea atomilor. Explorarea Alien preferă legături mai puțin folosite dintre continuările aflate aproape de pragul Frontier al aceleiași propuneri. Această preferință este o regulă experimentală de prezentare a opțiunilor. Selectarea unei explicații rămâne după observații.
+
+012R6 alege observația informativă din patru sonde publice și actualizează compatibilitatea explicațiilor. 021R1 alege contracte de observare, revizuire și reținere. Când toate explicațiile sunt respinse și există capacitate, se poate recompune din rezultatul observat. Dacă lipsește o explicație cu dovezi suficiente, răspunsul rămâne nerezolvat. Un program este reținut doar dacă există consens și el prezice toate observațiile cumpărate, cu cel puțin două achiziții. Certitudinea rămâne condiționată de pool-ul de explicații; verificarea pe probe nevăzute poate infirma un asemenea program.
+
+010 păstrează receptele cu scop exact și ipotezele susținute. Jurnalul evenimentelor păstrează ipotezele respinse și proveniența. Procesul rece încarcă modelele păstrate și jurnalul, refăcând două predicții de transfer și producând o a treia. Gradientele și ponderile nu se modifică. Jurnalul separat de observații nu este furnizat procesului rece ca rezolvator.
