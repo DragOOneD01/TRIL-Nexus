@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: TRIL-Nexus Discussions
+    url: https://github.com/DragOOneD01/TRIL-Nexus/discussions
+    about: General feedback, research ideas and architectural discussions.

@@ -16,6 +16,25 @@ snapshot.
 >
 > **Open research. Equal rights. Independent intelligence.**
 
+## Feedback Wanted
+
+TRIL-Nexus is an open research project. Independent perspectives, constructive criticism, and alternative approaches are strongly encouraged.
+
+We are particularly interested in the following questions:
+
+- How could semantic generalization and compositional language understanding be improved without replacing the native HLR/HRL cognitive backbone with an external LLM?
+- What architectural weaknesses, methodological limitations, or unexplored research directions do you identify?
+- Can the documented experiments be independently reproduced or improved on modest consumer hardware?
+
+You do not need expensive hardware, academic credentials, or corporate affiliation to contribute.
+
+- [GitHub Discussions](https://github.com/DragOOneD01/TRIL-Nexus/discussions) — Research ideas, architectural discussions, and general feedback.
+- [GitHub Issues](https://github.com/DragOOneD01/TRIL-Nexus/issues) — Technical problems, reproduction attempts, and questions.
+
+Negative results and well-founded criticism are just as valuable as successful experiments.
+
+**Open research. Equal rights. Independent intelligence.**
+
 ## Origin and motivation
 
 Before November 2026, I discussed with ChatGPT the potential I would have if I
