@@ -342,3 +342,13 @@ Before a public GitHub release, ensure that:
 - **External references and upstream software:** Python, PyTorch, NumPy,
   NVIDIA/CUDA, the open-source research community, and the historical data
   resources whose licenses are preserved with their respective files.
+
+## Support the Project
+
+Financial support is entirely voluntary and helps cover research, computing resources, infrastructure, and storage costs.
+
+Sponsorship does not grant exclusive access, preferential treatment, additional licensing rights, or control over the project's research direction.
+
+TRIL-Nexus remains equally accessible to everyone, regardless of their financial contribution.
+
+**Open research. Equal rights. Independent intelligence.**
