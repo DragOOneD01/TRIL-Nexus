@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Audit uman — NEXUS-116R2R1</title>
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --card: #fffdf8;
+      --ink: #1f2a2e;
+      --muted: #627277;
+      --line: #d7d1c4;
+      --accent: #215f5b;
+      --accept: #1d6b45;
+      --accept-bg: #e5f4ea;
+      --reject: #9d302d;
+      --reject-bg: #fbe8e6;
+      --warn: #8a4b10;
+      --shadow: 0 10px 30px rgba(31, 42, 46, .08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 16px/1.55 "Segoe UI", system-ui, sans-serif;
+    }
+    .shell { max-width: 850px; margin: 0 auto; padding: 28px 18px 48px; }
+    header { display: flex; justify-content: space-between; gap: 20px; align-items: flex-start; margin-bottom: 18px; }
+    h1 { font-size: 1.45rem; margin: 0 0 6px; letter-spacing: -.01em; }
+    .hint { margin: 0; color: var(--muted); font-size: .92rem; }
+    .progress-wrap { min-width: 155px; padding-top: 3px; }
+    #progressText { font: 600 .92rem/1.2 ui-monospace, Consolas, monospace; text-align: right; margin-bottom: 7px; }
+    .bar { height: 8px; border-radius: 999px; background: #ddd6c8; overflow: hidden; }
+    #progressBar { height: 100%; width: 0%; background: var(--accent); transition: width .2s ease; }
+    .error { margin: 0 0 14px; padding: 10px 12px; border: 1px solid #e3b1aa; background: #fff1ef; color: #7e251d; border-radius: 8px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; box-shadow: var(--shadow); }
+    .item-meta { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 18px; color: var(--muted); font-size: .85rem; }
+    #itemId { font-family: ui-monospace, Consolas, monospace; }
+    #saveState { margin-left: auto; font-size: .82rem; }
+    #saveState.ok { color: var(--accept); }
+    #saveState.pending { color: var(--muted); }
+    #saveState.error { color: var(--reject); }
+    .sentence-block { margin-bottom: 16px; }
+    .label { margin-bottom: 6px; color: var(--muted); font: 600 .76rem/1.2 ui-monospace, Consolas, monospace; letter-spacing: .06em; text-transform: uppercase; }
+    .sentence { padding: 14px 16px; border-radius: 10px; border: 1px solid var(--line); font-size: 1.08rem; }
+    .sentence.gold { background: #f0ece1; }
+    .sentence.candidate { background: #fff; }
+    .decision-row { display: flex; gap: 12px; margin: 22px 0 18px; }
+    .decision { flex: 1; padding: 13px 16px; font: 700 .95rem/1.1 "Segoe UI", system-ui, sans-serif; letter-spacing: .04em; border-radius: 10px; border: 2px solid transparent; cursor: pointer; transition: .15s ease; }
+    .decision:disabled { opacity: .55; cursor: wait; }
+    .decision.accept { color: var(--accept); background: var(--accept-bg); border-color: #b9dcc6; }
+    .decision.accept:hover, .decision.accept.selected { background: var(--accept); color: #fff; border-color: var(--accept); }
+    .decision.reject { color: var(--reject); background: var(--reject-bg); border-color: #e8b6b1; }
+    .decision.reject:hover, .decision.reject.selected { background: var(--reject); color: #fff; border-color: var(--reject); }
+    .notes-label { display: block; margin-bottom: 6px; color: var(--muted); font-size: .88rem; font-weight: 600; }
+    textarea { width: 100%; resize: vertical; min-height: 84px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 9px; background: #fff; color: var(--ink); font: inherit; font-size: .95rem; }
+    textarea:focus { outline: 2px solid rgba(33, 95, 91, .28); border-color: var(--accent); }
+    .notes-actions { margin-top: 9px; display: flex; justify-content: flex-end; }
+    .secondary { border: 1px solid var(--line); background: #f7f3ea; color: var(--ink); padding: 8px 12px; border-radius: 8px; cursor: pointer; font: 600 .84rem/1.2 "Segoe UI", system-ui, sans-serif; }
+    .secondary:hover { border-color: var(--accent); color: var(--accent); }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-top: 18px; }
+    .nav button { padding: 10px 15px; border: 1px solid var(--line); border-radius: 9px; background: #fffdf8; color: var(--ink); cursor: pointer; font: 600 .9rem/1.2 "Segoe UI", system-ui, sans-serif; }
+    .nav button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+    .nav button:disabled { opacity: .4; cursor: default; }
+    #navInfo { color: var(--muted); font-size: .86rem; }
+    @media (max-width: 620px) {
+      header { flex-direction: column; }
+      .progress-wrap { width: 100%; }
+      #progressText { text-align: left; }
+      .card { padding: 18px; }
+      .decision-row { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+<main class="shell">
+  <header>
+    <div>
+      <h1>Audit uman — NEXUS-116R2R1</h1>
+      <p class="hint">Compară propoziția candidat cu referința gold. Etichetele se salvează direct în <code>human-audit.csv</code>.</p>
+    </div>
+    <div class="progress-wrap" aria-live="polite">
+      <div id="progressText">0 / 57</div>
+      <div class="bar"><div id="progressBar"></div></div>
+    </div>
+  </header>
+
+  <div id="error" class="error" hidden role="alert"></div>
+
+  <article class="card" aria-live="polite">
+    <div class="item-meta">
+      <span id="itemCounter">Se încarcă…</span>
+      <span id="itemId"></span>
+      <span id="saveState" class="pending"></span>
+    </div>
+
+    <div class="sentence-block">
+      <div class="label">Gold</div>
+      <div id="goldText" class="sentence gold"></div>
+    </div>
+
+    <div class="sentence-block">
+      <div class="label">Candidat</div>
+      <div id="candidateText" class="sentence candidate"></div>
+    </div>
+
+    <div class="decision-row">
+      <button id="acceptBtn" class="decision accept" type="button">ACCEPT</button>
+      <button id="rejectBtn" class="decision reject" type="button">REJECT</button>
+    </div>
+
+    <label class="notes-label" for="notesInput">Observații opționale</label>
+    <textarea id="notesInput" placeholder="Ex.: schimbă sensul / formă verbală acceptabilă / …"></textarea>
+    <div class="notes-actions">
+      <button id="saveNotesBtn" class="secondary" type="button">Salvează observația</button>
+    </div>
+  </article>
+
+  <nav class="nav" aria-label="Navigare audit">
+    <button id="prevBtn" type="button">← Înapoi</button>
+    <span id="navInfo"></span>
+    <button id="nextBtn" type="button">Înainte →</button>
+  </nav>
+</main>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const state = { items: [], index: 0, saving: false, notesTimer: null };
+
+  function showError(message) {
+    const el = $('error');
+    if (!message) { el.hidden = true; el.textContent = ''; return; }
+    el.hidden = false;
+    el.textContent = message;
+  }
+
+  function setSaveState(text, kind) {
+    const el = $('saveState');
+    el.textContent = text;
+    el.className = kind || '';
+  }
+
+  function item() { return state.items[state.index]; }
+
+  function updateProgress() {
+    const done = state.items.filter(x => x.human_label === 'ACCEPT' || x.human_label === 'REJECT').length;
+    $('progressText').textContent = `${done} / ${state.items.length}`;
+    $('progressBar').style.width = state.items.length ? `${(100 * done / state.items.length).toFixed(1)}%` : '0%';
+  }
+
+  function updateDecision() {
+    const current = item();
+    if (!current) return;
+    $('acceptBtn').classList.toggle('selected', current.human_label === 'ACCEPT');
+    $('rejectBtn').classList.toggle('selected', current.human_label === 'REJECT');
+    $('acceptBtn').setAttribute('aria-pressed', current.human_label === 'ACCEPT');
+    $('rejectBtn').setAttribute('aria-pressed', current.human_label === 'REJECT');
+    const done = state.items.filter(x => x.human_label === 'ACCEPT' || x.human_label === 'REJECT').length;
+    $('navInfo').textContent = `${done} etichetate din ${state.items.length}`;
+  }
+
+  function render() {
+    const current = item();
+    if (!current) return;
+    $('itemCounter').textContent = `Item ${state.index + 1} din ${state.items.length}`;
+    $('itemId').textContent = current.audit_id;
+    $('goldText').textContent = current.gold_text;
+    $('candidateText').textContent = current.candidate_text;
+    $('notesInput').value = current.human_notes || '';
+    $('prevBtn').disabled = state.index === 0 || state.saving;
+    $('nextBtn').disabled = state.index === state.items.length - 1 || state.saving;
+    $('acceptBtn').disabled = state.saving;
+    $('rejectBtn').disabled = state.saving;
+    $('saveNotesBtn').disabled = state.saving;
+    updateProgress();
+    updateDecision();
+  }
+
+  async function save(label, notes) {
+    const current = item();
+    if (!current || state.saving) return;
+    state.saving = true;
+    $('acceptBtn').disabled = true;
+    $('rejectBtn').disabled = true;
+    $('saveNotesBtn').disabled = true;
+    $('prevBtn').disabled = true;
+    $('nextBtn').disabled = true;
+    setSaveState('Se salvează…', 'pending');
+    showError('');
+    try {
+      const response = await fetch('/api/item', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          audit_id: current.audit_id,
+          human_label: label === undefined ? current.human_label || '' : label,
+          human_notes: notes === undefined ? $('notesInput').value : notes
+        })
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || 'Salvarea a eșuat');
+      current.human_label = data.item.human_label;
+      current.human_notes = data.item.human_notes;
+      state.saving = false;
+      setSaveState('Salvat', 'ok');
+      render();
+    } catch (error) {
+      state.saving = false;
+      setSaveState('Eroare la salvare', 'error');
+      showError(error.message || String(error));
+      render();
+    }
+  }
+
+  function go(delta) {
+    const next = state.index + delta;
+    if (next < 0 || next >= state.items.length || state.saving) return;
+    state.index = next;
+    setSaveState('', '');
+    render();
+  }
+
+  async function load() {
+    try {
+      const response = await fetch('/api/items', { cache: 'no-store' });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || 'Nu am putut încărca auditul');
+      state.items = Array.isArray(data.items) ? data.items : [];
+      if (!state.items.length) throw new Error('CSV-ul nu conține intrări');
+      state.index = 0;
+      setSaveState('', '');
+      render();
+    } catch (error) {
+      showError(error.message || String(error));
+      $('itemCounter').textContent = 'Eroare la încărcare';
+    }
+  }
+
+  $('acceptBtn').addEventListener('click', () => save('ACCEPT').catch(() => {}));
+  $('rejectBtn').addEventListener('click', () => save('REJECT').catch(() => {}));
+  $('saveNotesBtn').addEventListener('click', () => save().catch(() => {}));
+  $('prevBtn').addEventListener('click', () => go(-1));
+  $('nextBtn').addEventListener('click', () => go(1));
+  $('notesInput').addEventListener('change', () => {
+    if (!state.saving && item()) save().catch(() => {});
+  });
+  document.addEventListener('keydown', (event) => {
+    if (event.target === $('notesInput')) return;
+    if (event.key === 'ArrowLeft') go(-1);
+    if (event.key === 'ArrowRight') go(1);
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>

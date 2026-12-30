@@ -32,6 +32,9 @@ secrets/
 *.pem
 *.p12
 
+# External reference clones (kept local, never committed)
+external/
+
 # Credentials / local configuration
 credentials.json
 secrets.json

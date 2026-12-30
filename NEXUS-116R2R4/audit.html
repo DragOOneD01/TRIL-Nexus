@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Independent human audit — TRIL-Nexus</title>
+  <style>
+    :root { --bg:#f4f1ea; --card:#fffdf8; --ink:#1f2a2e; --muted:#627277; --line:#d7d1c4; --accent:#215f5b; --good:#1d6b45; --bad:#9d302d; --shadow:0 10px 30px rgba(31,42,46,.08); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 "Segoe UI",system-ui,sans-serif; }
+    .shell { max-width:900px; margin:0 auto; padding:28px 18px 48px; }
+    header { display:flex; justify-content:space-between; gap:20px; align-items:flex-start; margin-bottom:18px; }
+    h1 { font-size:1.45rem; margin:0 0 6px; letter-spacing:-.01em; }
+    .hint { margin:0; color:var(--muted); font-size:.92rem; max-width:650px; }
+    .progress-wrap { min-width:165px; padding-top:3px; }
+    #progressText { font:600 .92rem/1.2 ui-monospace,Consolas,monospace; text-align:right; margin-bottom:7px; }
+    .bar { height:8px; border-radius:999px; background:#ddd6c8; overflow:hidden; }
+    #progressBar { height:100%; width:0%; background:var(--accent); transition:width .2s ease; }
+    .error { margin:0 0 14px; padding:10px 12px; border:1px solid #e3b1aa; background:#fff1ef; color:#7e251d; border-radius:8px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; box-shadow:var(--shadow); }
+    .item-meta { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:18px; color:var(--muted); font-size:.85rem; }
+    #saveState { margin-left:auto; font-size:.82rem; }
+    #saveState.ok { color:var(--good); } #saveState.pending { color:var(--muted); } #saveState.error { color:var(--bad); }
+    .sentence-block { margin-bottom:16px; }
+    .label { margin-bottom:6px; color:var(--muted); font:600 .76rem/1.2 ui-monospace,Consolas,monospace; letter-spacing:.06em; text-transform:uppercase; }
+    .sentence { padding:14px 16px; border-radius:10px; border:1px solid var(--line); font-size:1.08rem; }
+    .sentence.gold { background:#f0ece1; }
+    .sentence.candidate { background:#fff; }
+    .axis { margin-top:18px; }
+    .axis h2 { font-size:.92rem; margin:0 0 4px; }
+    .axis p { margin:0 0 10px; color:var(--muted); font-size:.84rem; }
+    .choices { display:grid; gap:9px; }
+    .choices.semantic { grid-template-columns:repeat(4,minmax(0,1fr)); }
+    .choices.grammar { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .choice { padding:10px 8px; border-radius:9px; border:2px solid var(--line); background:#fff; color:var(--ink); cursor:pointer; font:700 .78rem/1.2 "Segoe UI",system-ui,sans-serif; letter-spacing:.02em; transition:.15s ease; }
+    .choice:hover { border-color:var(--accent); color:var(--accent); }
+    .choice.selected { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .choice.grammatical.selected { background:var(--good); border-color:var(--good); }
+    .choice.malformed.selected { background:var(--bad); border-color:var(--bad); }
+    .notes-label { display:block; margin:20px 0 6px; color:var(--muted); font-size:.88rem; font-weight:600; }
+    textarea { width:100%; resize:vertical; min-height:78px; padding:11px 12px; border:1px solid var(--line); border-radius:9px; background:#fff; color:var(--ink); font:inherit; font-size:.95rem; }
+    textarea:focus { outline:2px solid rgba(33,95,91,.28); border-color:var(--accent); }
+    .notes-actions { margin-top:9px; display:flex; justify-content:flex-end; }
+    .secondary { border:1px solid var(--line); background:#f7f3ea; color:var(--ink); padding:8px 12px; border-radius:8px; cursor:pointer; font:600 .84rem/1.2 "Segoe UI",system-ui,sans-serif; }
+    .secondary:hover { border-color:var(--accent); color:var(--accent); }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:14px; margin-top:18px; }
+    .nav button { padding:10px 15px; border:1px solid var(--line); border-radius:9px; background:#fffdf8; color:var(--ink); cursor:pointer; font:600 .9rem/1.2 "Segoe UI",system-ui,sans-serif; }
+    .nav button:hover:not(:disabled) { border-color:var(--accent); color:var(--accent); }
+    .nav button:disabled { opacity:.4; cursor:default; }
+    #navInfo { color:var(--muted); font-size:.86rem; text-align:center; }
+    @media (max-width:680px) { header{flex-direction:column;} .progress-wrap{width:100%;} #progressText{text-align:left;} .card{padding:18px;} .choices.semantic{grid-template-columns:repeat(2,minmax(0,1fr));} }
+  </style>
+</head>
+<body>
+<main class="shell">
+  <header>
+    <div>
+      <h1>Independent human audit</h1>
+      <p class="hint">Judge the candidate sentence against the gold sentence. Classify <strong>semantic fidelity</strong> and <strong>linguistic correctness</strong> independently. Automated scores are hidden.</p>
+    </div>
+    <div class="progress-wrap" aria-live="polite">
+      <div id="progressText">0 / 57</div>
+      <div class="bar"><div id="progressBar"></div></div>
+    </div>
+  </header>
+
+  <div id="error" class="error" hidden role="alert"></div>
+
+  <article class="card" aria-live="polite">
+    <div class="item-meta">
+      <span id="itemCounter">Loading…</span>
+      <span id="saveState" class="pending"></span>
+    </div>
+
+    <div class="sentence-block">
+      <div class="label">Gold</div>
+      <div id="goldText" class="sentence gold"></div>
+    </div>
+
+    <div class="sentence-block">
+      <div class="label">Candidate</div>
+      <div id="candidateText" class="sentence candidate"></div>
+    </div>
+
+    <section class="axis" aria-labelledby="semanticHeading">
+      <h2 id="semanticHeading">1. Semantic fidelity</h2>
+      <p>Does the candidate preserve the meaning of the gold sentence?</p>
+      <div class="choices semantic" role="group" aria-labelledby="semanticHeading">
+        <button class="choice" data-axis="semantic" data-value="EQUIVALENT" type="button" title="Same meaning, no information loss">EQUIVALENT</button>
+        <button class="choice" data-axis="semantic" data-value="PARTIAL" type="button" title="Compatible meaning, but some information is lost or generalized">PARTIAL</button>
+        <button class="choice" data-axis="semantic" data-value="AMBIGUOUS" type="button" title="Equivalence depends on context or interpretation">AMBIGUOUS</button>
+        <button class="choice" data-axis="semantic" data-value="INCORRECT" type="button" title="Meaning changed or contradicted">INCORRECT</button>
+      </div>
+    </section>
+
+    <section class="axis" aria-labelledby="grammarHeading">
+      <h2 id="grammarHeading">2. Linguistic correctness</h2>
+      <p>Is the candidate sentence grammatically well formed, independently of whether its meaning is correct?</p>
+      <div class="choices grammar" role="group" aria-labelledby="grammarHeading">
+        <button class="choice grammatical" data-axis="grammar" data-value="GRAMMATICAL" type="button">GRAMMATICAL</button>
+        <button class="choice malformed" data-axis="grammar" data-value="MALFORMED" type="button">MALFORMED</button>
+      </div>
+    </section>
+
+    <label class="notes-label" for="notesInput">Optional notes</label>
+    <textarea id="notesInput" placeholder="Example: loses the keeping/possession distinction / ungrammatical number agreement / …"></textarea>
+    <div class="notes-actions">
+      <button id="saveNotesBtn" class="secondary" type="button">Save note</button>
+    </div>
+  </article>
+
+  <nav class="nav" aria-label="Audit navigation">
+    <button id="prevBtn" type="button">← Previous</button>
+    <span id="navInfo"></span>
+    <button id="nextBtn" type="button">Next →</button>
+  </nav>
+</main>
+
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const SEMANTIC = ['EQUIVALENT', 'PARTIAL', 'AMBIGUOUS', 'INCORRECT'];
+  const GRAMMAR = ['GRAMMATICAL', 'MALFORMED'];
+  const state = { items: [], index: 0, saving: false };
+
+  function showError(message) {
+    const el = $('error');
+    if (!message) { el.hidden = true; el.textContent = ''; return; }
+    el.hidden = false;
+    el.textContent = message;
+  }
+
+  function setSaveState(text, kind) {
+    const el = $('saveState');
+    el.textContent = text;
+    el.className = kind || '';
+  }
+
+  function item() { return state.items[state.index]; }
+
+  function counts() {
+    const semantic = state.items.filter(x => SEMANTIC.includes(x.semantic_label)).length;
+    const grammar = state.items.filter(x => GRAMMAR.includes(x.grammar_label)).length;
+    const complete = state.items.filter(x =>
+      SEMANTIC.includes(x.semantic_label) && GRAMMAR.includes(x.grammar_label)).length;
+    return { semantic, grammar, complete, total: state.items.length };
+  }
+
+  function updateProgress() {
+    const c = counts();
+    $('progressText').textContent = `${c.complete} / ${c.total}`;
+    $('progressBar').style.width = c.total ? `${(100 * c.complete / c.total).toFixed(1)}%` : '0%';
+    $('navInfo').textContent =
+      `${c.complete}/${c.total} complete · semantic ${c.semantic}/${c.total} · grammar ${c.grammar}/${c.total}`;
+  }
+
+  function updateChoices() {
+    const current = item();
+    if (!current) return;
+    document.querySelectorAll('.choice').forEach((button) => {
+      const axis = button.dataset.axis;
+      const value = button.dataset.value;
+      const selected = axis === 'semantic'
+        ? current.semantic_label === value
+        : current.grammar_label === value;
+      button.classList.toggle('selected', selected);
+      button.setAttribute('aria-pressed', selected ? 'true' : 'false');
+    });
+  }
+
+  function render() {
+    const current = item();
+    if (!current) return;
+    $('itemCounter').textContent = `Item ${state.index + 1} of ${state.items.length}`;
+    $('goldText').textContent = current.gold_text;
+    $('candidateText').textContent = current.candidate_text;
+    $('notesInput').value = current.human_notes || '';
+    $('prevBtn').disabled = state.index === 0 || state.saving;
+    $('nextBtn').disabled = state.index === state.items.length - 1 || state.saving;
+    $('saveNotesBtn').disabled = state.saving;
+    document.querySelectorAll('.choice').forEach((button) => { button.disabled = state.saving; });
+    updateChoices();
+    updateProgress();
+  }
+
+  async function save(updates) {
+    const current = item();
+    if (!current || state.saving) return;
+    const payload = {
+      review_id: current.review_id,
+      semantic_label: updates.semantic_label === undefined ? (current.semantic_label || '') : updates.semantic_label,
+      grammar_label: updates.grammar_label === undefined ? (current.grammar_label || '') : updates.grammar_label,
+      human_notes: updates.human_notes === undefined ? $('notesInput').value : updates.human_notes
+    };
+    state.saving = true;
+    render();
+    setSaveState('Saving…', 'pending');
+    showError('');
+    try {
+      const response = await fetch('/api/item', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+      });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || 'Save failed');
+      current.semantic_label = data.item.semantic_label;
+      current.grammar_label = data.item.grammar_label;
+      current.human_notes = data.item.human_notes;
+      state.saving = false;
+      setSaveState('Saved', 'ok');
+      render();
+    } catch (error) {
+      state.saving = false;
+      setSaveState('Save error', 'error');
+      showError(error.message || String(error));
+      render();
+    }
+  }
+
+  function choose(axis, value) {
+    if (axis === 'semantic') save({ semantic_label: value }).catch(() => {});
+    if (axis === 'grammar') save({ grammar_label: value }).catch(() => {});
+  }
+
+  function go(delta) {
+    const next = state.index + delta;
+    if (next < 0 || next >= state.items.length || state.saving) return;
+    state.index = next;
+    setSaveState('', '');
+    render();
+  }
+
+  async function load() {
+    try {
+      const response = await fetch('/api/items', { cache: 'no-store' });
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || 'Could not load audit');
+      state.items = Array.isArray(data.items) ? data.items : [];
+      if (!state.items.length) throw new Error('The audit CSV contains no entries');
+      state.index = 0;
+      setSaveState('', '');
+      render();
+    } catch (error) {
+      showError(error.message || String(error));
+      $('itemCounter').textContent = 'Loading error';
+    }
+  }
+
+  document.querySelectorAll('.choice').forEach((button) => {
+    button.addEventListener('click', () => choose(button.dataset.axis, button.dataset.value));
+  });
+  $('saveNotesBtn').addEventListener('click', () => save({ human_notes: $('notesInput').value }).catch(() => {}));
+  $('prevBtn').addEventListener('click', () => go(-1));
+  $('nextBtn').addEventListener('click', () => go(1));
+  document.addEventListener('keydown', (event) => {
+    if (event.target === $('notesInput')) return;
+    if (event.key === 'ArrowLeft') go(-1);
+    if (event.key === 'ArrowRight') go(1);
+  });
+
+  load();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Independent human audit — TRIL-Nexus</title>
+  <style>
+    :root { --bg:#f4f1ea; --card:#fffdf8; --ink:#1f2a2e; --muted:#627277; --line:#d7d1c4; --accent:#215f5b; --good:#1d6b45; --bad:#9d302d; --shadow:0 10px 30px rgba(31,42,46,.08); }
+    * { box-sizing:border-box; }
+    body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.55 "Segoe UI",system-ui,sans-serif; }
+    .shell { max-width:900px; margin:0 auto; padding:28px 18px 48px; }
+    header { display:flex; justify-content:space-between; gap:20px; align-items:flex-start; margin-bottom:18px; }
+    h1 { font-size:1.45rem; margin:0 0 6px; letter-spacing:-.01em; }
+    .hint { margin:0; color:var(--muted); font-size:.92rem; max-width:650px; }
+    .progress-wrap { min-width:165px; padding-top:3px; }
+    #progressText { font:600 .92rem/1.2 ui-monospace,Consolas,monospace; text-align:right; margin-bottom:7px; }
+    .bar { height:8px; border-radius:999px; background:#ddd6c8; overflow:hidden; }
+    #progressBar { height:100%; width:0%; background:var(--accent); transition:width .2s ease; }
+    .error { margin:0 0 14px; padding:10px 12px; border:1px solid #e3b1aa; background:#fff1ef; color:#7e251d; border-radius:8px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:24px; box-shadow:var(--shadow); }
+    .item-meta { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:18px; color:var(--muted); font-size:.85rem; }
+    #saveState { margin-left:auto; font-size:.82rem; }
+    #saveState.ok { color:var(--good); } #saveState.pending { color:var(--muted); } #saveState.error { color:var(--bad); }
+    .sentence-block { margin-bottom:16px; }
+    .label { margin-bottom:6px; color:var(--muted); font:600 .76rem/1.2 ui-monospace,Consolas,monospace; letter-spacing:.06em; text-transform:uppercase; }
+    .sentence { padding:14px 16px; border-radius:10px; border:1px solid var(--line); font-size:1.08rem; }
+    .sentence.gold { background:#f0ece1; }
+    .sentence.candidate { background:#fff; }
+    .axis { margin-top:18px; }
+    .axis h2 { font-size:.92rem; margin:0 0 4px; }
+    .axis p { margin:0 0 10px; color:var(--muted); font-size:.84rem; }
+    .choices { display:grid; gap:9px; }
+    .choices.semantic { grid-template-columns:repeat(4,minmax(0,1fr)); }
+    .choices.grammar { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .choice { padding:10px 8px; border-radius:9px; border:2px solid var(--line); background:#fff; color:var(--ink); cursor:pointer; font:700 .78rem/1.2 "Segoe UI",system-ui,sans-serif; letter-spacing:.02em; transition:.15s ease; }
+    .choice:hover { border-color:var(--accent); color:var(--accent); }
+    .choice.selected { background:var(--accent); border-color:var(--accent); color:#fff; }
+    .choice.grammatical.selected { background:var(--good); border-color:var(--good); }
+    .choice.malformed.selected { background:var(--bad); border-color:var(--bad); }
+    .notes-label { display:block; margin:20px 0 6px; color:var(--muted); font-size:.88rem; font-weight:600; }
+    textarea { width:100%; resize:vertical; min-height:78px; padding:11px 12px; border:1px solid var(--line); border-radius:9px; background:#fff; color:var(--ink); font:inherit; font-size:.95rem; }
+    textarea:focus { outline:2px solid rgba(33,95,91,.28); border-color:var(--accent); }
+    .nav { display:flex; justify-content:space-between; align-items:center; gap:14px; margin-top:18px; }
+    .nav button, .export button { padding:10px 15px; border:1px solid var(--line); border-radius:9px; background:#fffdf8; color:var(--ink); cursor:pointer; font:600 .9rem/1.2 "Segoe UI",system-ui,sans-serif; }
+    .nav button:hover:not(:disabled), .export button:hover { border-color:var(--accent); color:var(--accent); }
+    .nav button:disabled { opacity:.4; cursor:default; }
+    #navInfo { color:var(--muted); font-size:.86rem; text-align:center; }
+    .export { margin-top:18px; display:flex; justify-content:space-between; align-items:center; gap:14px; flex-wrap:wrap; }
+    #exportInfo { color:var(--muted); font-size:.88rem; }
+    @media (max-width:680px) { header{flex-direction:column;} .progress-wrap{width:100%;} #progressText{text-align:left;} .card{padding:18px;} .choices.semantic{grid-template-columns:repeat(2,minmax(0,1fr));} }
+  </style>
+</head>
+<body>
+<main class="shell">
+  <header>
+    <div>
+      <h1>Independent human audit</h1>
+      <p class="hint">Judge the candidate sentence against the gold sentence. Classify <strong>semantic fidelity</strong> and <strong>linguistic correctness</strong> independently. No installation or internet connection is needed.</p>
+    </div>
+    <div class="progress-wrap" aria-live="polite">
+      <div id="progressText">0 / 57</div>
+      <div class="bar"><div id="progressBar"></div></div>
+    </div>
+  </header>
+
+  <div id="error" class="error" hidden role="alert"></div>
+
+  <article class="card" aria-live="polite">
+    <div class="item-meta">
+      <span id="itemCounter">Loading…</span>
+      <span id="saveState" class="pending"></span>
+    </div>
+
+    <div class="sentence-block">
+      <div class="label">Gold</div>
+      <div id="goldText" class="sentence gold"></div>
+    </div>
+
+    <div class="sentence-block">
+      <div class="label">Candidate</div>
+      <div id="candidateText" class="sentence candidate"></div>
+    </div>
+
+    <section class="axis" aria-labelledby="semanticHeading">
+      <h2 id="semanticHeading">1. Semantic fidelity</h2>
+      <p>Does the candidate preserve the meaning of the gold sentence?</p>
+      <div class="choices semantic" role="group" aria-labelledby="semanticHeading">
+        <button class="choice" data-axis="semantic" data-value="EQUIVALENT" type="button" title="Same meaning, no information loss">EQUIVALENT</button>
+        <button class="choice" data-axis="semantic" data-value="PARTIAL" type="button" title="Compatible meaning, but some information is lost or generalized">PARTIAL</button>
+        <button class="choice" data-axis="semantic" data-value="AMBIGUOUS" type="button" title="Equivalence depends on context or interpretation">AMBIGUOUS</button>
+        <button class="choice" data-axis="semantic" data-value="INCORRECT" type="button" title="Meaning changed or contradicted">INCORRECT</button>
+      </div>
+    </section>
+
+    <section class="axis" aria-labelledby="grammarHeading">
+      <h2 id="grammarHeading">2. Linguistic correctness</h2>
+      <p>Is the candidate sentence grammatically well formed, independently of whether its meaning is correct?</p>
+      <div class="choices grammar" role="group" aria-labelledby="grammarHeading">
+        <button class="choice grammatical" data-axis="grammar" data-value="GRAMMATICAL" type="button">GRAMMATICAL</button>
+        <button class="choice malformed" data-axis="grammar" data-value="MALFORMED" type="button">MALFORMED</button>
+      </div>
+    </section>
+
+    <label class="notes-label" for="notesInput">Optional notes</label>
+    <textarea id="notesInput" placeholder="Example: loses the keeping/possession distinction / ungrammatical number agreement / …"></textarea>
+  </article>
+
+  <nav class="nav" aria-label="Audit navigation">
+    <button id="prevBtn" type="button">← Previous</button>
+    <span id="navInfo"></span>
+    <button id="nextBtn" type="button">Next →</button>
+  </nav>
+
+  <div class="export">
+    <span id="exportInfo">Progress is saved in this browser automatically. Download the CSV before closing.</span>
+    <button id="downloadBtn" type="button">Download CSV</button>
+  </div>
+</main>
+
+<script>
+(() => {
+  const ITEMS = [
+    {id:'item-01', gold:'there are not 7 stones in the basket.', candidate:'there are not 7 stones in the basket'},
+    {id:'item-02', gold:'there are not 5 cups in the box.', candidate:'there are not 5 cups in the box'},
+    {id:'item-03', gold:'there are not 3 cups in the basket.', candidate:'there are not 3 cups in the basket'},
+    {id:'item-04', gold:'there are not 2 pens in the jar.', candidate:'there are not 2 pens in the jar'},
+    {id:'item-05', gold:'there are not 3 stones in the jar.', candidate:'there are not 3 stones in the jar'},
+    {id:'item-06', gold:'there are not 3 pens in the crate.', candidate:'there are not 3 pens in the crate'},
+    {id:'item-07', gold:'there are not 3 apples in the box.', candidate:'there are 3 apples in not box'},
+    {id:'item-08', gold:'there are not 7 books in the shelf.', candidate:'there are not 7 books in the shelf'},
+    {id:'item-09', gold:'alice keeps 3 apples.', candidate:'alice possesses 3 apples'},
+    {id:'item-10', gold:'emma keeps 4 pens.', candidate:'emma possesses 4 pens'},
+    {id:'item-11', gold:'emma keeps 8 coins.', candidate:'emma possesses 8 coins'},
+    {id:'item-12', gold:'alice keeps 7 pens.', candidate:'alice possesses 7 pens'},
+    {id:'item-13', gold:'alice keeps 4 pens.', candidate:'alice possesses 4 pens'},
+    {id:'item-14', gold:'alice keeps 4 stones.', candidate:'alice possesses 4 stones'},
+    {id:'item-15', gold:'emma keeps 8 stones.', candidate:'emma possesses 8 stones'},
+    {id:'item-16', gold:'alice keeps 2 coins.', candidate:'alice possesses 2 coins'},
+    {id:'item-17', gold:'who keeps 4 stones?', candidate:'who owns 4 stones'},
+    {id:'item-18', gold:'who keeps 7 apples?', candidate:'who owns 7 apples'},
+    {id:'item-19', gold:'who keeps 8 books?', candidate:'who owns 8 books'},
+    {id:'item-20', gold:'who keeps 6 stones?', candidate:'who owns 6 stones'},
+    {id:'item-21', gold:'who keeps 6 apples?', candidate:'who owns 6 apples'},
+    {id:'item-22', gold:'who keeps 7 coins?', candidate:'who owns 7 coins'},
+    {id:'item-23', gold:'who keeps 2 stones?', candidate:'who owns 2 stones'},
+    {id:'item-24', gold:'who keeps 1 coins?', candidate:'who owns 1 coins'},
+    {id:'item-25', gold:'the shelf houses 5 stones.', candidate:'the shelf holds 5 stones'},
+    {id:'item-26', gold:'the shelf stores 6 apples.', candidate:'the shelf holds 6 apples'},
+    {id:'item-27', gold:'the crate stores 6 pens.', candidate:'the crate holds 6 pens'},
+    {id:'item-28', gold:'the shelf houses 1 pens.', candidate:'the shelf holds 1 pens'},
+    {id:'item-29', gold:'the basket houses 3 stones.', candidate:'the basket holds 3 stones'},
+    {id:'item-30', gold:'the bag stores 4 pens.', candidate:'the bag holds 4 pens'},
+    {id:'item-31', gold:'the shelf stores 2 books.', candidate:'the shelf holds 2 books'},
+    {id:'item-32', gold:'the shelf stores 3 coins.', candidate:'the shelf holds 3 coins'},
+    {id:'item-33', gold:'which basket houses 5 pens?', candidate:'which basket holds 5 pens'},
+    {id:'item-34', gold:'which box stores 1 apples?', candidate:'which box holds 1 apples'},
+    {id:'item-35', gold:'which shelf stores 7 pens?', candidate:'which shelf holds 7 pens'},
+    {id:'item-36', gold:'which crate houses 6 stones?', candidate:'which crate holds 6 stones'},
+    {id:'item-37', gold:'which shelf houses 6 apples?', candidate:'which shelf holds 6 apples'},
+    {id:'item-38', gold:'which bag stores 5 cups?', candidate:'which bag holds 5 cups'},
+    {id:'item-39', gold:'which shelf houses 7 cups?', candidate:'which shelf holds 7 cups'},
+    {id:'item-40', gold:'which box stores 6 cups?', candidate:'which box contains 6 cups'},
+    {id:'item-41', gold:'which red shelf houses 1 books?', candidate:'which red shelf holds 1 books'},
+    {id:'item-42', gold:'which red jar stores 4 apples?', candidate:'which red jar contains 4 apples'},
+    {id:'item-43', gold:'which red crate houses 7 apples?', candidate:'which red crate contains 7 apples'},
+    {id:'item-44', gold:'which red shelf houses 2 stones?', candidate:'which red shelf contains 2 stones'},
+    {id:'item-45', gold:'which red basket stores 5 stones?', candidate:'which red basket contains 5 stones'},
+    {id:'item-46', gold:'which blue basket stores 5 pens?', candidate:'which blue basket contains 5 pens'},
+    {id:'item-47', gold:'which blue basket houses 3 stones?', candidate:'which blue basket contains 3 stones'},
+    {id:'item-48', gold:'which blue bag houses 8 coins?', candidate:'which blue bag contains 8 coins'},
+    {id:'item-49', gold:'which red basket does not house 8 coins?', candidate:'which red basket does not contain 8 coins'},
+    {id:'item-50', gold:'which worker keeps 2 pens?', candidate:'which worker owns 2 pens'},
+    {id:'item-51', gold:'which child keeps 3 coins?', candidate:'which child owns 3 coins'},
+    {id:'item-52', gold:'which worker keeps 5 pens?', candidate:'which worker owns 5 pens'},
+    {id:'item-53', gold:'which worker keeps 2 apples?', candidate:'which worker owns 2 apples'},
+    {id:'item-54', gold:'which worker keeps 1 books?', candidate:'which worker has 1 books'},
+    {id:'item-55', gold:'which child keeps 2 pens?', candidate:'which child owns 2 pens'},
+    {id:'item-56', gold:'which worker keeps 2 stones?', candidate:'which worker owns 2 stones'},
+    {id:'item-57', gold:'which child keeps 3 pens?', candidate:'which child owns 3 pens'}
+  ];
+  const SEMANTIC = ['EQUIVALENT', 'PARTIAL', 'AMBIGUOUS', 'INCORRECT'];
+  const GRAMMAR = ['GRAMMATICAL', 'MALFORMED'];
+  const STORAGE_KEY = 'tril_external_human_audit_v1';
+  const $ = (id) => document.getElementById(id);
+  const state = { items: [], index: 0, storageOk: true };
+
+  function blankItems() {
+    return ITEMS.map(item => ({...item, semantic_label: '', grammar_label: '', human_notes: ''}));
+  }
+
+  function loadState() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      if (raw) {
+        const saved = JSON.parse(raw);
+        if (Array.isArray(saved.items) && saved.items.length === ITEMS.length &&
+            saved.items.every((item, index) => item && item.id === ITEMS[index].id)) {
+          state.items = ITEMS.map((item, index) => ({
+            ...item,
+            semantic_label: SEMANTIC.includes(saved.items[index].semantic_label) ? saved.items[index].semantic_label : '',
+            grammar_label: GRAMMAR.includes(saved.items[index].grammar_label) ? saved.items[index].grammar_label : '',
+            human_notes: typeof saved.items[index].human_notes === 'string' ? saved.items[index].human_notes : ''
+          }));
+          return;
+        }
+      }
+    } catch (error) {
+      state.storageOk = false;
+    }
+    state.items = blankItems();
+  }
+
+  function persist() {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({version: 1, items: state.items}));
+      state.storageOk = true;
+    } catch (error) {
+      state.storageOk = false;
+    }
+  }
+
+  function showError(message) {
+    const el = $('error');
+    if (!message) { el.hidden = true; el.textContent = ''; return; }
+    el.hidden = false;
+    el.textContent = message;
+  }
+
+  function setSaveState(text, kind) {
+    const el = $('saveState');
+    el.textContent = text;
+    el.className = kind || '';
+  }
+
+  function item() { return state.items[state.index]; }
+
+  function counts() {
+    const semantic = state.items.filter(x => SEMANTIC.includes(x.semantic_label)).length;
+    const grammar = state.items.filter(x => GRAMMAR.includes(x.grammar_label)).length;
+    const complete = state.items.filter(x =>
+      SEMANTIC.includes(x.semantic_label) && GRAMMAR.includes(x.grammar_label)).length;
+    return { semantic, grammar, complete, total: state.items.length };
+  }
+
+  function updateProgress() {
+    const c = counts();
+    $('progressText').textContent = `${c.complete} / ${c.total}`;
+    $('progressBar').style.width = c.total ? `${(100 * c.complete / c.total).toFixed(1)}%` : '0%';
+    $('navInfo').textContent =
+      `${c.complete}/${c.total} complete · semantic ${c.semantic}/${c.total} · grammar ${c.grammar}/${c.total}`;
+    $('exportInfo').textContent = state.storageOk
+      ? 'Progress is saved in this browser automatically. Download the CSV before closing.'
+      : 'Browser storage is unavailable here. Download the CSV before closing.';
+  }
+
+  function updateChoices() {
+    const current = item();
+    if (!current) return;
+    document.querySelectorAll('.choice').forEach((button) => {
+      const selected = button.dataset.axis === 'semantic'
+        ? current.semantic_label === button.dataset.value
+        : current.grammar_label === button.dataset.value;
+      button.classList.toggle('selected', selected);
+      button.setAttribute('aria-pressed', selected ? 'true' : 'false');
+    });
+  }
+
+  function render() {
+    const current = item();
+    if (!current) return;
+    $('itemCounter').textContent = `Item ${state.index + 1} of ${state.items.length}`;
+    $('goldText').textContent = current.gold;
+    $('candidateText').textContent = current.candidate;
+    $('notesInput').value = current.human_notes || '';
+    $('prevBtn').disabled = state.index === 0;
+    $('nextBtn').disabled = state.index === state.items.length - 1;
+    updateChoices();
+    updateProgress();
+  }
+
+  function setChoice(axis, value) {
+    const current = item();
+    if (!current) return;
+    if (axis === 'semantic') current.semantic_label = value;
+    if (axis === 'grammar') current.grammar_label = value;
+    persist();
+    showError(state.storageOk ? '' : 'Browser storage unavailable; use Download CSV to keep progress.');
+    setSaveState(state.storageOk ? 'Saved locally' : 'Not persisted automatically', state.storageOk ? 'ok' : 'error');
+    render();
+  }
+
+  function saveNotes() {
+    const current = item();
+    if (!current) return;
+    current.human_notes = $('notesInput').value;
+    persist();
+    setSaveState(state.storageOk ? 'Saved locally' : 'Not persisted automatically', state.storageOk ? 'ok' : 'error');
+    updateProgress();
+  }
+
+  function go(delta) {
+    const next = state.index + delta;
+    if (next < 0 || next >= state.items.length) return;
+    state.index = next;
+    setSaveState('', '');
+    render();
+  }
+
+  function csvEscape(value) {
+    const text = String(value == null ? '' : value);
+    return /[",\r\n]/.test(text) ? '"' + text.replace(/"/g, '""') + '"' : text;
+  }
+
+  function downloadCsv() {
+    const c = counts();
+    if (c.complete < c.total && !window.confirm(
+      `Only ${c.complete} of ${c.total} items have both labels. Download the CSV anyway?`)) {
+      return;
+    }
+    const header = ['review_id', 'gold_text', 'candidate_text', 'semantic_label', 'grammar_label', 'human_notes'];
+    const lines = [header.join(',')];
+    for (const row of state.items) {
+      lines.push([
+        row.id, row.gold, row.candidate,
+        row.semantic_label, row.grammar_label, row.human_notes
+      ].map(csvEscape).join(','));
+    }
+    const blob = new Blob(['\ufeff' + lines.join('\r\n') + '\r\n'],
+      {type: 'text/csv;charset=utf-8'});
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = 'external-human-audit-v1.csv';
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+    setSaveState('CSV downloaded', 'ok');
+  }
+
+  document.querySelectorAll('.choice').forEach((button) => {
+    button.addEventListener('click', () => setChoice(button.dataset.axis, button.dataset.value));
+  });
+  $('notesInput').addEventListener('input', saveNotes);
+  $('notesInput').addEventListener('change', saveNotes);
+  $('prevBtn').addEventListener('click', () => go(-1));
+  $('nextBtn').addEventListener('click', () => go(1));
+  $('downloadBtn').addEventListener('click', downloadCsv);
+  document.addEventListener('keydown', (event) => {
+    if (event.target === $('notesInput')) return;
+    if (event.key === 'ArrowLeft') go(-1);
+    if (event.key === 'ArrowRight') go(1);
+  });
+
+  loadState();
+  render();
+})();
+</script>
+</body>
+</html>
