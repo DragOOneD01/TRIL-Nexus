@@ -7,6 +7,22 @@ Petrisor.
 **Status:** documentation index only. This file does not move, rename or edit
 any historical implementation, checkpoint, run artifact or manifest.
 
+## Evaluation taxonomy (applies going forward)
+
+New evaluations keep two orthogonal fields separate, as defined in
+`DOCS/docs/EVALUATION_TAXONOMY.md`:
+
+- `capability_result`: `PASS` / `PARTIAL` / `FAIL` / `BLOCKED` / `NOT_RUN` /
+  `UNKNOWN`;
+- `provenance_status`: `VERIFIED` / `UNKNOWN` / `MISMATCH`.
+
+`UNKNOWN` means the capability may exist while the evidence/provenance chain
+is unresolved; it is not reported as `FAIL`, and it is distinct from `BLOCKED`
+(evaluation could not execute). If provenance is `UNKNOWN` or `MISMATCH`, the
+result is non-promotable until resolved. `promotion` remains a separate gate.
+Historical reports keep their original labels; the taxonomy is applied to new
+entries and analyses from 2026-12-30 onward.
+
 ## Preservation rule
 
 TRIL-Nexus uses a flat, immutable version layout:
@@ -42,6 +58,8 @@ executed.
 | Concept-grounded language reference | NEXUS-136R4 direct-frozen step-2048 | four arms x 2048 updates; cold held-out seen-concept exam 96/96 (saturated); direct-frozen best on harder diagnostics NEXUS-137/138; promotion `NONE` |
 | Latest contextual binding/library line | NEXUS-139R1 / NEXUS-140 | explicit definition binding 6/6 and 12/12 held-out/cold reload; noisy/multi-definition 16/16, negatives 7/7 fail-closed, chains 16/16, compositions 12/12, 32 aliases; promotion `NONE` |
 | Latest consequence-induction line | NEXUS-141 / NEXUS-142R2 / NEXUS-143R1 | effect-class induction; progressive confirmation/narrowing/retraction; attribute/item unique resolution; attribution audit explicit (external hypothesis enumeration, HRL planner scheduling, native VM verification); promotion `NONE` |
+| Revision of 128 HRL selection | NEXUS-128R1/R2/R3 | candidate-local HRL Frontier selection reproduces external baseline on all 20 progressive stages (290 calls, frozen config); action/attr queries pass; promotion `NONE` |
+| Latest autonomous-hypothesis inventory/loop | NEXUS-144A / NEXUS-144B | 144A read-only inventory of 42 mechanisms and gaps; 144B retrieval-driven hypotheses from public observation worlds + HRL planner (84 calls) + HRL Frontier selection (78 calls) + persistent memory/cold reload, all gates pass; capability_result `PASS` (diagnostic scope), provenance_status `VERIFIED`, promotion `NONE` |
 | Independent audit tooling | NEXUS-116R2R2 / R3 / R4 / R5 | binary pilot, two-axis owner self-audit, clean external-reviewer server and offline reviewer archive; no automatic labels |
 | External evaluation reference | `DOCS/docs/EXTERNAL_AUDIT_TIRE0011.md` | read-only audit of `tire0011/tril-nexus-evaluation` |
 | Frozen native core | `NEXUS-078` / `NEXUS-090R4` / `NEXUS-091R4` lineage | used read-only by current language experiments; integrity-gated |
@@ -113,7 +131,7 @@ This is the diagnostic language lineage summarized in
 - `NEXUS-116R2R5/` is the no-install offline HTML reviewer package for an
   independent fluent/native English reviewer; reviewer results are pending.
 
-## Concept-grounded acquisition, competency discovery and semantic induction line (NEXUS-118–NEXUS-143R1)
+## Concept-grounded acquisition, competency discovery and semantic induction line (NEXUS-118–NEXUS-144B)
 
 All entries are diagnostic, read-only over the validated frozen core and
 NEXUS-136R4 direct-frozen checkpoint unless stated otherwise; promotion is
@@ -210,6 +228,8 @@ flowchart LR
 | `NEXUS-141` | consequence-based action-effect induction (no explicit definitions) | `daxes` compatible `{gets,receives}` `add`; `blorps` `{eats,loses}` `sub`; `zaps`/`plinks` inconsistent no commit; induced queries 6/6 vs baseline 3/6; cold reload 6/6; effect-only claim; promotion `NONE` |
 | `NEXUS-142` → `NEXUS-142R2` | progressive cumulative evidence, confirmation/retraction, pipeline-vs-HRL attribution; R1 fixed diagnostics `emit` collision/archive duplicate; R2 fixed `maves-obs-1` arithmetic (7+2=9) | `maves` underdetermined→partial `add`→confirmed→contradiction `inconsistent` + retracted; `vorns` consistent `sub`; `zaps` inconsistent; external vs HRL-planned identical on 8 stages (HRL planner 72 controller calls, external 0); recency-only control flips as expected; provisional queries 4/4; final `maves` refused and `vorns` 3/3; cold reload matches; journal no answer keys; promotion `NONE` |
 | `NEXUS-143` / `NEXUS-143R1` | role-aware progressive differentiation across attributes, items and actions; R1 fixed quill worlds exceeding native inventory VM 4-group limit | `zorb` attribute: underdetermined→partial `{blue,green}`→resolved unique `{blue}`→contradiction retracted; `quill` item: underdetermined→partial `{boxes,cups}`→resolved unique `{cups}` retained; `blims` action: `effect_resolved add {gets,receives}` then contradiction retracted (synonymy ceiling); recency-only controls match flips; stage-1 partial queries diverge/no commitment 2/2; stage-2 resolved 2/2; final retracted `zorb` refused and retained `quill` correct; cold reload matches; all gates pass; promotion `NONE` |
+| `NEXUS-144A` | read-only inventory + design input for autonomous hypothesis generation | 42 components scanned; all interface markers found; 16 checkpoint sidecars unchanged; cognitive flow map of existing mechanisms vs gaps across observation, retrieval, hypothesis generation, verification planning, native execution, HRL selection, acquire/revise/abstain, persistent memory; no inference/training/network; `capability_result=INVENTORY_ONLY`, `provenance_status=VERIFIED`, promotion `NONE` |
+| `NEXUS-144B` | bounded autonomous-hypothesis loop after 144A | evidence streams `vora` (attribute) and `shen` (item): candidates retrieved from public observation worlds, progressive partial→resolved/confirmed/retracted; HRL contract planner 84 controller calls scheduling retrieve→propose→verify→select/reconcile; frozen HRL Frontier 78 calls; evidence queries: retracted `vora` refused, retained `shen` correct; memory aliases `zeph/lorp/frin` acquired 3/3 and memory probes 3/3 before/after cold reload; all integrity/access/retention gates pass; **limitation clarified: semantic role (attribute vs item) was supplied by harness probes and was NOT discovered autonomously**; `capability_result=PASS` (bounded diagnostic), `provenance_status=VERIFIED`, promotion `NONE` |
 
 ### Recent report paths
 
@@ -232,6 +252,8 @@ flowchart LR
 - `NEXUS-141/runs/induction-v1/REPORT.md`
 - `NEXUS-142R2/runs/progressive-v1/REPORT.md`
 - `NEXUS-143R1/runs/roles-v1/REPORT.md`
+- `NEXUS-144A/runs/inventory-v1/REPORT.md`
+- `NEXUS-144B/runs/loop-v1/REPORT.md`
 
 ### Attribution and evidence limitations (cumulative)
 
@@ -246,6 +268,10 @@ flowchart LR
   where hypothesis enumeration/update remained external Python capability code.
   A future run may test whether the newer acquisition/induction questions can
   be routed through the NEXUS-128 candidate-local HRL architecture.
+- NEXUS-144B retrieved candidate values inside a role supplied by the
+  experiment harness (`attribute` for `vora`, `item` for `shen`); autonomous
+  discovery of the semantic category was NOT tested. Category-hypothesis
+  discovery is the proposed next step (NEXUS-145 inventory/design).
 - NEXUS-141/142R2/143R1 observations are structured independent evidence
   (world/query substitution + observed answer, or initial state + action
   utterance + observed final); unconstrained natural-conversation extraction

@@ -1,0 +1,195 @@
+"""NEXUS-147C gate-validity and gate-family audit (read-only analysis).
+
+Asks whether passing gates actually support the claimed competence, using
+saved run data. No training, no model inference, no network.
+"""
+
+import importlib.util
+import json
+from pathlib import Path
+import re
+
+
+GATE_FAMILIES = {
+    'all_components_present': 'provenance_integrity',
+    'all_interface_markers': 'provenance_integrity',
+    'checkpoint_integrity': 'provenance_integrity',
+    'historical_core_unchanged': 'provenance_integrity',
+    'native_access_regressions': 'provenance_integrity',
+    'native_retention': 'provenance_integrity',
+    'hrl_frontier_frozen': 'provenance_integrity',
+    't1_provider_coverage': 'network_infrastructure',
+    't1_raw_evidence_verified': 'network_infrastructure',
+    't1_live_acquisition': 'network_infrastructure',
+    't1_dev_target_reached': 'process_early_stop',
+    't1_early_stop_respected': 'process_early_stop',
+    't2_early_stop_selfcheck': 'process_early_stop',
+    't2_early_stop_respected': 'process_early_stop',
+    't1_parameters_bounded': 'process_early_stop',
+    't2_parameters_bounded': 'process_early_stop',
+    't1_exam_accuracy': 'synthetic_behavior_t1',
+    't1_exam_zero_false_accept': 'synthetic_behavior_t1',
+    't2_aggregate_selfcheck': 'native_extension_implementation',
+    't2_native_aggregate_correct': 'native_extension_implementation',
+    't2_native_standard_correct': 'native_extension_implementation',
+    't2_aggregate_recall': 'template_behavior_t2',
+    't2_standard_accuracy': 'template_behavior_t2',
+    't2_unknown_accuracy': 'template_behavior_t2',
+    't2_no_false_aggregate': 'template_behavior_t2',
+}
+
+
+def _load(path):
+    return json.loads(Path(path).read_text(encoding='utf-8'))
+
+
+def _load_t2_module(root):
+    path = root / 'NEXUS-147B-2/t2_147b2.py'
+    spec = importlib.util.spec_from_file_location('_gate_validity_t2', path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def _template_overlap(root):
+    try:
+        t2 = _load_t2_module(root)
+        train_rows = t2.build_cases(
+            t2.AGG_FRAMES_TRAIN, t2.STD_FRAMES_TRAIN, t2.UNKNOWN_TRAIN)
+        exam_rows = t2.build_exam_cases()
+        train_tokens = set()
+        for row in train_rows:
+            train_tokens.update(t2.tokens(row['text']))
+        by_class = {}
+        for label, name in enumerate(t2.CLASSES):
+            texts = [row['text'] for row in exam_rows
+                     if row['expected_label'] == label]
+            exam_tokens = set()
+            for text in texts:
+                exam_tokens.update(t2.tokens(text))
+            seen = exam_tokens & train_tokens
+            coverage = len(seen) / len(exam_tokens) if exam_tokens else None
+            exact_train = sum(1 for text in texts
+                              if text in {row['text'] for row in train_rows})
+            by_class[name] = dict(
+                exam_cases=len(texts),
+                unique_exam_tokens=len(exam_tokens),
+                tokens_present_in_train=len(seen),
+                token_coverage=coverage,
+                exact_text_in_train=exact_train)
+        return dict(ok=True, by_class=by_class)
+    except Exception as exc:
+        return dict(ok=False, error=f'{type(exc).__name__}: {exc}')
+
+
+def analyze(root=None):
+    root = Path(root) if root is not None else Path(__file__).resolve().parents[1]
+    run = root / 'NEXUS-147B-2R1/runs/b2-v1'
+    summary = _load(run / 'summary.json')
+    t1 = _load(run / 't1-results.json')
+    t2 = _load(run / 't2-results.json')
+    gates = summary.get('gates') or {}
+    family_counts = {}
+    unclassified = []
+    for gate, passed in sorted(gates.items()):
+        family = GATE_FAMILIES.get(gate)
+        if family is None:
+            unclassified.append(gate)
+            continue
+        bucket = family_counts.setdefault(
+            family, dict(total=0, passed=0))
+        bucket['total'] += 1
+        bucket['passed'] += int(bool(passed))
+    overlap = _template_overlap(root)
+    t1_rule = t1.get('rule_accuracy')
+    t1_exam = t1.get('exam_eval', {}).get('accuracy')
+    t2_metrics = t2.get('exam_metrics') or {}
+    claims = [
+        dict(
+            id='C-B2-T1-INTERNET-COMPETENCE',
+            claim='T1 demonstrates a new evidence-adjudication competence grounded in internet data',
+            verdict='NOT_SUPPORTED_BY_GATES',
+            evidence=dict(
+                t1_rule_accuracy=t1_rule,
+                t1_exam_accuracy=t1_exam,
+                labels='transparent synthetic trust contract over provider records',
+                internet_role='provider coverage/raw provenance only; no internet-vs-offline competence contrast'),
+            why=('A deterministic rule comparator achieves the same exam accuracy '
+                 '(1.0) as the trained model; the labels are generated by that '
+                 'declared contract, so the gates measure rule approximation and '
+                 'provenance/infrastructure, not internet-derived semantic competence.'),
+            needed=('Independent non-synthetic labels/custodian truth, an internet-removed '
+                    'ablation on the same competence metric, adversarial held-out cases '
+                    'and a rule baseline that cannot solve the task.')),
+        dict(
+            id='C-B2-T2-AGGREGATE',
+            claim='T2 adds aggregate_total and a learned intent grounding competence',
+            verdict='SCOPED_PARTIAL',
+            evidence=dict(
+                native_aggregate_correct=t2_metrics.get('native_aggregate_correct'),
+                native_aggregate_total=t2_metrics.get('native_aggregate_total'),
+                exam_label_correct=t2_metrics.get('label_correct'),
+                exam_total=t2_metrics.get('total'),
+                template_overlap=overlap),
+            why=('The native extension executes aggregate_total correctly on bounded '
+                 'worlds (implementation test). The intent model passes held-out '
+                 'frame combinations, but exam/train share vocabulary (token coverage '
+                 'high) and templates; this is template-family behavior, not '
+                 'open-domain natural-language grounding.'),
+            needed=('Unseen natural paraphrases outside the template generator, '
+                    'held-out lexical variants, negative/abstention controls, and '
+                    'external human semantic audit.')),
+        dict(
+            id='C-B2-EARLY-STOP',
+            claim='Early stop utility stops unnecessary training and restores best dev checkpoint',
+            verdict='SUPPORTED_SCOPED',
+            evidence=dict(
+                t1=t1.get('early_stop'),
+                t2=t2.get('early_stop'),
+                t2_selfcheck=(t2.get('early_selfcheck') or {}).get('stopped_early')),
+            why=('Dev-only target and step savings are logged and consistent for '
+                 'both runs; utility selfcheck passes. This is a process property, '
+                 'not a competence measure.'),
+            needed='None for utility; keep exam isolation audit.'),
+        dict(
+            id='C-B2-NETWORK-PROVENANCE',
+            claim='Live allowlisted internet acquisition with verified raw provenance works',
+            verdict='SUPPORTED_SCOPED',
+            evidence=dict(
+                mode=(summary.get('internet') or {}).get('mode'),
+                raw_verified=(summary.get('internet') or {}).get('raw_verified'),
+                provider_coverage=(summary.get('internet') or {}).get('provider_coverage')),
+            why=('R1 gate PASS with live raw hashes and >=2 providers per term; '
+                 'this measures network acquisition/provenance, not learning from content.'),
+            needed='Repeated runs across time/providers; source license/ToS audit; '
+                   'independent provider diversity beyond shared Wikimedia family.'),
+    ]
+    gaps = [
+        'No gate measures semantic truth of internet content.',
+        'No gate contrasts model performance with and without internet evidence on the same competence metric.',
+        'No gate validates T2 on natural phrasings outside the template vocabulary.',
+        'No gate requires an independent human/semantic audit before promotion.',
+        'Gate families are dominated by provenance/infrastructure/process checks; competence construct checks are synthetic.',
+    ]
+    protocol = {
+        'required_before_claim': [
+            'claim and construct defined before observing exam results',
+            'dev/exam split fixed and sealed; exam not used for training/early stop/threshold',
+            'controls: null random, rule baseline, ablated model, shuffled labels, template/lexical leakage audit',
+            'primary metric + threshold + rejection conditions pre-registered',
+            'internet ablation for any internet-derived claim; snapshot/replay provenance',
+            'report failures/abstentions/unverifiable items separately; promotion remains separate',
+        ]}
+    return dict(
+        version='NEXUS-147C',
+        run='NEXUS-147B-2R1/runs/b2-v1',
+        gate_counts=dict(total=len(gates), passed=sum(1 for v in gates.values() if v)),
+        gate_families=family_counts,
+        unclassified_gates=unclassified,
+        template_overlap=overlap,
+        t1_rule_accuracy=t1_rule,
+        t1_exam_accuracy=t1_exam,
+        claims=claims,
+        gaps=gaps,
+        protocol=protocol,
+    )
