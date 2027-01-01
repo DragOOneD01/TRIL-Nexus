@@ -1,0 +1,44 @@
+# NEXUS-170-DESIGN-B-R2 — Joint Decision Register
+
+**Status:** DESIGN ONLY; `joint_approval=PENDING`; `native_adapter_implementation=NOT_STARTED`; `capability_promotion=NONE`.
+Decision states: `ALIGNED`, `PROPOSED_RESOLUTION`,
+`REQUIRES_JOINT_APPROVAL`, `DEFERRED_BEYOND_M1`,
+`UNSUPPORTED_NATIVE_CAPABILITY`. No proposed resolution is jointly approved.
+Machine-readable field reconciliation: `CONTRACT_RECONCILIATION_MATRIX.json`.
+
+## Register (14 required topics plus retained R1R1 questions)
+
+| # | Decision | Recommended resolution / source evidence | State | Genuine René input? |
+|---:|---|---|---|---|
+| 1 | Contract version and candidate profile | Single protocol `tril-nexus-educational-contract`, version `0.4-proposed-joint-m1`, schema `tril-educational-interface/0.4-proposed-joint-m1`, required `m1_profile=m1-candidate-r2`; profile mismatch rejected (`profile_not_supported`); older 0.3/0.1 drafts not silently accepted. | `REQUIRES_JOINT_APPROVAL` | Yes: confirm version/profile naming and acceptance of superseding Phase15 `0.3-joint-proposed`. |
+| 2 | Native baseline | TRIL baseline `5334647cba1ce42146328754347ecf628b49901b` (local HEAD, clean worktree); R1R1 parent hash-pinned; R12R1 historical `R12_BOUNDED_DISCOVERY_PASSED` declared PARTIAL/VERIFIED/NONE; no new baseline or native mechanism. | `ALIGNED` | No for baseline; confirm freeze before M1 adapter. |
+| 3 | Request and educational event identity | Separate required `request_id` (UUIDv4 transport attempt) and `event_id` (`evt-*` educational event); optional `retry_of_request_id`; event identity keyed by event_id+identity tuple+canonical event digest; conflicting duplicate/cross-arm replay fail closed; durable ledger survives save/cold reload. | `REQUIRES_JOINT_APPROVAL` | Yes: accept separate identities over Phase15 `request_id→event_id` rename; confirm retry/correlation semantics. |
+| 4 | Frozen-component identity | `architecture_baseline` core_hash/core_hashes + `tril-manifest-v1` over exact artifact byte SHA-256; separate immutable experimental config included; verify frozen unchanged before/after and cold reload. | `REQUIRES_JOINT_APPROVAL` | Yes: approve exact frozen manifest fields/domain. |
+| 5 | Mutable learner-state identity | Full identity tuple + `tril-state-v1` semantic digest + `tril-mutable-state-v1` manifest with per-component raw journal byte hashes, event ledger digest, capability profile; transient excluded; evaluator logs excluded. | `REQUIRES_JOINT_APPROVAL` | Yes: approve state digest field set/TRIL-CJ-1. |
+| 6 | Canonical serialization | TRIL-CJ-1 restricted RFC 8785 profile: UTF-8, JCS key ordering, array order preserved, no normalization, duplicate keys/non-finite/unsafe integers/lone surrogates rejected, domain-separated SHA-256, raw artifact bytes separate; public V01–V12 vectors. | `REQUIRES_JOINT_APPROVAL` | Yes: freeze profile/vector digests; approve `tril-cj1-sha256-v1`. |
+| 7 | Reset/save/cold-reload integrity | Reset verifies core/baseline/full identity and isolated fresh/declared baseline; save consistent snapshot + raw byte hashes + manifest identity + durable event ledger; cold reload fresh process, independent manifest/byte verification, dependency order, fail-closed no partial restore; schema never proves authenticity (L05/L06). | `REQUIRES_JOINT_APPROVAL` | Yes: approve lifecycle checks and atomicity/crash semantics; adapter implementation later. |
+| 8 | Evidence accounting | Item-level offered/processed/consumed/rejected (+explicit deferred if supported); uniqueness/repeat_of; set relations; derived counters reconciled with payload counts/resource consumption; no double count on retry/cold reload; provenance categories distinct; supplied annotations never grounded. | `PROPOSED_RESOLUTION` | Confirm deferred policy (report as rejected/resource reason if unsupported) and counter reconciliation. |
+| 9 | Resource budgets | Retain R1R1 superset budgets: item counts/query chars/wall seconds + steps/HRL calls/candidate evaluations/evidence items; seconds canonical, optional wall_ms lifecycle alias; `resource_consumption` required; startup vs steady-state separated; exhaustion distinct from verified conclusion. | `PROPOSED_RESOLUTION` | Confirm units/scope cumulative vs per-event and startup cost reporting. |
+| 10 | Feedback and commitment semantics | R1R1 autonomy: feedback is evidence/challenge only; no requested_policy/forced retraction/replacement/accept-correction/forced abstention; evidence-only vs commitment targets separated when supported; autonomous reconsideration unsupported (R12 conflict retains commitment; retract manual); evaluation categories defined. | `ALIGNED` on autonomy; `UNSUPPORTED_NATIVE_CAPABILITY` for autonomous reconsideration; `REQUIRES_JOINT_APPROVAL` for exact commitment feedback rollout | Yes: confirm M1 feedback remains partial/evidence-only/unsupported autonomous; no policy enum reintroduced. |
+| 11 | Examination isolation | Education vs raw-language exam vs structured diagnostic split; no persistent mutation during exam, transient cognition allowed; structured success not raw comprehension; evaluator custody; no sealed items accessed/generated; read-only hash equality lifecycle-verified. | `ALIGNED` | Yes: confirm M1 structured-only diagnostics and raw-language unsupported policy. |
+| 12 | Capability and outcome reporting | Required `capability_declaration` in reset response; `transport_status/protocol_status/learner_outcome/cognitive_outcome` split; accepted ≠ correct; unsupported ≠ protocol/cognitive error; raw-language and autonomous reconsideration explicitly unsupported; capability flags honest; no self-scoring. | `PROPOSED_RESOLUTION` | Yes: review declaration semantics/status matrix. |
+| 13 | Minimal native adapter scope | M1 supports isolated reset, bounded teach, bounded observe, structured diagnostics/queries, inspect, save, cold reload; feedback partial/evidence-only; raw-English query unsupported; adapter routes/enforces identity/integrity/exposes native results only; no cognition/new modules; mapping in `NATIVE_OPERATION_MAPPING.json`. | `REQUIRES_JOINT_APPROVAL` | Yes: explicit approval of adapter scope before any implementation. |
+| 14 | Compatibility and migration rules | R1R1 originals retained immutable and validated against frozen R1R1 schemas (63/63); R2 validated on own schemas + explicit mechanical migrated counterparts (63) + R2 synthetic fixtures; older wire versions rejected at runtime; no implicit legacy adapter; any compatibility projection separate/loss-aware. | `PROPOSED_RESOLUTION` | Confirm old profiles rejected at runtime and whether separate migration adapter ever needed. |
+| 15 | R1R1 retained: raw-language interface / tokenization | Raw-language exam remains honest unsupported/abstain; no mandatory parser/front-end dependency; no hidden text→state conversion; structured probes separate; future approved front-end separate task. | `UNSUPPORTED_NATIVE_CAPABILITY` / `DEFERRED_BEYOND_M1` | Yes for any future language front-end scope. |
+| 16 | R1R1 retained: stage/prerequisite/legal shuffle order | L→W→P→C→S/Tier4 dependency chain, R12 independent; configurable scheduler map explicit; matched prerequisite-legal order required or mismatch disclosed. | `PROPOSED_RESOLUTION` | Confirm exact stage semantics/prerequisite map for M1 experiments. |
+| 17 | R1R1 retained: inspect allow-list/redaction | Diagnostic-only true, allow-listed include fields, non-mutating, outside learner decisions; no weights/gold/scoring/evaluator internals. | `ALIGNED` | Confirm exact allow-list union/redaction if expanded. |
+| 18 | R1R1 retained: state isolation/multi-learner | Full tuple namespace; cross-learner/arm/session refs/replays rejected; no shared mutable store; isolation needs adapter lifecycle (missing native API). | `REQUIRES_JOINT_APPROVAL` | Approve isolation implementation expectations in adapter. |
+
+## Decisions genuinely needing René's input (summary)
+
+1. Accept R2 version/profile naming and supersession of Phase15 `0.3-joint-proposed`.
+2. Confirm separation of transport `request_id` vs educational `event_id` and durable event idempotency semantics.
+3. Approve TRIL-CJ-1 canonical profile, domain separation and test-vector digests (or propose revisions).
+4. Approve state/frozen manifest fields and identity tuple; confirm lifecycle acceptance of René's wrong-hash/other-learner cases.
+5. Confirm evidence-accounting deferred policy and resource unit/startup-cost semantics.
+6. Confirm M1 feedback partial/evidence-only/unsupported autonomous revision and raw-language examination unsupported boundaries.
+7. Approve minimal native adapter scope before implementation; Tier 4/5 remain NOT_RUN.
+8. Any future legacy compatibility projection or raw-language front-end requires separate explicit design/approval.
+
+Nodecision is recorded as jointly approved; `joint_approval=PENDING` and
+`capability_promotion=NONE`.
